@@ -1,0 +1,1952 @@
+[
+  {
+    "id": 1,
+    "category": "Probability",
+    "question": "Một công việc X có 2 phương án để thực hiện. Giả sử phương án thứ nhất có n1 cách thực hiện, phương án thứ hai có n2 cách thực hiện. Tổng số cách thực hiện công việc X là:",
+    "options": [
+      "n2 – n1",
+      "n1 . n2",
+      "n1 + n2",
+      "n2 / n1"
+    ],
+    "answer": 2,
+    "explanation": "Theo quy tắc cộng: Nếu một công việc được hoàn thành bởi một trong hai phương án độc lập (phương án 1 có n1 cách, phương án 2 có n2 cách) thì tổng số cách thực hiện công việc đó là n1 + n2."
+  },
+  {
+    "id": 2,
+    "category": "Probability",
+    "question": "Một công việc Y được chia thành 2 giai đoạn để thực hiện. Giả sử giai đoạn 1 có n1 cách thực hiện, giai đoạn 2 có n2 cách thực hiện. Số cách thực hiện công việc Y:",
+    "options": [
+      "n2 / n1",
+      "n1 + n2",
+      "n2 – n1",
+      "n1 . n2"
+    ],
+    "answer": 3,
+    "explanation": "Theo quy tắc nhân: Nếu một công việc phải thực hiện liên tiếp qua 2 giai đoạn (giai đoạn 1 có n1 cách, ứng với mỗi cách ở giai đoạn 1 có n2 cách ở giai đoạn 2) thì số cách thực hiện công việc đó là n1 . n2."
+  },
+  {
+    "id": 3,
+    "category": "Probability",
+    "question": "Có 4 điều dưỡng nam và 8 điều dưỡng nữ. Có bao nhiêu cách chọn ngẫu nhiên ra 1 điều dưỡng?",
+    "options": [
+      "Kết quả khác",
+      "32 cách",
+      "2 cách",
+      "12 cách"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng quy tắc cộng với 2 phương án: Chọn 1 điều dưỡng nam có 4 cách, hoặc chọn 1 điều dưỡng nữ có 8 cách. Tổng số cách chọn là 4 + 8 = 12 (cách)."
+  },
+  {
+    "id": 4,
+    "category": "Probability",
+    "question": "Có 3 bác sĩ và 10 điều dưỡng. Có bao nhiêu cách chọn ra một ca trực 2 người trong đó có 1 bác sĩ và 1 điều dưỡng?",
+    "options": [
+      "120 cách",
+      "13 cách",
+      "Kết quả khác",
+      "30 cách"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng quy tắc nhân với 2 giai đoạn: Chọn 1 bác sĩ từ 3 bác sĩ có 3 cách; chọn 1 điều dưỡng từ 10 điều dưỡng có 10 cách. Vậy số cách lập ca trực là 3 × 10 = 30 (cách)."
+  },
+  {
+    "id": 5,
+    "category": "Probability",
+    "question": "Tổ hợp chập k của n phần tử, ký hiệu C(n, k) là:",
+    "options": [
+      "Số cách chọn k phần tử (không lặp và không xét thứ tự) từ n phần tử đã cho",
+      "Số cách chọn n phần tử từ k phần tử đã cho",
+      "Số cách chọn k phần tử (có xét thứ tự) từ n phần tử đã cho",
+      "Số cách chọn k phần tử (các phần tử có thể lặp) từ n phần tử đã cho"
+    ],
+    "answer": 0,
+    "explanation": "Theo định nghĩa tổ hợp: Mỗi tập con gồm k phần tử (0 ≤ k ≤ n) được chọn ra từ một tập hợp gồm n phần tử phân biệt, không phân biệt thứ tự sắp xếp, được gọi là một tổ hợp chập k của n phần tử."
+  },
+  {
+    "id": 6,
+    "category": "Probability",
+    "question": "Số cách chọn ra 3 nhân viên từ 10 nhân viên:",
+    "options": [
+      "13 cách",
+      "120 cách",
+      "720 cách",
+      "30 cách"
+    ],
+    "answer": 1,
+    "explanation": "Việc chọn 3 nhân viên từ 10 nhân viên không phân biệt thứ tự là một tổ hợp chập 3 của 10: C(10, 3) = 10! / (3! × 7!) = (10 × 9 × 8) / 6 = 120 (cách)."
+  },
+  {
+    "id": 7,
+    "category": "Probability",
+    "question": "Có 5 sinh viên. Hỏi có bao nhiêu cách xếp 5 sinh viên này thành một hàng dọc?",
+    "options": [
+      "120 cách",
+      "240 cách",
+      "60 cách",
+      "5 cách"
+    ],
+    "answer": 0,
+    "explanation": "Mỗi cách xếp 5 sinh viên vào 5 vị trí theo hàng dọc là một hoán vị của 5 phần tử: P5 = 5! = 5 × 4 × 3 × 2 × 1 = 120 (cách)."
+  },
+  {
+    "id": 8,
+    "category": "Probability",
+    "question": "Một khoa gồm 7 bác sĩ, trong đó có 3 bác sĩ nữ. Chọn ngẫu nhiên một nhóm gồm 2 bác sĩ. Số cách chọn ra nhóm gồm 2 bác sĩ cùng giới là:",
+    "options": [
+      "9 cách",
+      "21 cách",
+      "45 cách",
+      "35 cách"
+    ],
+    "answer": 0,
+    "explanation": "Khoa có 3 bác sĩ nữ và 7 – 3 = 4 bác sĩ nam. Để chọn 2 bác sĩ cùng giới có 2 phương án:\n- Phương án 1: Chọn 2 bác sĩ nữ từ 3 bác sĩ nữ: C(3, 2) = 3 cách.\n- Phương án 2: Chọn 2 bác sĩ nam từ 4 bác sĩ nam: C(4, 2) = 6 cách.\nTheo quy tắc cộng, tổng số cách chọn là 3 + 6 = 9 (cách)."
+  },
+  {
+    "id": 9,
+    "category": "Probability",
+    "question": "Khoa ngoại có 3 bác sĩ và 10 điều dưỡng. Chọn ngẫu nhiên một nhóm gồm 2 người, số cách để 2 người được chọn khác chuyên môn là bao nhiêu?",
+    "options": [
+      "120 cách",
+      "13 cách",
+      "30 cách",
+      "Kết quả khác"
+    ],
+    "answer": 2,
+    "explanation": "Hai người khác chuyên môn nghĩa là nhóm gồm 1 bác sĩ và 1 điều dưỡng. Số cách chọn là C(3, 1) × C(10, 1) = 3 × 10 = 30 (cách)."
+  },
+  {
+    "id": 10,
+    "category": "Probability",
+    "question": "Trong một hộp thuốc tiêm có 6 ống Vitamin C, 4 ống Vitamin B1 và 5 ống Vitamin A. Lấy đồng thời 4 ống thuốc. Tính số cách để 4 ống lấy ra có 2 ống Vitamin C, 1 ống Vitamin B1 và 1 ống Vitamin A.",
+    "options": [
+      "24 cách",
+      "300 cách",
+      "Kết quả khác",
+      "120 cách"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng quy tắc nhân cho 3 bước chọn:\n- Chọn 2 ống Vitamin C từ 6 ống: C(6, 2) = 15 cách.\n- Chọn 1 ống Vitamin B1 từ 4 ống: C(4, 1) = 4 cách.\n- Chọn 1 ống Vitamin A từ 5 ống: C(5, 1) = 5 cách.\nTổng số cách lấy là 15 × 4 × 5 = 300 (cách)."
+  },
+  {
+    "id": 11,
+    "category": "Probability",
+    "question": "Trong một khoa có 15 bệnh án trong đó có 5 bệnh án nam. Hỏi có bao nhiêu cách lấy 7 bệnh án nghiên cứu, trong đó có đúng 3 bệnh án nam?",
+    "options": [
+      "2100 cách",
+      "75 cách",
+      "455 cách",
+      "600 cách"
+    ],
+    "answer": 0,
+    "explanation": "Trong 15 bệnh án có 5 bệnh án nam và 15 – 5 = 10 bệnh án nữ. Để lấy 7 bệnh án có đúng 3 nam, ta phải chọn 3 bệnh án nam và 4 bệnh án nữ:\nSố cách chọn = C(5, 3) × C(10, 4) = 10 × 210 = 2100 (cách)."
+  },
+  {
+    "id": 12,
+    "category": "Probability",
+    "question": "Trong một khoa có 15 bệnh án trong đó có 5 bệnh án nam. Hỏi có bao nhiêu cách lấy 7 bệnh án nghiên cứu, trong đó có ít nhất 1 bệnh án nam?",
+    "options": [
+      "6315 cách",
+      "6435 cách",
+      "8315 cách",
+      "1050 cách"
+    ],
+    "answer": 0,
+    "explanation": "Sử dụng phương pháp đếm gián tiếp (phần bù):\n- Tổng số cách lấy 7 bệnh án bất kỳ từ 15 bệnh án là C(15, 7) = 6435 cách.\n- Số cách lấy 7 bệnh án không có bệnh án nam nào (tức cả 7 đều là nữ) là C(10, 7) = 120 cách.\n- Vậy số cách lấy có ít nhất 1 bệnh án nam là 6435 – 120 = 6315 (cách)."
+  },
+  {
+    "id": 13,
+    "category": "Probability",
+    "question": "Trong một khoa có 15 bệnh án trong đó có 5 bệnh án nam. Hỏi có bao nhiêu cách lấy 7 bệnh án nghiên cứu, trong đó có nhiều nhất 3 bệnh án nữ?",
+    "options": [
+      "600 cách",
+      "455 cách",
+      "645 cách",
+      "825 cách"
+    ],
+    "answer": 2,
+    "explanation": "Có 5 bệnh án nam và 10 bệnh án nữ. Lấy 7 bệnh án sao cho có nhiều nhất 3 bệnh án nữ (tức số bệnh án nam phải từ 4 trở lên):\n- Trường hợp 1: 3 nữ và 4 nam → C(10, 3) × C(5, 4) = 120 × 5 = 600 cách.\n- Trường hợp 2: 2 nữ và 5 nam → C(10, 2) × C(5, 5) = 45 × 1 = 45 cách.\n(Không thể có ít hơn 2 nữ vì tổng số bệnh án nam chỉ có 5). Tổng số cách = 600 + 45 = 645 (cách)."
+  },
+  {
+    "id": 14,
+    "category": "Probability",
+    "question": "Một hộp chứa 7 gói kim tiền thảo và 5 gói hoạt huyết nhất nhất. Có bao nhiêu cách chọn ra 3 gói kim tiền thảo?",
+    "options": [
+      "220 cách",
+      "10 cách",
+      "15 cách",
+      "35 cách"
+    ],
+    "answer": 3,
+    "explanation": "Chọn ra 3 gói kim tiền thảo từ 7 gói kim tiền thảo có sẵn trong hộp là tổ hợp chập 3 của 7: C(7, 3) = (7 × 6 × 5) / 6 = 35 (cách)."
+  },
+  {
+    "id": 15,
+    "category": "Probability",
+    "question": "Một hộp chứa 7 gói kim tiền thảo và 5 gói hoạt huyết nhất nhất. Có bao nhiêu cách chọn ra 5 gói trong đó có 3 kim tiền thảo, 2 hoạt huyết nhất nhất?",
+    "options": [
+      "792 cách",
+      "350 cách",
+      "45 cách",
+      "210 cách"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng quy tắc nhân:\n- Chọn 3 gói kim tiền thảo từ 7 gói: C(7, 3) = 35 cách.\n- Chọn 2 gói hoạt huyết nhất nhất từ 5 gói: C(5, 2) = 10 cách.\nTổng số cách chọn là 35 × 10 = 350 (cách)."
+  },
+  {
+    "id": 16,
+    "category": "Probability",
+    "question": "Một lớp có 40 sinh viên, trong đó có 15 nữ. Có bao nhiêu cách chọn ra 5 sinh viên, trong đó có ít nhất 4 sinh viên nữ?",
+    "options": [
+      "1365 cách",
+      "34125 cách",
+      "656643 cách",
+      "37128 cách"
+    ],
+    "answer": 3,
+    "explanation": "Lớp có 15 sinh viên nữ và 40 – 15 = 25 sinh viên nam. Chọn 5 sinh viên có ít nhất 4 nữ gồm 2 trường hợp:\n- Trường hợp 1: 4 nữ và 1 nam → C(15, 4) × C(25, 1) = 1365 × 25 = 34125 cách.\n- Trường hợp 2: 5 nữ và 0 nam → C(15, 5) × C(25, 0) = 3003 × 1 = 3003 cách.\nTổng số cách chọn = 34125 + 3003 = 37128 (cách)."
+  },
+  {
+    "id": 17,
+    "category": "Probability",
+    "question": "Có hai hộp thuốc, hộp 1 có 3 lọ hỏng, 4 lọ tốt; hộp 2 có 4 lọ hỏng, 5 lọ tốt. Lấy ngẫu nhiên từ mỗi hộp ra 1 lọ. Hỏi có bao nhiêu cách lấy ra 2 lọ thuốc bất kỳ?",
+    "options": [
+      "Kết quả khác",
+      "63 cách",
+      "120 cách",
+      "16 cách"
+    ],
+    "answer": 1,
+    "explanation": "Hộp 1 có tổng cộng 3 + 4 = 7 lọ; hộp 2 có tổng cộng 4 + 5 = 9 lọ. Lấy từ hộp 1 ra 1 lọ có 7 cách, lấy từ hộp 2 ra 1 lọ có 9 cách. Theo quy tắc nhân, số cách lấy 2 lọ là 7 × 9 = 63 (cách)."
+  },
+  {
+    "id": 18,
+    "category": "Probability",
+    "question": "Có hai hộp thuốc, hộp 1 có 3 lọ hỏng, 4 lọ tốt; hộp 2 có 4 lọ hỏng, 5 lọ tốt. Lấy ngẫu nhiên từ mỗi hộp ra 1 lọ. Hỏi có bao nhiêu cách lấy ra 2 lọ thuốc trong đó đúng 1 lọ hỏng?",
+    "options": [
+      "12 cách",
+      "120 cách",
+      "31 cách",
+      "63 cách"
+    ],
+    "answer": 2,
+    "explanation": "Để 2 lọ lấy ra có đúng 1 lọ hỏng xảy ra 2 trường hợp xung khắc:\n- Trường hợp 1: Hộp 1 lấy lọ hỏng (3 cách) và hộp 2 lấy lọ tốt (5 cách) → 3 × 5 = 15 cách.\n- Trường hợp 2: Hộp 1 lấy lọ tốt (4 cách) và hộp 2 lấy lọ hỏng (4 cách) → 4 × 4 = 16 cách.\nTổng số cách = 15 + 16 = 31 (cách)."
+  },
+  {
+    "id": 19,
+    "category": "Probability",
+    "question": "Có 10 điều dưỡng. Hỏi có bao nhiêu cách chọn ra một ca trực gồm 3 người, trong đó có 1 điều dưỡng chính và 2 điều dưỡng phụ?",
+    "options": [
+      "360 cách",
+      "720 cách",
+      "120 cách",
+      "145 cách"
+    ],
+    "answer": 0,
+    "explanation": "Thực hiện theo 2 giai đoạn:\n- Giai đoạn 1: Chọn 1 điều dưỡng chính từ 10 người có C(10, 1) = 10 cách.\n- Giai đoạn 2: Chọn 2 điều dưỡng phụ từ 9 người còn lại (không phân biệt thứ tự giữa 2 phụ) có C(9, 2) = 36 cách.\nTổng số cách phân công là 10 × 36 = 360 (cách)."
+  },
+  {
+    "id": 20,
+    "category": "Probability",
+    "question": "Số cách sắp xếp 3 bệnh nhân vào 4 giường bệnh và mỗi giường một bệnh nhân là?",
+    "options": [
+      "64 cách",
+      "4 cách",
+      "27 cách",
+      "24 cách"
+    ],
+    "answer": 3,
+    "explanation": "Mỗi cách chọn 3 giường trong 4 giường và xếp thứ tự 3 bệnh nhân vào 3 giường đó là một chỉnh hợp chập 3 của 4: A(4, 3) = 4! / (4 – 3)! = 4 × 3 × 2 = 24 (cách)."
+  },
+  {
+    "id": 21,
+    "category": "Probability",
+    "question": "Số cách sắp xếp 4 bệnh nhân vào 3 phòng bệnh, biết rằng 4 người có thể ở chung 1 phòng?",
+    "options": [
+      "81 cách",
+      "64 cách",
+      "3 cách",
+      "27 cách"
+    ],
+    "answer": 0,
+    "explanation": "Mỗi bệnh nhân đều có 3 lựa chọn phòng bệnh độc lập với nhau (vì các bệnh nhân có thể ở chung phòng). Áp dụng quy tắc nhân cho 4 bệnh nhân: 3 × 3 × 3 × 3 = 3^4 = 81 (cách)."
+  },
+  {
+    "id": 22,
+    "category": "Probability",
+    "question": "A và B là hai biến cố xung khắc nghĩa là:",
+    "options": [
+      "A và B là hai biến cố độc lập",
+      "A và B có thể xảy ra đồng thời trong một phép thử",
+      "A xảy ra thì B không xảy ra, A không xảy ra thì B xảy ra",
+      "A và B không đồng thời xảy ra trong một phép thử"
+    ],
+    "answer": 3,
+    "explanation": "Theo định nghĩa: Hai biến cố A và B được gọi là xung khắc nếu chúng không bao giờ cùng xảy ra trong một phép thử (tức giao của chúng là biến cố không thể: A.B = ∅)."
+  },
+  {
+    "id": 23,
+    "category": "Probability",
+    "question": "A và B là hai biến cố đối lập nghĩa là:",
+    "options": [
+      "A và B là hai biến cố độc lập",
+      "Hai biến cố A và B là hai biến cố có thể xảy ra đồng thời trong một phép thử",
+      "A xảy ra thì B không xảy ra, B xảy ra khi A không xảy ra",
+      "A xảy ra thì B không xảy ra, A không xảy ra thì B xảy ra"
+    ],
+    "answer": 3,
+    "explanation": "Hai biến cố A và B được gọi là đối lập nếu chúng xung khắc (A xảy ra thì B không xảy ra) và hợp của chúng tạo thành không gian mẫu (A không xảy ra thì chắc chắn B phải xảy ra)."
+  },
+  {
+    "id": 24,
+    "category": "Probability",
+    "question": "Phát biểu nào sau đây đúng:",
+    "options": [
+      "Hai biến cố xung khắc là hai biến cố có thể đồng thời xảy ra trong một phép thử",
+      "Hai biến đối lập là hai biến cố không đồng thời xảy ra trong một phép thử",
+      "Hai biến cố đối lập thì sẽ xung khắc",
+      "Hai biến cố xung khắc thì sẽ đối lập"
+    ],
+    "answer": 2,
+    "explanation": "Hai biến cố đối lập luôn thỏa mãn điều kiện không đồng thời xảy ra nên chắc chắn xung khắc. Ngược lại, hai biến cố xung khắc chưa chắc đã đối lập (vì có thể cả hai cùng không xảy ra)."
+  },
+  {
+    "id": 25,
+    "category": "Probability",
+    "question": "Chọn ngẫu nhiên 3 lọ thuốc từ 1 hộp thuốc. Gọi H là biến cố: “3 lọ thuốc lấy ra có ít nhất 1 lọ hỏng”. Biến cố đối lập với H là:",
+    "options": [
+      "Cả ba lọ lấy ra đều hỏng",
+      "Ba lọ lấy ra không có lọ nào hỏng",
+      "Ba lọ lấy ra có nhiều nhất 1 lọ hỏng",
+      "Ba lọ lấy ra có 1 lọ hỏng"
+    ],
+    "answer": 1,
+    "explanation": "Số lọ hỏng trong 3 lọ lấy ra có thể là 0, 1, 2 hoặc 3. Biến cố H tương ứng với số lọ hỏng ∈ {1, 2, 3}, nên phần bù (biến cố đối lập của H) là số lọ hỏng bằng 0, tức “Ba lọ lấy ra không có lọ nào hỏng”."
+  },
+  {
+    "id": 26,
+    "category": "Probability",
+    "question": "Chọn ngẫu nhiên 3 lọ thuốc từ 1 hộp thuốc. Gọi H là biến cố: “3 lọ thuốc lấy ra có nhiều nhất 2 lọ hỏng”. Biến cố đối lập với H là:",
+    "options": [
+      "Ba lọ lấy ra đều hỏng",
+      "Ba lọ lấy ra có 1 lọ hỏng",
+      "Cả ba lọ lấy ra đều tốt",
+      "Ba lọ lấy ra có nhiều nhất 1 lọ hỏng"
+    ],
+    "answer": 0,
+    "explanation": "Biến cố H (“có nhiều nhất 2 lọ hỏng”) tương ứng với số lọ hỏng ∈ {0, 1, 2}. Phần bù duy nhất còn lại trong tập {0, 1, 2, 3} là có đúng 3 lọ hỏng, tức “Ba lọ lấy ra đều hỏng”."
+  },
+  {
+    "id": 27,
+    "category": "Probability",
+    "question": "Gọi A1: “Xạ thủ 1 bắn trúng”, A2: “Xạ thủ 2 bắn trúng”. Biến cố nào dưới đây biểu diễn biến cố: “chỉ xạ thủ 1 bắn trúng”?",
+    "options": [
+      "A1.Ā2 + Ā1.A2",
+      "A1 . Ā2 (trong đề in thiếu dấu gạch ngang trên A2: A1. A2)",
+      "Ā1 + Ā2",
+      "A1 + A2"
+    ],
+    "answer": 1,
+    "explanation": "“Chỉ xạ thủ 1 bắn trúng” có nghĩa là xạ thủ 1 bắn trúng (A1 xảy ra) VÀ đồng thời xạ thủ 2 bắn trượt (biến cố đối lập Ā2 xảy ra). Phép giao được biểu diễn bằng tích A1 . Ā2 (lưu ý lỗi font trong đề gốc làm mất dấu gạch ngang trên đầu ký hiệu biến cố đối lập)."
+  },
+  {
+    "id": 28,
+    "category": "Probability",
+    "question": "Có 2 bác sĩ chẩn đoán độc lập cho cùng một bệnh nhân. Gọi A1: “Bác sĩ 1 chẩn đoán đúng”, A2: “Bác sĩ 2 chẩn đoán đúng”. Biến cố nào dưới đây biểu diễn hai bác sĩ có một bác sĩ chẩn đoán đúng?",
+    "options": [
+      "A1.Ā2 + Ā1.A2 (trong đề gốc in là A1.A2 + A1.A2)",
+      "A1 . A2",
+      "Ā1 + Ā2",
+      "A1 + A2"
+    ],
+    "answer": 0,
+    "explanation": "Có đúng một bác sĩ chẩn đoán đúng gồm 2 trường hợp xung khắc: Bác sĩ 1 đúng và bác sĩ 2 sai (A1.Ā2), HOẶC bác sĩ 1 sai và bác sĩ 2 đúng (Ā1.A2). Biến cố hợp là A1.Ā2 + Ā1.A2."
+  },
+  {
+    "id": 29,
+    "category": "Probability",
+    "question": "Chọn biểu diễn đúng cho phần tô gạch ở hình bên (phần giao nhau của hai vòng tròn A và B):",
+    "options": [
+      "A.B",
+      "Ā.B",
+      "A+B",
+      "A.B̄"
+    ],
+    "answer": 0,
+    "explanation": "Phần gạch chéo nằm đồng thời bên trong cả hai miền A và B, biểu diễn cho biến cố giao (tích) của A và B, ký hiệu là A.B."
+  },
+  {
+    "id": 30,
+    "category": "Probability",
+    "question": "Có 2 bác sĩ chẩn đoán độc lập cho cùng một bệnh nhân. Gọi A1: “Bác sĩ 1 chẩn đoán đúng”, A2: “Bác sĩ 2 chẩn đoán đúng”. Biến cố nào dưới đây biểu diễn hai bác sĩ có ít nhất một bác sĩ chẩn đoán đúng?",
+    "options": [
+      "A1.A2 + A1.A2 + A2.A1",
+      "A1 . A2",
+      "A1.Ā2 + Ā1.A2",
+      "A1 + A2"
+    ],
+    "answer": 3,
+    "explanation": "Theo định nghĩa biến cố tổng (hợp): Biến cố A1 + A2 xảy ra khi có ít nhất một trong hai biến cố A1 hoặc A2 xảy ra (tức có ít nhất một bác sĩ chẩn đoán đúng)."
+  },
+  {
+    "id": 31,
+    "category": "Probability",
+    "question": "Có 2 bác sĩ chẩn đoán độc lập cho cùng một bệnh nhân. Gọi A1: “Bác sĩ 1 chẩn đoán đúng”, A2: “Bác sĩ 2 chẩn đoán đúng”. Biến cố nào dưới đây biểu diễn hai bác sĩ có ít nhất một bác sĩ chẩn đoán sai?",
+    "options": [
+      "A1 . A2",
+      "Ā1.A2 + A1.Ā2 + Ā1.Ā2 (trong đề gốc in là A1.A2 + A1.A2 + A1.A2)",
+      "A1.A2 + A1.A2 + A1.A2",
+      "A1.Ā2 + Ā1.A2"
+    ],
+    "answer": 1,
+    "explanation": "Có ít nhất một bác sĩ chẩn đoán sai gồm 3 trường hợp xung khắc: Bác sĩ 1 sai và bác sĩ 2 đúng (Ā1.A2), hoặc bác sĩ 1 đúng và bác sĩ 2 sai (A1.Ā2), hoặc cả hai bác sĩ đều sai (Ā1.Ā2)."
+  },
+  {
+    "id": 32,
+    "category": "Probability",
+    "question": "Có 3 bác sĩ chẩn đoán độc lập cho cùng một bệnh nhân. Gọi Ai: “Bác sĩ i chẩn đoán đúng”, với i = 1,2,3. Biến cố nào biểu hiện “ba bác sĩ chỉ có bác sĩ 2 đúng”?",
+    "options": [
+      "A1.A2.A3 + A1.A2.A3",
+      "A1 + A2 + A3",
+      "Ā1.A2.Ā3 (trong đề gốc in là A1.A2.A3)",
+      "A1.A2.A3"
+    ],
+    "answer": 2,
+    "explanation": "Chỉ có bác sĩ 2 chẩn đoán đúng nghĩa là bác sĩ 1 sai (Ā1), bác sĩ 2 đúng (A2) và bác sĩ 3 sai (Ā3) xảy ra đồng thời: Ā1.A2.Ā3."
+  },
+  {
+    "id": 33,
+    "category": "Probability",
+    "question": "Có 2 bác sĩ chẩn đoán độc lập cho cùng một bệnh nhân. Gọi Ai: “Bác sĩ i chẩn đoán đúng”, với i = 1,2. Biến cố nào là biến cố đối lập với biến cố “hai bác sĩ chỉ có 1 bác sĩ đúng”?",
+    "options": [
+      "A1.A2 + Ā1.Ā2 (trong đề gốc in là A1.A2 + A1.A2)",
+      "A1 + A2",
+      "A1 . A2",
+      "A1.Ā2 + Ā1.A2"
+    ],
+    "answer": 0,
+    "explanation": "Đối lập với “chỉ có 1 bác sĩ chẩn đoán đúng” là “cả 2 bác sĩ đều đúng” (A1.A2) HOẶC “cả 2 bác sĩ đều sai” (Ā1.Ā2), tức là A1.A2 + Ā1.Ā2."
+  },
+  {
+    "id": 34,
+    "category": "Probability",
+    "question": "Có 2 bác sĩ chẩn đoán độc lập cho cùng một bệnh nhân. Gọi Ai: “Bác sĩ i chẩn đoán đúng”, với i = 1,2. Biến cố nào là biến cố đối lập với biến cố “hai bác sĩ chỉ có bác sĩ 1 đúng”?",
+    "options": [
+      "A1 . A2",
+      "Ā1.Ā2",
+      "Ā1.A2 + Ā1.Ā2 + A1.A2 (trong đề gốc in là A1.A2 + A1.A2 + A1.A2)",
+      "A1.Ā2 + Ā1.A2"
+    ],
+    "answer": 2,
+    "explanation": "Không gian mẫu của 2 bác sĩ gồm 4 trường hợp: A1.A2, A1.Ā2, Ā1.A2, Ā1.Ā2. Loại bỏ trường hợp “chỉ có bác sĩ 1 đúng” (A1.Ā2), biến cố đối lập gồm 3 trường hợp còn lại: Ā1.A2 + Ā1.Ā2 + A1.A2."
+  },
+  {
+    "id": 35,
+    "category": "Probability",
+    "question": "Tỉ lệ thanh niên bị ngáo đá ở một địa phương là 0,01. Một thanh niên đến từ địa phương trên, xác suất thanh niên đó bị ngáo đá là?",
+    "options": [
+      "0,02",
+      "0,01",
+      "0,1",
+      "0,01%"
+    ],
+    "answer": 1,
+    "explanation": "Theo định nghĩa xác suất thống kê (tần suất tương đối khi số phép thử đủ lớn), xác suất để một cá thể ngẫu nhiên mang tính chất X bằng đúng tỉ lệ cá thể mang tính chất X trong tổng thể, tức là 0,01 (tương ứng 1%)."
+  },
+  {
+    "id": 36,
+    "category": "Probability",
+    "question": "Một vùng có 500 dân số, trong đó có 20 dân số bị bệnh X. Chọn 2 người ở địa phương trên, tính xác suất cả hai đều bị bệnh X?",
+    "options": [
+      "0,38",
+      "0,04",
+      "0,0015",
+      "190"
+    ],
+    "answer": 2,
+    "explanation": "Số phần tử không gian mẫu: n(Ω) = C(500, 2) = 124750.\nSố cách chọn 2 người đều bị bệnh X: n(A) = C(20, 2) = 190.\nXác suất cần tìm: P(A) = 190 / 124750 ≈ 0,001523 ≈ 0,0015."
+  },
+  {
+    "id": 37,
+    "category": "Probability",
+    "question": "Chọn phát biểu sai:",
+    "options": [
+      "Xác suất xảy ra của một biến cố luôn không âm",
+      "Tổng xác suất của hai biến cố đối lập luôn bằng 1",
+      "Xác suất xảy ra của một biến cố bằng 1 nghĩa là biến cố đó chắc chắn xảy ra",
+      "Tổng xác suất của hai biến cố xung khắc luôn bằng 1"
+    ],
+    "answer": 3,
+    "explanation": "Phát biểu A sai vì chỉ có hai biến cố ĐỐI LẬP mới có tổng xác suất luôn bằng 1. Với hai biến cố xung khắc bất kỳ (chưa tạo thành hệ đầy đủ), tổng xác suất chỉ thỏa mãn P(A) + P(B) ≤ 1."
+  },
+  {
+    "id": 38,
+    "category": "Probability",
+    "question": "Khoa ngoại có 6 bác sĩ và 10 điều dưỡng. Chọn ngẫu nhiên một nhóm gồm 2 người, xác suất để 2 người được chọn có cùng chuyên môn là bao nhiêu?",
+    "options": [
+      "0,0185",
+      "0,5",
+      "0,375",
+      "0,1846"
+    ],
+    "answer": 1,
+    "explanation": "Tổng số nhân viên là 6 + 10 = 16 người.\n- Không gian mẫu: n(Ω) = C(16, 2) = 120.\n- Số cách chọn 2 người cùng chuyên môn (2 bác sĩ hoặc 2 điều dưỡng): n(A) = C(6, 2) + C(10, 2) = 15 + 45 = 60.\n- Xác suất: P(A) = 60 / 120 = 0,5."
+  },
+  {
+    "id": 39,
+    "category": "Probability",
+    "question": "Gieo con xúc xắc hoàn toàn cân đối và đồng chất, tính xác suất xuất hiện mặt 6 chấm?",
+    "options": [
+      "1/2",
+      "1/6",
+      "1/3",
+      "2/3"
+    ],
+    "answer": 1,
+    "explanation": "Con xúc xắc có 6 mặt đồng khả năng (từ 1 đến 6 chấm), trong đó chỉ có 1 mặt 6 chấm. Do đó xác suất xuất hiện mặt 6 chấm là 1/6."
+  },
+  {
+    "id": 40,
+    "category": "Probability",
+    "question": "Cho 3 lọ thuốc màu trắng, đỏ, vàng. Chọn ra 1 lọ, xác suất chọn đúng lọ màu vàng?",
+    "options": [
+      "0,3",
+      "0.6",
+      "1/3",
+      "2/3"
+    ],
+    "answer": 2,
+    "explanation": "Có 3 lọ thuốc đồng khả năng được chọn, trong đó có 1 lọ màu vàng. Vậy xác suất chọn đúng lọ màu vàng là 1/3."
+  },
+  {
+    "id": 41,
+    "category": "Probability",
+    "question": "Một hộp có 3 bi xanh và 5 bi đỏ. Chọn từ hộp ra 2 bi, xác suất chọn được 2 bi xanh là?",
+    "options": [
+      "0,25",
+      "0,1071",
+      "0,3571",
+      "0.375"
+    ],
+    "answer": 1,
+    "explanation": "Tổng số bi trong hộp là 3 + 5 = 8 viên.\n- Không gian mẫu: n(Ω) = C(8, 2) = 28.\n- Số cách chọn 2 bi xanh từ 3 bi xanh: n(A) = C(3, 2) = 3.\n- Xác suất: P(A) = 3 / 28 ≈ 0,1071."
+  },
+  {
+    "id": 42,
+    "category": "Probability",
+    "question": "Trong một hộp thuốc tiêm có 6 ống Vitamin C, 4 ống Vitamin B1 và 5 ống Vitamin A. Lấy đồng thời 4 ống thuốc. Tính xác suất để trong 4 ống lấy ra có 1 ống Vitamin C.",
+    "options": [
+      "(thiếu trong đề)",
+      "(thiếu trong đề)",
+      "0,3692",
+      "0,0352"
+    ],
+    "answer": 2,
+    "explanation": "Tổng số ống thuốc là 6 + 4 + 5 = 15 ống (gồm 6 ống Vitamin C và 9 ống không phải Vitamin C).\n- Không gian mẫu: n(Ω) = C(15, 4) = 1365.\n- Số cách lấy 1 ống Vitamin C và 3 ống loại khác: n(A) = C(6, 1) × C(9, 3) = 6 × 84 = 504.\n- Xác suất: P(A) = 504 / 1365 ≈ 0,3692."
+  },
+  {
+    "id": 43,
+    "category": "Probability",
+    "question": "Một hộp chứa 8 lọ thuốc ho, 4 lọ thuốc giảm đau và 5 lọ thuốc bổ. Lấy ngẫu nhiên 3 lọ từ hộp đó. Tính xác suất để 3 lọ thuộc 3 loại thuốc khác nhau?",
+    "options": [
+      "0,25",
+      "0,1029",
+      "0,2353",
+      "Kết quả khác"
+    ],
+    "answer": 2,
+    "explanation": "Tổng số lọ thuốc là 8 + 4 + 5 = 17 lọ.\n- Không gian mẫu: n(Ω) = C(17, 3) = 680.\n- Để 3 lọ thuộc 3 loại khác nhau, mỗi loại phải lấy 1 lọ: n(A) = C(8, 1) × C(4, 1) × C(5, 1) = 8 × 4 × 5 = 160.\n- Xác suất: P(A) = 160 / 680 ≈ 0,2353."
+  },
+  {
+    "id": 44,
+    "category": "Probability",
+    "question": "Tỉ lệ bị sốt rét ở một địa phương là 5%. Giả sử trong số người bị sốt rét, người bị lách to chiếm 60%. Một người đến từ địa phương trên, tính xác suất người này vừa bị lách to vừa bị sốt rét?",
+    "options": [
+      "0,0833%",
+      "0,0833",
+      "0.03%",
+      "0,03"
+    ],
+    "answer": 3,
+    "explanation": "Gọi A là biến cố “bị sốt rét” với P(A) = 0,05; B là biến cố “bị lách to” với P(B|A) = 0,60.\nTheo công thức nhân xác suất: P(A.B) = P(A) × P(B|A) = 0,05 × 0,60 = 0,03."
+  },
+  {
+    "id": 45,
+    "category": "Probability",
+    "question": "Một hộp gồm có 5 lọ thuốc màu xanh và 3 lọ thuốc màu đỏ. Lấy ngẫu nhiên ra 3 lọ. Tính xác suất để trong 3 lọ lấy ra có ít nhất 2 lọ màu xanh?",
+    "options": [
+      "0,5357",
+      "1/7",
+      "0,7142",
+      "0,9464"
+    ],
+    "answer": 2,
+    "explanation": "Tổng số lọ thuốc là 5 + 3 = 8 lọ. Không gian mẫu: n(Ω) = C(8, 3) = 56.\nLấy 3 lọ có ít nhất 2 lọ xanh gồm 2 trường hợp:\n- 2 xanh, 1 đỏ: C(5, 2) × C(3, 1) = 10 × 3 = 30 cách.\n- 3 xanh, 0 đỏ: C(5, 3) × C(3, 0) = 10 × 1 = 10 cách.\nXác suất: P(A) = (30 + 10) / 56 = 40 / 56 = 5/7 ≈ 0,7143 (đề làm tròn 0,7142)."
+  },
+  {
+    "id": 46,
+    "category": "Probability",
+    "question": "Một trạm cấp cứu bỏng có 4 bệnh nhân bị bỏng do lửa, 3 bệnh nhân bị bỏng do hóa chất và 5 bệnh nhân bỏng do nước sôi. Chọn ngẫu nhiên 3 bệnh nhân. Tính xác suất để cả ba bệnh nhân bị bỏng cùng một nguyên nhân?",
+    "options": [
+      "0,2727",
+      "0,0682",
+      "0,0018",
+      "Kết quả khác"
+    ],
+    "answer": 1,
+    "explanation": "Tổng số bệnh nhân là 4 + 3 + 5 = 12 người. Không gian mẫu: n(Ω) = C(12, 3) = 220.\nCả 3 bệnh nhân cùng nguyên nhân bỏng gồm 3 trường hợp:\n- Cả 3 bỏng lửa: C(4, 3) = 4 cách.\n- Cả 3 bỏng hóa chất: C(3, 3) = 1 cách.\n- Cả 3 bỏng nước sôi: C(5, 3) = 10 cách.\nXác suất: P(A) = (4 + 1 + 10) / 220 = 15 / 220 ≈ 0,0682."
+  },
+  {
+    "id": 47,
+    "category": "Probability",
+    "question": "Một trạm cấp cứu bỏng có 4 bệnh nhân bị bỏng do lửa, 3 bệnh nhân bị bỏng do hóa chất và 5 bệnh nhân bỏng do nước sôi. Chọn ngẫu nhiên 3 bệnh nhân. Tính xác suất để có đúng 1 bệnh nhân bỏng nước sôi?",
+    "options": [
+      "0,1182%",
+      "0,4773%",
+      "0,1182",
+      "0,4773"
+    ],
+    "answer": 3,
+    "explanation": "Có 5 bệnh nhân bỏng nước sôi và 4 + 3 = 7 bệnh nhân bỏng nguyên nhân khác.\n- Không gian mẫu: n(Ω) = C(12, 3) = 220.\n- Số cách chọn 1 bệnh nhân bỏng nước sôi và 2 bệnh nhân nhóm còn lại: n(A) = C(5, 1) × C(7, 2) = 5 × 21 = 105.\n- Xác suất: P(A) = 105 / 220 ≈ 0,4773."
+  },
+  {
+    "id": 48,
+    "category": "Probability",
+    "question": "Một trạm cấp cứu bỏng có 4 bệnh nhân bị bỏng do lửa, 3 bệnh nhân bị bỏng do hóa chất và 5 bệnh nhân bỏng do nước sôi. Chọn ngẫu nhiên 3 bệnh nhân. Tính xác suất để có ít nhất 1 bệnh nhân bỏng lửa?",
+    "options": [
+      "0,0068",
+      "0,2545",
+      "0,1283",
+      "0,7455"
+    ],
+    "answer": 3,
+    "explanation": "Có 4 bệnh nhân bỏng lửa và 3 + 5 = 8 bệnh nhân không bỏng lửa. Không gian mẫu: n(Ω) = C(12, 3) = 220.\nSử dụng biến cố đối lập Ā (“không có bệnh nhân nào bỏng lửa”):\n- P(Ā) = C(8, 3) / C(12, 3) = 56 / 220 ≈ 0,2545.\n- P(A) = 1 – P(Ā) = 1 – 56/220 = 164 / 220 ≈ 0,7455."
+  },
+  {
+    "id": 49,
+    "category": "Probability",
+    "question": "Một hộp chứa 8 lọ thuốc ho, 4 lọ thuốc giảm đau và 5 lọ thuốc bổ. Lấy ngẫu nhiên 3 lọ từ hộp đó. Tính xác suất để 3 lọ có nhiều nhất 2 lọ thuốc ho?",
+    "options": [
+      "0,6294",
+      "0,3706",
+      "0,0824",
+      "0,9176"
+    ],
+    "answer": 3,
+    "explanation": "Tổng số lọ là 8 + 4 + 5 = 17 lọ. Không gian mẫu: n(Ω) = C(17, 3) = 680.\nBiến cố đối lập của “có nhiều nhất 2 lọ thuốc ho” là Ā: “cả 3 lọ đều là thuốc ho”:\n- P(Ā) = C(8, 3) / C(17, 3) = 56 / 680 ≈ 0,0824.\n- P(A) = 1 – 56/680 = 624 / 680 ≈ 0,9176."
+  },
+  {
+    "id": 50,
+    "category": "Probability",
+    "question": "Một chuồng gà có 10 con gà, trong đó có 4 con gà trống. Chọn ngẫu nhiên 3 con gà trong chuồng. Tính xác suất để trong 3 con gà được chọn có nhiều nhất 1 con gà trống?",
+    "options": [
+      "0,6667",
+      "0,1667",
+      "0,5",
+      "0,5333"
+    ],
+    "answer": 0,
+    "explanation": "Chuồng có 4 gà trống và 10 – 4 = 6 gà mái. Không gian mẫu: n(Ω) = C(10, 3) = 120.\nChọn 3 con gà có nhiều nhất 1 con gà trống gồm 2 trường hợp:\n- 0 gà trống, 3 gà mái: C(4, 0) × C(6, 3) = 1 × 20 = 20 cách.\n- 1 gà trống, 2 gà mái: C(4, 1) × C(6, 2) = 4 × 15 = 60 cách.\nXác suất: P(A) = (20 + 60) / 120 = 80 / 120 = 2/3 ≈ 0,6667.\nĐÁP ÁN & GIẢI THÍCH CHI TIẾT ĐỀ CƯƠNG TOÁN XÁC SUẤT THỐNG KÊ\nPhạm vi: Từ Câu 51 đến Câu 100 (Kèm câu hỏi gốc, 4 đáp án A, B, C, D, đáp án đúng và giải thích)"
+  },
+  {
+    "id": 51,
+    "category": "Probability",
+    "question": "Một lớp học có 100 sinh viên, trong đó có: 60 sinh viên giỏi toán, 40 sinh viên giỏi ngoại ngữ và 15 sinh viên giỏi đồng thời 2 môn. Chọn ngẫu nhiên 1 sinh viên từ lớp trên, tính xác suất sinh viên này giỏi ít nhất một môn?",
+    "options": [
+      "0,4",
+      "1,0",
+      "0,85",
+      "0,6"
+    ],
+    "answer": 2,
+    "explanation": "Gọi T là biến cố sinh viên giỏi Toán (P(T) = 0,6), N là biến cố giỏi Ngoại ngữ (P(N) = 0,4), P(T·N) = 0,15. Áp dụng công thức cộng xác suất: P(T + N) = P(T) + P(N) - P(T·N) = 0,6 + 0,4 - 0,15 = 0,85."
+  },
+  {
+    "id": 52,
+    "category": "Probability",
+    "question": "Một lớp học có 100 sinh viên, trong đó có: 60 sinh viên giỏi toán, 40 sinh viên giỏi ngoại ngữ và 15 sinh viên giỏi đồng thời 2 môn. Chọn ngẫu nhiên sinh viên từ lớp trên, tính xác suất sinh viên này không giỏi môn nào?",
+    "options": [
+      "0,85",
+      "0,15",
+      "0",
+      "0,6"
+    ],
+    "answer": 1,
+    "explanation": "Biến cố không giỏi môn nào là biến cố đối lập của giỏi ít nhất một môn (câu 51). Do đó P = 1 - 0,85 = 0,15."
+  },
+  {
+    "id": 53,
+    "category": "Probability",
+    "question": "Một lớp học có 100 sinh viên, trong đó có: 60 sinh viên giỏi toán, 40 sinh viên giỏi ngoại ngữ và 15 sinh viên giỏi đồng thời 2 môn. Chọn ngẫu nhiên 2 sinh viên từ lớp trên, tính xác suất cả 2 sinh viên này không giỏi một môn nào?",
+    "options": [
+      "0,02121",
+      "0,0225",
+      "0,7225",
+      "0,15"
+    ],
+    "answer": 0,
+    "explanation": "Số sinh viên không giỏi môn nào là 100 × 0,15 = 15 người. Chọn ngẫu nhiên 2 người trong 15 người này từ tổng 100 sinh viên: P = C(15, 2) / C(100, 2) = 105 / 4950 ≈ 0,02121."
+  },
+  {
+    "id": 54,
+    "category": "Probability",
+    "question": "Một lớp học có 100 sinh viên, trong đó có: 60 sinh viên giỏi toán, 40 sinh viên giỏi ngoại ngữ và 15 sinh viên giỏi đồng thời 2 môn. Chọn ngẫu nhiên 2 sinh viên từ lớp trên, tính xác suất để trong 2 sinh viên này có 1 sinh viên chỉ giỏi toán và 1 sinh viên chỉ giỏi ngoại ngữ?",
+    "options": [
+      "0,9788",
+      "0,225",
+      "0,2272",
+      "0,4848"
+    ],
+    "answer": 2,
+    "explanation": "Số sinh viên chỉ giỏi Toán là 60 - 15 = 45; chỉ giỏi Ngoại ngữ là 40 - 15 = 25. Xác suất chọn 1 người chỉ giỏi Toán và 1 người chỉ giỏi Ngoại ngữ: P = [C(45, 1) × C(25, 1)] / C(100, 2) = 1125 / 4950 ≈ 0,22727 (làm tròn 0,2272)."
+  },
+  {
+    "id": 55,
+    "category": "Probability",
+    "question": "Một địa phương có tổng dân số là 1000 người, số người bị bệnh tim là 40 người, số người bị huyết áp là 70 người, vừa tim vừa huyết áp là 20 người. Chọn 3 người từ địa phương trên, tính xác suất cả 3 người này không bị bệnh nào (không tim và không huyết áp)?",
+    "options": [
+      "0,7533",
+      "0,1283",
+      "0,9999",
+      "0,2465"
+    ],
+    "answer": 0,
+    "explanation": "Số người bị ít nhất một bệnh là 40 + 70 - 20 = 90 người => Số người khỏe mạnh là 1000 - 90 = 910 người. Chọn 3 người khỏe mạnh: P = C(910, 3) / C(1000, 3) ≈ 0,7533."
+  },
+  {
+    "id": 56,
+    "category": "Probability",
+    "question": "Nếu A1 và A2 là hai biến cố xung khắc thì:",
+    "options": [
+      "P (A1 +A2) = P(A1) + P(A2)",
+      "P (A1. A2) =P(A1). P(A2)",
+      "P (A1 + A2) = 1 – P (A1.A2)",
+      "P (A1+ A2) = P (A1.A2)"
+    ],
+    "answer": 0,
+    "explanation": "Theo định lý cộng xác suất cho hai biến cố xung khắc (không đồng thời xảy ra), xác suất của tổng bằng tổng các xác suất."
+  },
+  {
+    "id": 57,
+    "category": "Probability",
+    "question": "Nếu A1 và A2 là hai biến cố bất kỳ, ta có:",
+    "options": [
+      "P (A1. A2) =P(A1). P(A2)",
+      "P (A1 +A2) = P(A1) + P(A2) – P (A1. A2)",
+      "P (A1 + A2) = P (A1) +P (A2)",
+      "P (A1+A2) = 1 – P (A1.A2)"
+    ],
+    "answer": 1,
+    "explanation": "Đây là công thức cộng xác suất tổng quát áp dụng cho hai biến cố bất kỳ."
+  },
+  {
+    "id": 58,
+    "category": "Probability",
+    "question": "Với A1 và A2 là hai biến cố độc lập, ta luôn có:",
+    "options": [
+      "P (A1. A2) = P(A1). P(A2)",
+      "P (A1. A2) = 1 – P (A1)",
+      "P (A1. A2) = 1 - P (A1)",
+      "P (A1. A2) =P(A1) + P(A2) - P(A1). P(A2)"
+    ],
+    "answer": 0,
+    "explanation": "Theo định lý nhân xác suất cho hai biến cố độc lập, xác suất của tích bằng tích các xác suất."
+  },
+  {
+    "id": 59,
+    "category": "Probability",
+    "question": "Nếu A1 và A2 là hai biến cố bất kỳ, ta có:",
+    "options": [
+      "P (A1. A2) = 1 + P (A1.A2)",
+      "P (A1 + A2) = P (A1) +P (A2)",
+      "P (A1. A2) =P(A1). P(A2)",
+      "P (A1. A2) = P(A1). P(A2/A1)"
+    ],
+    "answer": 3,
+    "explanation": "Đây là công thức nhân xác suất tổng quát (sử dụng xác suất có điều kiện)."
+  },
+  {
+    "id": 60,
+    "category": "Probability",
+    "question": "Chọn ngẫu nhiên 3 con gà từ một chuồng gà. Xác suất chọn 3 con gà không có con trống nào là 0,2637. Xác suất chọn 3 con gà có đúng 1 gà trống là 0,1099. Tính xác suất chọn 3 gà có nhiều nhất 1 gà trống?",
+    "options": [
+      "0,4168",
+      "0,159",
+      "0,0290",
+      "0,3736"
+    ],
+    "answer": 3,
+    "explanation": "Biến cố 'nhiều nhất 1 gà trống' gồm 2 trường hợp xung khắc: 0 gà trống hoặc đúng 1 gà trống. Vậy P = 0,2637 + 0,1099 = 0,3736."
+  },
+  {
+    "id": 61,
+    "category": "Probability",
+    "question": "Gieo 1 con xúc xắc, tính xác suất xuất hiện mặt có số chấm lớn hơn 4?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/6",
+      "0,0"
+    ],
+    "answer": 1,
+    "explanation": "Không gian mẫu có 6 mặt {1, 2, 3, 4, 5, 6}. Các mặt có số chấm lớn hơn 4 là {5, 6} (2 kết quả thuận lợi). Xác suất P = 2/6 = 1/3."
+  },
+  {
+    "id": 62,
+    "category": "Probability",
+    "question": "Gieo 1 con xúc xắc, tính xác suất xuất hiện mặt có số chấm là bội của 3?",
+    "options": [
+      "0,0",
+      "1/3",
+      "1/6",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "Các mặt có số chấm là bội của 3 gồm {3, 6} (2 kết quả thuận lợi trên 6 mặt). Xác suất P = 2/6 = 1/3."
+  },
+  {
+    "id": 63,
+    "category": "Probability",
+    "question": "Tỉ lệ bị bệnh tim ở một địa phương là 10%, tỉ lệ bị bệnh huyết áp 8%, tỉ lệ bị đồng thời hai bệnh là 3%. Một người đến từ địa phương đó, tính xác suất để người này bị ít nhất một bệnh?",
+    "options": [
+      "18%",
+      "15%",
+      "85%",
+      "21%"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng công thức cộng xác suất: P(T + H) = P(T) + P(H) - P(T·H) = 10% + 8% - 3% = 15%."
+  },
+  {
+    "id": 64,
+    "category": "Probability",
+    "question": "Tỉ lệ bị bệnh tim ở một địa phương là 10%, tỉ lệ bị bệnh huyết áp 8%, tỉ lệ bị đồng thời hai bệnh là 3%. Một người đến từ địa phương đó, tính xác suất để người này không bị bệnh nào (không tim và không huyết áp)?",
+    "options": [
+      "85%",
+      "15%",
+      "0,21",
+      "0,085"
+    ],
+    "answer": 0,
+    "explanation": "Biến cố không mắc bệnh nào là biến cố đối lập của biến cố mắc ít nhất 1 bệnh (câu 63): P = 100% - 15% = 85%."
+  },
+  {
+    "id": 65,
+    "category": "Probability",
+    "question": "Có hai bác sĩ cùng chẩn đoán bệnh cho 1 bệnh nhân. Khả năng chẩn đoán đúng của 2 bác sĩ lần lượt là 0,7 và 0,75. Tính xác suất để cả 2 bác sĩ cùng chẩn đoán đúng?",
+    "options": [
+      "0,0925",
+      "0,525",
+      "0,175",
+      "0,075"
+    ],
+    "answer": 1,
+    "explanation": "Hai bác sĩ chẩn đoán độc lập nên áp dụng công thức nhân: P(A1·A2) = P(A1) × P(A2) = 0,7 × 0,75 = 0,525."
+  },
+  {
+    "id": 66,
+    "category": "Probability",
+    "question": "Có hai bác sĩ cùng chẩn đoán bệnh cho 1 bệnh nhân. Khả năng chẩn đoán đúng của 2 bác sĩ lần lượt là 0,8 và 0,75. Tính xác suất chỉ bác sĩ 1 đúng?",
+    "options": [
+      "0,65",
+      "0,8",
+      "0,2",
+      "0,35"
+    ],
+    "answer": 2,
+    "explanation": "Chỉ bác sĩ 1 đúng nghĩa là bác sĩ 1 chẩn đoán đúng và bác sĩ 2 chẩn đoán sai: P = 0,8 × (1 - 0,75) = 0,8 × 0,25 = 0,2."
+  },
+  {
+    "id": 67,
+    "category": "Probability",
+    "question": "Có hai bác sĩ cùng chẩn đoán bệnh cho 1 bệnh nhân. Khả năng chẩn đoán đúng của 2 bác sĩ lần lượt là 0,7 và 0,75. Tính xác suất để ít nhất có 1 bác sĩ chẩn đoán đúng.",
+    "options": [
+      "0,525",
+      "0,225",
+      "0,475",
+      "0,925"
+    ],
+    "answer": 3,
+    "explanation": "Dùng biến cố đối lập (cả 2 bác sĩ đều chẩn đoán sai): P = 1 - (1 - 0,7) × (1 - 0,75) = 1 - 0,3 × 0,25 = 0,925."
+  },
+  {
+    "id": 68,
+    "category": "Probability",
+    "question": "Có hai bác sĩ cùng chẩn đoán bệnh cho 1 bệnh nhân. Khả năng chẩn đoán đúng của 2 bác sĩ lần lượt là 0,8 và 0,75. Tính xác suất để chỉ có 1 bác sĩ chẩn đoán đúng.",
+    "options": [
+      "0,35",
+      "0,8",
+      "0,2",
+      "0,65"
+    ],
+    "answer": 0,
+    "explanation": "Chỉ có 1 bác sĩ đúng gồm 2 trường hợp: (BS 1 đúng, BS 2 sai) hoặc (BS 1 sai, BS 2 đúng). Vậy P = 0,8 × 0,25 + 0,2 × 0,75 = 0,2 + 0,15 = 0,35."
+  },
+  {
+    "id": 69,
+    "category": "Probability",
+    "question": "Tỉ lệ bị tim là 0,03; tỉ lệ viêm gan là 0,01; trong số người viêm gan có 20% bị tim. Chọn ngẫu nhiên 1 người, tính xác suất người này bị ít nhất 1 bệnh?",
+    "options": [
+      "0,02",
+      "0,034",
+      "0,038",
+      "kết quả khác"
+    ],
+    "answer": 2,
+    "explanation": "Gọi T là bị tim (0,03), G là viêm gan (0,01), P(T|G) = 0,2. Xác suất vừa tim vừa gan: P(T·G) = P(G) × P(T|G) = 0,01 × 0,2 = 0,002. Xác suất bị ít nhất 1 bệnh: P(T + G) = 0,03 + 0,01 - 0,002 = 0,038."
+  },
+  {
+    "id": 70,
+    "category": "Probability",
+    "question": "Tỉ lệ bị tim là 0,03; tỉ lệ viêm gan là 0,01; trong số người viêm gan có 20% bị tim. Chọn ngẫu nhiên 1 người, tính xác suất người này không bị bệnh nào (không viêm gan và không bị tim)?",
+    "options": [
+      "0,034",
+      "0,966",
+      "0,038",
+      "0,962"
+    ],
+    "answer": 3,
+    "explanation": "Biến cố đối lập với bị ít nhất 1 bệnh ở câu 69: P = 1 - 0,038 = 0,962."
+  },
+  {
+    "id": 71,
+    "category": "Probability",
+    "question": "Ba bác sĩ khám bệnh độc lập nhau. Khả năng chẩn đoán sai của các bác sĩ tương ứng là 5%, 10% và 15%. Ba người đã khám cho một bệnh nhân. Tính xác suất có 1 bác sĩ chẩn đoán đúng?",
+    "options": [
+      "0,01425",
+      "0,02525",
+      "0,9925",
+      "0,0075"
+    ],
+    "answer": 1,
+    "explanation": "Xác suất đúng tương ứng là 0,95; 0,90; 0,85 và sai là 0,05; 0,10; 0,15. Xác suất có đúng 1 bác sĩ đúng: P = 0,95×0,10×0,15 + 0,05×0,90×0,15 + 0,05×0,10×0,85 = 0,01425 + 0,00675 + 0,00425 = 0,02525."
+  },
+  {
+    "id": 72,
+    "category": "Probability",
+    "question": "Ba bác sĩ khám bệnh độc lập nhau. Khả năng chẩn đoán sai của các bác sĩ tương ứng là 5%, 10% và 15%. Ba người đã khám cho một bệnh nhân. Tính xác suất có 2 bác sĩ chẩn đoán đúng?",
+    "options": [
+      "0,9993",
+      "0,1283",
+      "0,0068",
+      "0,2473"
+    ],
+    "answer": 3,
+    "explanation": "Xác suất có đúng 2 bác sĩ đúng: P = 0,95×0,90×0,15 + 0,95×0,10×0,85 + 0,05×0,90×0,85 = 0,12825 + 0,08075 + 0,03825 = 0,24725 ≈ 0,2473."
+  },
+  {
+    "id": 73,
+    "category": "Probability",
+    "question": "Cho 2 thùng hàng, mỗi thùng có 10 sản phẩm, trong đó thùng thứ nhất có 3 phế phẩm và thùng thứ hai có 4 phế phẩm. Lấy từ mỗi thùng ra 1 sản phẩm. Tính xác suất hai sản phẩm lấy ra là hai phế phẩm?",
+    "options": [
+      "0,012",
+      "0,07",
+      "0,12",
+      "0,7"
+    ],
+    "answer": 2,
+    "explanation": "Xác suất lấy phế phẩm ở thùng 1 là 3/10 = 0,3; ở thùng 2 là 4/10 = 0,4. Lấy được hai phế phẩm: P = 0,3 × 0,4 = 0,12."
+  },
+  {
+    "id": 74,
+    "category": "Probability",
+    "question": "Cho 2 thùng hàng, mỗi thùng có 10 sản phẩm, trong đó thùng thứ nhất có 3 phế phẩm và thùng thứ hai có 4 phế phẩm. Lấy từ mỗi thùng ra 1 sản phẩm. Tính xác suất hai sản phẩm lấy ra là hai sản phẩm cùng loại?",
+    "options": [
+      "0,12",
+      "0,7",
+      "0,54",
+      "0,07"
+    ],
+    "answer": 2,
+    "explanation": "Hai sản phẩm cùng loại gồm 2 trường hợp: (2 phế phẩm) hoặc (2 chính phẩm). Vậy P = 0,3 × 0,4 + 0,7 × 0,6 = 0,12 + 0,42 = 0,54."
+  },
+  {
+    "id": 75,
+    "category": "Probability",
+    "question": "Trong điều trị bệnh lao có hiện tượng kháng thuốc. Gọi A là hiện tượng “kháng INH của vi khuẩn lao”, B là hiện tượng “kháng PAS của vi khuẩn lao”, C là hiện tượng “kháng Streptomycin của vi khuẩn lao”. Qua theo dõi, biết khả năng kháng INH, PAS và Streptomycin của vi khuẩn lao lần lượt là 20%, 40% và 30% và việc kháng các loại thuốc khác nhau là độc lập với nhau. Nếu phối hợp cả ba loại thuốc trên thì khả năng khỏi bệnh là bao nhiêu?",
+    "options": [
+      "0,976",
+      "24%",
+      "9,76%",
+      "90%"
+    ],
+    "answer": 0,
+    "explanation": "Điều trị thất bại khi vi khuẩn kháng đồng thời cả 3 loại thuốc: P(thất bại) = 0,2 × 0,4 × 0,3 = 0,024. Khả năng khỏi bệnh (ít nhất 1 thuốc có tác dụng): P = 1 - 0,024 = 0,976."
+  },
+  {
+    "id": 76,
+    "category": "Probability",
+    "question": "Dùng 3 loại thuốc A, B, C để điều trị. Tỷ lệ khỏi bệnh khi dùng từng loại thuốc để điều trị lần lượt là 85%, 90%, 95%. Nếu dùng cả 3 loại thuốc phối hợp điều trị thì tỷ lệ khỏi bệnh là bao nhiêu? (bỏ qua sự tương tác giữa các loại thuốc)",
+    "options": [
+      "0,72675",
+      "0,00075",
+      "0,99925",
+      "2,7%"
+    ],
+    "answer": 2,
+    "explanation": "Tỷ lệ không khỏi bệnh khi dùng từng thuốc là 0,15; 0,10; 0,05. Khi phối hợp cả 3 thuốc, tỷ lệ khỏi bệnh là: P = 1 - (0,15 × 0,10 × 0,05) = 1 - 0,00075 = 0,99925."
+  },
+  {
+    "id": 77,
+    "category": "Probability",
+    "question": "Lớp Dược I có 50 sinh viên, số sinh viên nam là 10 người. Số nam sinh viên bị cận là 4 người. Chọn ngẫu nhiên 1 người từ lớp trên, biết chọn được sinh viên nam, tính xác suất sinh viên được chọn là bị cận?",
+    "options": [
+      "0,4",
+      "0,08",
+      "0,2",
+      "0,8"
+    ],
+    "answer": 0,
+    "explanation": "Không gian mẫu thu hẹp còn 10 sinh viên nam, trong đó có 4 người bị cận. Xác suất có điều kiện: P(Cận | Nam) = 4 / 10 = 0,4."
+  },
+  {
+    "id": 78,
+    "category": "Probability",
+    "question": "Lớp Dược II có 50 sinh viên, số sinh viên nam là 10 người. Số nam sinh viên bị cận là 4 người. Chọn ngẫu nhiên 1 người từ lớp trên, biết chọn được sinh viên nam, tính xác suất sinh viên được chọn không bị cận?",
+    "options": [
+      "0,92",
+      "0,8",
+      "0,6",
+      "0,2"
+    ],
+    "answer": 2,
+    "explanation": "Trong 10 sinh viên nam có 10 - 4 = 6 người không bị cận. Vậy P(Không cận | Nam) = 6 / 10 = 0,6."
+  },
+  {
+    "id": 79,
+    "category": "Probability",
+    "question": "Một thùng hàng có 30 gói hàng, trong đó có đúng 10 gói loại A và 20 loại B. Loại A có 4 gói hỏng, loại B có 6 gói hỏng. Chọn ngẫu nhiên từ thùng này ra 1 gói hàng, biết lấy đúng loại A, tính xác suất gói hàng bị hỏng?",
+    "options": [
+      "0,1333",
+      "0,3333",
+      "0,2",
+      "0,4"
+    ],
+    "answer": 3,
+    "explanation": "Biết lấy đúng loại A (gồm 10 gói, trong đó có 4 gói hỏng): P(Hỏng | A) = 4 / 10 = 0,4."
+  },
+  {
+    "id": 80,
+    "category": "Probability",
+    "question": "Một thùng hàng có 30 gói hàng, trong đó có đúng 10 gói loại A và 20 loại B. Loại A có 4 gói hỏng, loại B có 6 gói hỏng. Chọn ngẫu nhiên từ thùng ra 1 gói hàng, biết lấy đúng loại A, tính xác suất gói hàng không bị hỏng?",
+    "options": [
+      "0,8667",
+      "0,6667",
+      "0,6",
+      "0,8"
+    ],
+    "answer": 2,
+    "explanation": "Trong 10 gói loại A có 10 - 4 = 6 gói không hỏng: P(Không hỏng | A) = 6 / 10 = 0,6."
+  },
+  {
+    "id": 81,
+    "category": "Probability",
+    "question": "Có tất cả 30 ô tô, trong đó 10 ô tô có máy điều hòa, 20 ô tô có máy chơi nhạc và 5 ô tô vừa có máy điều hòa vừa có máy chơi nhạc. Chọn ngẫu nhiên một ô tô, biết xe này có máy điều hòa, tính xác suất nó đồng thời có máy chơi nhạc?",
+    "options": [
+      "2",
+      "0,6667",
+      "0,5",
+      "0,1667"
+    ],
+    "answer": 2,
+    "explanation": "Gọi Đ là biến cố xe có điều hòa (10 xe), N là xe có máy chơi nhạc (20 xe). Xác suất có điều kiện: P(N | Đ) = 5 / 10 = 0,5."
+  },
+  {
+    "id": 82,
+    "category": "Probability",
+    "question": "Một bộ bài có 52 lá bài. Rút ngẫu nhiên ra 1 lá bài. Tính xác suất rút được con “át” (còn có tên khác là ách hoặc xì), biết lá bài rút ra là lá bài màu đen.",
+    "options": [
+      "1/2",
+      "1/52",
+      "1/13",
+      "1/26"
+    ],
+    "answer": 2,
+    "explanation": "Bộ bài 52 lá có 26 lá màu đen (13 bích, 13 chuồn), trong đó có 2 con Át đen (Át bích và Át chuồn). Xác suất P = 2 / 26 = 1/13."
+  },
+  {
+    "id": 83,
+    "category": "Probability",
+    "question": "Một người do vô ý nhầm lẫn, nên để chung hai loại thuốc có bề ngoài khá giống nhau vào chung một lọ. Loại A có đúng 8 viên, loại B có đúng 2 viên. Mỗi lần người này uống 1 viên thuốc. Tính xác suất người này uống đúng 1 viên thuốc loại A trong lần uống thứ hai, biết rằng trước đó người này đã uống đúng 1 viên thuốc loại A trong đợt uống thứ nhất.",
+    "options": [
+      "8/9",
+      "7/9",
+      "0,7",
+      "0,8"
+    ],
+    "answer": 1,
+    "explanation": "Sau lần uống thứ nhất đã lấy ra 1 viên loại A, trong lọ còn lại 9 viên (gồm 7 viên loại A và 2 viên loại B). Xác suất lần 2 uống đúng viên loại A là 7/9."
+  },
+  {
+    "id": 84,
+    "category": "Probability",
+    "question": "Một xã có tỷ lệ người bị sốt rét là 20%, tỷ lệ lách to là 30%, trong số người bị sốt rét có 80% bị lách to. Một người đến ngẫu nhiên từ xã đó, biết rằng người này bị lách to, tính khả năng người này bị sốt rét?",
+    "options": [
+      "0,8",
+      "0,2",
+      "0,8333",
+      "0,5333"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng công thức Bayes: P(Sốt | Lách to) = [P(Sốt) × P(Lách to | Sốt)] / P(Lách to) = (0,20 × 0,80) / 0,30 = 0,16 / 0,30 ≈ 0,5333."
+  },
+  {
+    "id": 85,
+    "category": "Probability",
+    "question": "Một xã có tỷ lệ người bị sốt rét là 20%, tỷ lệ lách to là 30%, trong số người bị sốt rét có 80% bị lách to. Một người đến ngẫu nhiên từ xã đó, biết rằng người này bị lách to, tính khả năng người này không bị sốt rét?",
+    "options": [
+      "0,1667",
+      "0,4667",
+      "0,2",
+      "0,8"
+    ],
+    "answer": 1,
+    "explanation": "Biến cố đối lập của câu 84 (trong nhóm người bị lách to): P(Không sốt | Lách to) = 1 - 0,5333 = 0,4667."
+  },
+  {
+    "id": 86,
+    "category": "Probability",
+    "question": "Trong một khu dân cư, 25% được tiêm vacxin A, 40% vacxin B, 10% vacxin A và vacxin B. Người ta chọn ngẫu nhiên một người từ khu dân cư đó, giả sử người này có tiêm vacxin A, tính xác suất người đó có tiêm loại B?",
+    "options": [
+      "0,625",
+      "Kết quả khác",
+      "1,6",
+      "0,4"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng công thức xác suất có điều kiện: P(B | A) = P(A·B) / P(A) = 0,10 / 0,25 = 0,4."
+  },
+  {
+    "id": 87,
+    "category": "Probability",
+    "question": "Có hai bác sĩ cùng chẩn đoán bệnh cho 1 bệnh nhân. Khả năng chẩn đoán đúng của 2 bác sĩ lần lượt là 0,7 và 0,75. Biết rằng 2 bác sĩ có 1 người chẩn đoán đúng, tính xác suất để bác sĩ 2 chẩn đoán đúng?",
+    "options": [
+      "0,5625",
+      "0,4",
+      "0,225",
+      "0,4375"
+    ],
+    "answer": 0,
+    "explanation": "Xác suất có đúng 1 bác sĩ đúng là P(H) = 0,7×0,25 + 0,3×0,75 = 0,175 + 0,225 = 0,4. Xác suất bác sĩ 2 đúng trong điều kiện đó: P = 0,225 / 0,4 = 0,5625."
+  },
+  {
+    "id": 88,
+    "category": "Probability",
+    "question": "Ba bác sĩ khám bệnh độc lập nhau. Khả năng chẩn đoán sai của các bác sĩ tương ứng là 5%, 10% và 15%. Ba người đã khám cho một bệnh nhân. Tính xác suất bác sĩ thứ hai chẩn đoán sai, biết rằng có một bác sĩ chẩn đoán đúng?",
+    "options": [
+      "0,02525",
+      "0,2673",
+      "0,0185",
+      "0,7327"
+    ],
+    "answer": 3,
+    "explanation": "Từ câu 71, xác suất có 1 bác sĩ đúng là P(H) = 0,02525. Trong đó các trường hợp bác sĩ 2 chẩn đoán sai là (BS 1 đúng) hoặc (BS 3 đúng): 0,01425 + 0,00425 = 0,0185. Xác suất cần tìm: P = 0,0185 / 0,02525 ≈ 0,7327."
+  },
+  {
+    "id": 89,
+    "category": "Probability",
+    "question": "Ba bác sĩ khám bệnh độc lập nhau. Khả năng chẩn đoán sai của các bác sĩ tương ứng là 5%, 10% và 15%. Ba người đã khám cho một bệnh nhân. Tính xác suất bác sĩ thứ nhất chẩn đoán đúng, biết rằng có hai bác sĩ chẩn đoán đúng.",
+    "options": [
+      "0,8453",
+      "0,99925",
+      "0,24725",
+      "0,2673"
+    ],
+    "answer": 0,
+    "explanation": "Từ câu 72, xác suất có 2 bác sĩ đúng là P(K) = 0,24725. Các trường hợp bác sĩ 1 đúng trong đó gồm (BS 1, 2 đúng) hoặc (BS 1, 3 đúng): 0,12825 + 0,08075 = 0,209. Xác suất cần tìm: P = 0,209 / 0,24725 ≈ 0,8453."
+  },
+  {
+    "id": 90,
+    "category": "Probability",
+    "question": "Chọn câu sai khi nói về dãy phép thử Bernoulli:",
+    "options": [
+      "Gọi p là xác suất xảy ra biến cố A của phép thử, thì 1-p là xác suất xảy ra biến cố đối lập của A",
+      "Mỗi phép thử sẽ có thể xảy ra nhiều hơn hai kết cục và chúng không xung khắc nhau",
+      "Các phép thử phải độc lập với nhau",
+      "Mỗi phép thử chỉ có thể xảy ra hai biến cố và hai biến cố đó phải đối lập nhau"
+    ],
+    "answer": 1,
+    "explanation": "Phát biểu A sai vì theo định nghĩa dãy phép thử Bernoulli, mỗi phép thử chỉ có đúng 2 kết cục đối lập nhau (A và không A)."
+  },
+  {
+    "id": 91,
+    "category": "Probability",
+    "question": "Trong công thức Bernoulli dùng tính xác suất xảy ra biến cố A trong n lần thử: P_A(n, k, p) = C(n,k) p^k (1-p)^(n-k)",
+    "options": [
+      "k là số lần xảy ra biến cố A trong n lần thử và 1- p là xác suất xảy ra A trong 1 lần thử",
+      "p là xác suất xảy ra biến cố A và 1- p là xác suất xảy ra biến cố đối lập của A trong 1 lần thử",
+      "k là số lần xảy ra biến cố không A trong n lần thử",
+      "n lần thử không cần độc lập nhau và xác suất p có thể thay đổi"
+    ],
+    "answer": 1,
+    "explanation": "Đúng theo định nghĩa các tham số trong công thức Bernoulli."
+  },
+  {
+    "id": 92,
+    "category": "Probability",
+    "question": "Một bà mẹ sinh 2 con. Giả sử xác suất sinh con trai là 0,51. Tính xác suất để trong hai người con được sinh đó có đúng 1 con trai?",
+    "options": [
+      "0,4998",
+      "0,2499",
+      "0,2401",
+      "0,2601"
+    ],
+    "answer": 0,
+    "explanation": "Áp dụng công thức Bernoulli với n = 2, k = 1, p = 0,51: P_2(1) = C(2,1) × 0,51^1 × 0,49^1 = 2 × 0,51 × 0,49 = 0,4998."
+  },
+  {
+    "id": 93,
+    "category": "Probability",
+    "question": "Một bà mẹ sinh 2 con. Giả sử xác suất sinh con trai là 0,51. Tính xác suất để trong hai người con được sinh đó có đúng 2 con trai?",
+    "options": [
+      "0,2401",
+      "0,2601",
+      "0,4998",
+      "0,2499"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng công thức Bernoulli với n = 2, k = 2, p = 0,51: P_2(2) = C(2,2) × 0,51^2 × 0,49^0 = 0,51^2 = 0,2601."
+  },
+  {
+    "id": 94,
+    "category": "Probability",
+    "question": "Một máy dập thuốc viên có tỷ lệ viên đạt chất lượng là 99%. Chọn ngẫu nhiên ra 20 viên thuốc được máy đó sản xuất. Tính xác suất để trong 20 viên được chọn có đúng 1 viên không đạt chất lượng?",
+    "options": [
+      "0,0068",
+      "0,01",
+      "0,1652",
+      "0,9999"
+    ],
+    "answer": 2,
+    "explanation": "Tỷ lệ viên không đạt chất lượng là p = 1 - 0,99 = 0,01. Với n = 20, k = 1: P_20(1) = C(20,1) × 0,01^1 × 0,99^19 = 20 × 0,01 × 0,826168 ≈ 0,1652."
+  },
+  {
+    "id": 95,
+    "category": "Probability",
+    "question": "Một xí nghiệp sản xuất thuốc cho biết có 10% lọ thuốc không đạt tiêu chuẩn. Lấy ngẫu nhiên 10 lọ thuốc. Tính xác suất một lọ không đạt tiêu chuẩn?",
+    "options": [
+      "0,9993",
+      "0,0001",
+      "0,3874",
+      "0,6126"
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng công thức Bernoulli với n = 10, k = 1, p = 0,1: P_10(1) = C(10,1) × 0,1^1 × 0,9^9 = 10 × 0,1 × 0,38742 ≈ 0,3874."
+  },
+  {
+    "id": 96,
+    "category": "Probability",
+    "question": "Một lô chuột có rất nhiều chuột. Tỉ lệ chuột bị bệnh trong lô là 0,05. Chọn ngẫu nhiên ra 3 con chuột. Tính xác suất để 3 chuột đó có đúng 1 chuột bị bệnh?",
+    "options": [
+      "0,05",
+      "0,8646",
+      "0,1354",
+      "0,015"
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng công thức Bernoulli với n = 3, k = 1, p = 0,05: P_3(1) = C(3,1) × 0,05^1 × 0,95^2 = 3 × 0,05 × 0,9025 = 0,135375 ≈ 0,1354."
+  },
+  {
+    "id": 97,
+    "category": "Probability",
+    "question": "Trong một khu dân cư, 30% được tiêm vacxin A, 40% vacxin B, 10% vacxin A và vacxin B. Chọn ngẫu nhiên 3 người từ địa phương đó, tính xác suất để có đúng 1 người có tiêm vacxin?",
+    "options": [
+      "0,189",
+      "0,8",
+      "0,288",
+      "Kết quả khác"
+    ],
+    "answer": 2,
+    "explanation": "Xác suất 1 người có tiêm vacxin (A hoặc B): p = 0,3 + 0,4 - 0,1 = 0,6. Chọn 3 người, có đúng 1 người tiêm: P_3(1) = C(3,1) × 0,6^1 × 0,4^2 = 3 × 0,6 × 0,16 = 0,288."
+  },
+  {
+    "id": 98,
+    "category": "Probability",
+    "question": "Một xí nghiệp sản xuất thuốc cho biết có 10% lọ thuốc không đạt tiêu chuẩn. Lấy ngẫu nhiên 10 lọ thuốc. Tính xác suất có ít nhất một lọ không đạt tiêu chuẩn?",
+    "options": [
+      "0,3874",
+      "0,3487",
+      "0,0068",
+      "0,6513"
+    ],
+    "answer": 3,
+    "explanation": "Dùng biến cố đối lập (không có lọ nào hỏng, tức cả 10 lọ đều đạt tiêu chuẩn): P = 1 - P_10(0) = 1 - 0,9^10 ≈ 1 - 0,34868 = 0,6513."
+  },
+  {
+    "id": 99,
+    "category": "Probability",
+    "question": "Một xí nghiệp sản xuất thuốc cho biết có 10% lọ thuốc không đạt tiêu chuẩn. Lấy ngẫu nhiên 10 lọ thuốc. Tính xác suất có nhiều nhất 9 lọ đạt tiêu chuẩn?",
+    "options": [
+      "0,6513",
+      "0,0068",
+      "0,3486",
+      "0,1283"
+    ],
+    "answer": 0,
+    "explanation": "'Có nhiều nhất 9 lọ đạt tiêu chuẩn' tương đương với 'có ít nhất 1 lọ không đạt tiêu chuẩn' (đối lập với cả 10 lọ đều đạt tiêu chuẩn): P = 1 - 0,9^10 ≈ 0,6513."
+  },
+  {
+    "id": 100,
+    "category": "Probability",
+    "question": "Theo kết quả điều tra về bệnh lao, tỷ lệ người bị lao ở một địa phương là 0,001. Khi khám 10 người ở địa phương đó, mấy người bị lao có khả năng cao nhất?",
+    "options": [
+      "0",
+      "10",
+      "1",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Số người mắc bệnh có khả năng cao nhất (Mode m0) thỏa mãn: np - q ≤ m0 ≤ np + p. Ta có np - q = 10 × 0,001 - 0,999 = -0,989 và np + p = 0,01 + 0,001 = 0,011. Số nguyên duy nhất nằm trong khoảng [-0,989; 0,011] là m0 = 0.\nĐÁP ÁN VÀ LỜI GIẢI CHI TIẾT ĐỀ CƯƠNG ÔN TẬP\nMÔN: TOÁN XÁC SUẤT THỐNG KÊ (CÂU 101 – 150)"
+  },
+  {
+    "id": 101,
+    "category": "Probability",
+    "question": "Một lô chuột chứa rất nhiều chuột. Tỉ lệ chuột bị bệnh X là 0,1. Chọn 10 con chuột, tính xác suất có từ 1 đến 2 chuột bị X?",
+    "options": [
+      "0,1937",
+      "0,5811",
+      "0,3874",
+      "0,6894"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng công thức Bernoulli với n = 10, p = 0,1:\nP(1 ≤ X ≤ 2) = P₁₀(1) + P₁₀(2) = C₁₀¹ · (0,1)¹ · (0,9)⁹ + C₁₀² · (0,1)² · (0,9)⁸\n= 10 · 0,1 · 0,38742 + 45 · 0,01 · 0,43047 = 0,38742 + 0,19371 = 0,58113 ≈ 0,5811."
+  },
+  {
+    "id": 102,
+    "category": "Probability",
+    "question": "Một lô chuột chứa rất nhiều chuột. Tỉ lệ chuột bị bệnh X là 0,1. Chọn ít nhất bao nhiêu con chuột để xác suất không có chuột nào bị X không lớn hơn 0,2?",
+    "options": [
+      "16",
+      "22",
+      "15",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "Xác suất không có chuột nào bị bệnh X trong n con là Pₙ(0) = (1 - 0,1)ⁿ = 0,9ⁿ.\nTheo đề bài: 0,9ⁿ ≤ 0,2 ⇔ n ≥ ln(0,2) / ln(0,9) ≈ 15,276.\nVì n là số nguyên nên chọn ít nhất n = 16 con chuột."
+  },
+  {
+    "id": 103,
+    "category": "Probability",
+    "question": "Giả sử tỷ lệ viên thuốc bị sứt mẻ của máy dập A là p = 0,12. Quan sát tối thiểu mấy viên để xác suất có ít nhất 1 viên bị sứt mẻ không bé hơn 0,95?",
+    "options": [
+      "25 viên",
+      "24 viên",
+      "23 viên",
+      "Kết quả khác"
+    ],
+    "answer": 1,
+    "explanation": "Xác suất có ít nhất 1 viên sứt mẻ là 1 - (1 - 0,12)ⁿ = 1 - 0,88ⁿ ≥ 0,95\n⇔ 0,88ⁿ ≤ 0,05 ⇔ n ≥ ln(0,05) / ln(0,88) ≈ 23,44.\nVì n nguyên nên phải quan sát tối thiểu n = 24 viên."
+  },
+  {
+    "id": 104,
+    "category": "Probability",
+    "question": "Một vùng dân số có 60% đàn ông và 40% là phụ nữ. Tỷ lệ loạn sắc của đàn ông là 4% và của phụ nữ là 0,5%. Chọn ngẫu nhiên một người trong vùng dân cư đó, tính xác suất người này bị loạn sắc?",
+    "options": [
+      "0,24",
+      "0,026",
+      "0,043",
+      "0,022"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng công thức xác suất đầy đủ:\nP(L) = P(Nam)·P(L|Nam) + P(Nữ)·P(L|Nữ)\n= 0,60 × 0,04 + 0,40 × 0,005 = 0,024 + 0,002 = 0,026."
+  },
+  {
+    "id": 105,
+    "category": "Probability",
+    "question": "Một vùng dân số có 60% đàn ông và 40% là phụ nữ. Tỷ lệ loạn sắc của đàn ông là 4% và của phụ nữ là 0,5%. Chọn ngẫu nhiên 3 người từ địa phương trên, tính xác suất có đúng 1 người bị loạn sắc?",
+    "options": [
+      "0,0739",
+      "0,974",
+      "0,026",
+      "0,078"
+    ],
+    "answer": 0,
+    "explanation": "Từ Câu 104, xác suất 1 người bị loạn sắc là p = 0,026. Áp dụng công thức Bernoulli với n = 3, k = 1:\nP₃(1) = C₃¹ · (0,026)¹ · (1 - 0,026)² = 3 × 0,026 × (0,974)² = 0,07399 ≈ 0,0739."
+  },
+  {
+    "id": 106,
+    "category": "Probability",
+    "question": "Một vùng dân số có 60% đàn ông và 40% là phụ nữ. Tỷ lệ loạn sắc của đàn ông là 4% và của phụ nữ là 0,5%. Chọn ngẫu nhiên một người trong vùng dân cư đó, biết người này loạn sắc, khả năng người này là nữ là bao nhiêu?",
+    "options": [
+      "0,9231",
+      "0,4",
+      "0,0769",
+      "0,0020"
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng công thức Bayes:\nP(Nữ | L) = [P(Nữ) · P(L | Nữ)] / P(L) = (0,40 × 0,005) / 0,026 = 0,002 / 0,026 ≈ 0,0769."
+  },
+  {
+    "id": 107,
+    "category": "Probability",
+    "question": "Cho hai hộp thuốc, mỗi hộp có 12 lọ, trong đó hộp thứ nhất có 4 lọ hỏng, hộp thứ hai có 6 lọ hỏng. Chọn ngẫu nhiên ra một hộp, rồi từ đó lấy ra 2 lọ thuốc. Tính xác suất để hai lọ thuốc lấy ra là 2 lọ tốt?",
+    "options": [
+      "0,3258",
+      "0,6516",
+      "0,3297",
+      "0,5"
+    ],
+    "answer": 0,
+    "explanation": "Hộp 1 có 8 lọ tốt, 4 lọ hỏng; Hộp 2 có 6 lọ tốt, 6 lọ hỏng. Xác suất chọn mỗi hộp là 0,5.\nÁp dụng công thức xác suất đầy đủ:\nP(2 tốt) = 0,5 · (C₈² / C₁₂²) + 0,5 · (C₆² / C₁₂²) = 0,5 · (28/66) + 0,5 · (15/66) = 43 / 132 ≈ 0,3258."
+  },
+  {
+    "id": 108,
+    "category": "Probability",
+    "question": "Cho hai hộp thuốc, mỗi hộp có 12 lọ, trong đó hộp thứ nhất có 4 lọ hỏng, hộp thứ hai có 6 lọ hỏng. Chọn ngẫu nhiên ra một hộp, rồi từ đó lấy ra 2 lọ thuốc. Tính xác suất chọn được hộp 1, biết rằng hai lọ thuốc lấy ra là 2 lọ tốt?",
+    "options": [
+      "0,3258",
+      "0,6512",
+      "0,3297",
+      "0,6516"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng công thức Bayes từ kết quả Câu 107:\nP(Hộp 1 | 2 tốt) = [0,5 · (28/66)] / (43/132) = 28 / 43 ≈ 0,6512."
+  },
+  {
+    "id": 109,
+    "category": "Probability",
+    "question": "Tỷ lệ thuốc hỏng ở lô A là 12%; lô B là 5%. Giả sử các lô có rất nhiều lọ. Chọn ngẫu nhiên một lô, từ đó lấy ra 2 lọ. Tính xác suất cả hai lọ lấy ra đều hỏng?",
+    "options": [
+      "0,034",
+      "0,017",
+      "0,006",
+      "0,0085"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng công thức xác suất đầy đủ:\nP(2 hỏng) = P(A)·P(2 hỏng|A) + P(B)·P(2 hỏng|B)\n= 0,5 × (0,12)² + 0,5 × (0,05)² = 0,5 × 0,0144 + 0,5 × 0,0025 = 0,0072 + 0,00125 = 0,00845 ≈ 0,0085."
+  },
+  {
+    "id": 110,
+    "category": "Probability",
+    "question": "Tỷ lệ thuốc hỏng ở lô A là 10%; lô B là 5%. Giả sử các lô có rất nhiều lọ. Chọn ngẫu nhiên một lô, từ đó lấy ra 3 lọ. Biết rằng 3 lọ lấy ra có đúng 1 lọ hỏng, tính xác suất đã chọn đúng lô A?",
+    "options": [
+      "0,6422",
+      "0,3578",
+      "0,3784",
+      "0,1892"
+    ],
+    "answer": 0,
+    "explanation": "P(1 hỏng | A) = C₃¹ · 0,1 · 0,9² = 0,243.\nP(1 hỏng | B) = C₃¹ · 0,05 · 0,95² = 0,135375.\nÁp dụng công thức Bayes:\nP(A | 1 hỏng) = (0,5 × 0,243) / (0,5 × 0,243 + 0,5 × 0,135375) = 0,243 / 0,378375 ≈ 0,6422."
+  },
+  {
+    "id": 111,
+    "category": "Probability",
+    "question": "Một người đến khám vì sốt. Theo kinh nghiệm của bác sĩ thì có các khả năng sau: bị cúm là 40%, sốt rét 30%, thương hàn 10%, hoặc bệnh khác. Cho người này làm xét nghiệm máu thấy bạch cầu tăng. Theo tổng hợp của phòng xét nghiệm thì tỷ lệ bạch cầu tăng trong các bệnh trên theo thứ tự là: 50%, 40%, 10% và 80%. Tính xác suất người này bị bạch cầu tăng.",
+    "options": [
+      "0,49",
+      "0,84",
+      "0,33",
+      "0,51"
+    ],
+    "answer": 0,
+    "explanation": "Tỉ lệ mắc bệnh khác là 100% - (40% + 30% + 10%) = 20% = 0,2.\nÁp dụng công thức xác suất đầy đủ:\nP(BC tăng) = 0,4×0,5 + 0,3×0,4 + 0,1×0,1 + 0,2×0,8 = 0,20 + 0,12 + 0,01 + 0,16 = 0,49."
+  },
+  {
+    "id": 112,
+    "category": "Probability",
+    "question": "Một người đến khám vì sốt. Theo kinh nghiệm của bác sĩ thì có các khả năng sau: bị cúm là 40%, sốt rét 30%, thương hàn 10%, hoặc bệnh khác. Cho người này làm xét nghiệm máu thấy bạch cầu tăng. Theo tổng hợp của phòng xét nghiệm thì tỷ lệ bạch cầu tăng trong các bệnh trên theo thứ tự là: 50%, 40%, 10% và 80%. Giả sử người này bị bạch cầu tăng. Khả năng người này mắc bệnh nào nhiều nhất trong 4 loại bệnh trên?",
+    "options": [
+      "Thương hàn",
+      "Sốt rét",
+      "Bệnh khác",
+      "Cúm"
+    ],
+    "answer": 3,
+    "explanation": "Tính xác suất hậu nghiệm theo Bayes (từ Câu 111 có P(BC tăng) = 0,49):\n- P(Cúm | BC tăng) = 0,20 / 0,49 ≈ 0,4082 (cao nhất)\n- P(Sốt rét | BC tăng) = 0,12 / 0,49 ≈ 0,2449\n- P(Thương hàn | BC tăng) = 0,01 / 0,49 ≈ 0,0204\n- P(Bệnh khác | BC tăng) = 0,16 / 0,49 ≈ 0,3265\nVậy khả năng mắc bệnh Cúm là nhiều nhất."
+  },
+  {
+    "id": 113,
+    "category": "Probability",
+    "question": "Trong một hộp thuốc tiêm có 10 ống thuốc, trong đó có 7 ống thuốc A và 3 ống thuốc B có cùng kích thước. Một ống bị vỡ không rõ là loại gì. Từ hộp rút ngẫu nhiên ra 1 ống. Tính xác suất ống rút ra là ống thuốc A?",
+    "options": [
+      "0,7",
+      "0,6",
+      "6/9",
+      "7/9"
+    ],
+    "answer": 0,
+    "explanation": "Gọi H₁ là ống vỡ loại A (P(H₁) = 0,7), H₂ là ống vỡ loại B (P(H₂) = 0,3).\nÁp dụng công thức xác suất đầy đủ cho 9 ống còn lại:\nP(Rút A) = P(H₁)·P(Rút A|H₁) + P(H₂)·P(Rút A|H₂) = 0,7 × (6/9) + 0,3 × (7/9) = (4,2 + 2,1)/9 = 6,3/9 = 0,7."
+  },
+  {
+    "id": 114,
+    "category": "Probability",
+    "question": "Một khoa có 7 kỹ thuật viên chẩn đoán hình ảnh, trong đó có 5 nam. Chọn ra ngẫu nhiên 3 người. Gọi X là số kỹ thuật viên nữ được chọn. Chọn đáp án sai:",
+    "options": [
+      "X là đại lượng ngẫu nhiên liên tục",
+      "X có giá trị là 0, 1, 2",
+      "X có giá trị 0, 1, 2 và các giá trị này xảy ra ngẫu nhiên theo kết quả phép thử",
+      "X là đại lượng ngẫu nhiên rời rạc"
+    ],
+    "answer": 0,
+    "explanation": "Số kỹ thuật viên nữ trong khoa là 7 - 5 = 2 người. Khi chọn 3 người, số nữ X chỉ nhận các giá trị nguyên hữu hạn {0, 1, 2}, do đó X là đại lượng ngẫu nhiên rời rạc, không phải liên tục."
+  },
+  {
+    "id": 115,
+    "category": "Probability",
+    "question": "Ý nghĩa của phương sai D(X):",
+    "options": [
+      "Là giá trị trung bình của đại lượng ngẫu nhiên X",
+      "Bình phương của phương sai sẽ ra độ lệch chuẩn của X",
+      "Cho biết mức độ đồng đều, sự phân tán của các giá trị của đại lượng ngẫu nhiên X",
+      "Là kỳ vọng của X"
+    ],
+    "answer": 2,
+    "explanation": "Theo định nghĩa, phương sai D(X) đo lường mức độ phân tán (hay độ đồng đều) của các giá trị của đại lượng ngẫu nhiên X xung quanh kỳ vọng toán E(X)."
+  },
+  {
+    "id": 116,
+    "category": "Probability",
+    "question": "Giả sử đại lượng ngẫu nhiên X có bảng phân phối xác suất sau:\nX: x1 | x2 | x3\nP(X): p1 | p2 | p3\nChọn đáp án đúng:",
+    "options": [
+      "Mod(X) = p2",
+      "D(X) = x1.p1 + x2.p2 + x3.p3",
+      "p1 + p2 + p3 ≥ 1",
+      "E(X) = x1.p1 + x2.p2 + x3.p3"
+    ],
+    "answer": 3,
+    "explanation": "Công thức tính kỳ vọng toán của đại lượng ngẫu nhiên rời rạc X là E(X) = ∑ xᵢ·pᵢ = x₁·p₁ + x₂·p₂ + x₃·p₃."
+  },
+  {
+    "id": 117,
+    "category": "Probability",
+    "question": "Đại lượng ngẫu nhiên X có bảng phân phối như sau:\nX: 0 (P=0,4) | 1 (P=0,5) | 2 (P=0,1)\nChọn đáp án đúng:",
+    "options": [
+      "Mod(X) = 2",
+      "E(X²) = 0,8",
+      "D(X) = 0,41",
+      "E(X) = 0,62"
+    ],
+    "answer": 2,
+    "explanation": "- Kỳ vọng: E(X) = 0×0,4 + 1×0,5 + 2×0,1 = 0,7.\n- E(X²) = 0²×0,4 + 1²×0,5 + 2²×0,1 = 0,9.\n- Phương sai: D(X) = E(X²) - [E(X)]² = 0,9 - (0,7)² = 0,9 - 0,49 = 0,41."
+  },
+  {
+    "id": 118,
+    "category": "Probability",
+    "question": "Đại lượng ngẫu nhiên X có bảng phân phối như sau:\nX: 0 (P=0,4) | 1 (P=0,5) | 2 (P=0,1)\nChọn đáp án đúng:",
+    "options": [
+      "Mod(X) = 2",
+      "E(X²) = 0,8",
+      "D(X) = 0,45",
+      "E(X) + σ(X) = 1,3403"
+    ],
+    "answer": 3,
+    "explanation": "Từ Câu 117: E(X) = 0,7 và D(X) = 0,41 ⇒ Độ lệch chuẩn σ(X) = √0,41 ≈ 0,6403.\nVậy E(X) + σ(X) = 0,7 + 0,6403 = 1,3403."
+  },
+  {
+    "id": 119,
+    "category": "Probability",
+    "question": "Đại lượng ngẫu nhiên X có bảng phân phối như sau (với k là hằng số):\nX: -1 (P=3k) | 0 (P=2k) | 1 (P=0,4) | 2 (P=0,1)\nTính P(X < 1/2):",
+    "options": [
+      "0,3",
+      "0,1",
+      "0,2",
+      "0,5"
+    ],
+    "answer": 3,
+    "explanation": "Tổng xác suất bằng 1: 3k + 2k + 0,4 + 0,1 = 1 ⇔ 5k = 0,5 ⇔ k = 0,1.\nTa có P(X < 1/2) = P(X = -1) + P(X = 0) = 3k + 2k = 5k = 0,5."
+  },
+  {
+    "id": 120,
+    "category": "Probability",
+    "question": "Đại lượng ngẫu nhiên X có bảng phân phối xác suất như sau (với k là hằng số):\nX: 1 (P=2k) | 2 (P=0,3) | 3 (P=4k) | 4 (P=0,1)\nGiá trị E(X) là:",
+    "options": [
+      "3,5",
+      "2,0",
+      "1,5",
+      "2,4"
+    ],
+    "answer": 3,
+    "explanation": "Tổng xác suất bằng 1: 2k + 0,3 + 4k + 0,1 = 1 ⇔ 6k = 0,6 ⇔ k = 0,1.\nKhi đó P(X=1) = 0,2 và P(X=3) = 0,4.\nKỳ vọng E(X) = 1×0,2 + 2×0,3 + 3×0,4 + 4×0,1 = 0,2 + 0,6 + 1,2 + 0,4 = 2,4."
+  },
+  {
+    "id": 121,
+    "category": "Probability",
+    "question": "X là đại lượng ngẫu nhiên có các giá trị X = 1, 2, 3. Chọn các giá trị xác suất p1, p2, p3 theo trình tự là phù hợp nhất cho bảng phân phối xác suất của X:",
+    "options": [
+      "0,2; 0,3; 0,4",
+      "0,1; 0,3; 0,6",
+      "0,1; 0,3; 0,5",
+      "0,2; 0,4; 0,6"
+    ],
+    "answer": 1,
+    "explanation": "Điều kiện của bảng phân phối xác suất là các pᵢ ≥ 0 và tổng ∑ pᵢ = 1.\nChỉ có bộ (0,1; 0,3; 0,6) thỏa mãn: 0,1 + 0,3 + 0,6 = 1."
+  },
+  {
+    "id": 122,
+    "category": "Probability",
+    "question": "Một hộp có 6 lọ thuốc tốt và 4 lọ thuốc hỏng. Lấy từ hộp ra 3 lọ thuốc. Gọi X là số lọ thuốc tốt trong 3 lọ thuốc lấy ra. Chọn đáp án đúng khi nói đến bảng phân phối xác suất và các đặc trưng của X:",
+    "options": [
+      "P(X = 3) = 1/6 và độ lệch chuẩn σ(X) = 0,56",
+      "Phương sai D(X) = 0,7483",
+      "P(X = 0) = 1/30 và P(X = 2) = 0,4",
+      "P(X = 1) = 0,3 và E(X) = 1,8"
+    ],
+    "answer": 3,
+    "explanation": "Không gian mẫu C₁₀³ = 120. X nhận các giá trị 0, 1, 2, 3:\n- P(X = 0) = C₄³ / 120 = 4/120 = 1/30\n- P(X = 1) = (C₆¹·C₄²) / 120 = (6×6)/120 = 36/120 = 0,3\n- P(X = 2) = (C₆²·C₄¹) / 120 = (15×4)/120 = 60/120 = 0,5\n- P(X = 3) = C₆³ / 120 = 20/120 = 1/6\nKỳ vọng E(X) = 0×(1/30) + 1×0,3 + 2×0,5 + 3×(1/6) = 0,3 + 1,0 + 0,5 = 1,8."
+  },
+  {
+    "id": 123,
+    "category": "Probability",
+    "question": "Một nghiên cứu y học cho biết xác suất thành công của phép hóa trị khi điều trị ung thư da là 80%. Giả sử có 3 bệnh nhân được điều trị bằng hóa trị và gọi X là số người điều trị thành công trong 3 người. Chọn đáp án sai khi nói đến bảng phân phối xác suất và các đặc trưng của X:",
+    "options": [
+      "Độ lệch chuẩn σ(X) = 0,69",
+      "P(X = 2) = 0,384 và phương sai D(X) = 0,46",
+      "Kỳ vọng E(X) = 2,4",
+      "P(X = 3) = 0,512"
+    ],
+    "answer": 1,
+    "explanation": "X tuân theo phân phối nhị thức B(n = 3; p = 0,8):\n- Kỳ vọng: E(X) = n·p = 3 × 0,8 = 2,4.\n- Phương sai: D(X) = n·p·(1 - p) = 3 × 0,8 × 0,2 = 0,48 (không phải 0,46).\n- Độ lệch chuẩn: σ(X) = √0,48 ≈ 0,6928 ≈ 0,69.\n- P(X = 2) = C₃²·0,8²·0,2 = 0,384; P(X = 3) = 0,8³ = 0,512."
+  },
+  {
+    "id": 124,
+    "category": "Probability",
+    "question": "Một nghiên cứu y học cho biết xác suất thành công của phép hóa trị khi điều trị ung thư da là 80%. Giả sử có 3 bệnh nhân được điều trị bằng hóa trị và gọi X là số người điều trị thành công trong 3 người. Chọn đáp án đúng khi nói đến bảng phân phối xác suất và các đặc trưng của X:",
+    "options": [
+      "Mod(X) = 3",
+      "Kỳ vọng E(X) = 2,4 và Mod(X) = 0,512",
+      "Phương sai D(X) = 0,69",
+      "Độ lệch chuẩn σ(X) = 0,48"
+    ],
+    "answer": 0,
+    "explanation": "Vì P(X = 3) = 0,512 là xác suất lớn nhất trong bảng phân phối của X nên giá trị tin chắc nhất (Mode) là Mod(X) = 3."
+  },
+  {
+    "id": 125,
+    "category": "Probability",
+    "question": "Một hộp thuốc tiêm có 10 lọ, trong đó có 2 lọ nhãn bị mờ. Chọn ngẫu nhiên 3 lọ để tiêm. Phương sai của số lọ bị mờ nhãn trong 3 lọ lấy ra là:",
+    "options": [
+      "0,611",
+      "0,373",
+      "0,733",
+      "0,6"
+    ],
+    "answer": 1,
+    "explanation": "X là số lọ mờ nhãn (X ∈ {0, 1, 2}), không gian mẫu C₁₀³ = 120:\n- P(X = 0) = C₈³ / 120 = 56/120 = 7/15\n- P(X = 1) = (C₂¹·C₈²) / 120 = 56/120 = 7/15\n- P(X = 2) = (C₂²·C₈¹) / 120 = 8/120 = 1/15\nE(X) = 1×(7/15) + 2×(1/15) = 9/15 = 0,6.\nE(X²) = 1²×(7/15) + 2²×(1/15) = 11/15.\nPhương sai D(X) = 11/15 - (0,6)² = 0,7333 - 0,36 = 0,3733 ≈ 0,373."
+  },
+  {
+    "id": 126,
+    "category": "Probability",
+    "question": "Để khảo sát tỉ lệ mắc bệnh viêm gan B trong dân số, người ta chọn ngẫu nhiên 200 người để khảo sát và thấy có 10 người mắc bệnh này. Khẳng định nào sau đây sai:",
+    "options": [
+      "Tỉ lệ mẫu f = 0,05 là tỉ lệ mắc bệnh viêm gan B trong mẫu",
+      "Mẫu khảo sát là những phần tử chọn ra từ tổng thể",
+      "Tỉ lệ người mắc bệnh viêm gan trong toàn dân số là 0,05",
+      "Kích cỡ mẫu n = 200 người"
+    ],
+    "answer": 2,
+    "explanation": "f = 10/200 = 0,05 là tỉ lệ mẫu quan sát được trên 200 người, không thể khẳng định chắc chắn đó là tỉ lệ chính xác của toàn bộ dân số (tổng thể)."
+  },
+  {
+    "id": 127,
+    "category": "Probability",
+    "question": "Với độ tin cậy của ước lượng là 95% thì giá trị tới hạn tα là:",
+    "options": [
+      "1,69",
+      "1,96",
+      "1,68",
+      "1,86"
+    ],
+    "answer": 1,
+    "explanation": "Với độ tin cậy 1 - α = 0,95 ⇒ Φ(tα) = 0,95 / 2 = 0,475. Tra bảng hàm Laplace ta được tα = 1,96."
+  },
+  {
+    "id": 128,
+    "category": "Probability",
+    "question": "Trong ước lượng tham số thống kê:",
+    "options": [
+      "Khoảng sai lầm 1 - α",
+      "Xác suất chính xác là α",
+      "Khoảng tin cậy là α",
+      "Độ tin cậy là 1 - α"
+    ],
+    "answer": 3,
+    "explanation": "Theo lý thuyết ước lượng khoảng, α là mức ý nghĩa (xác suất mắc sai lầm) và 1 - α là độ tin cậy của ước lượng."
+  },
+  {
+    "id": 129,
+    "category": "Probability",
+    "question": "Công thức tính độ chính xác ε trong ước lượng tỉ lệ tổng thể:",
+    "options": [
+      "ε = tα · √[f(1 - f) / n]",
+      "ε = tα · [f(1 - f) / n]",
+      "ε = tα · (s / n)",
+      "ε = tα · (s / √n)"
+    ],
+    "answer": 0,
+    "explanation": "Độ chính xác ε khi ước lượng tỉ lệ tổng thể p từ tỉ lệ mẫu f là ε = tα · √[f(1 - f) / n]."
+  },
+  {
+    "id": 130,
+    "category": "Probability",
+    "question": "Công thức tính độ chính xác trong ước lượng trung bình tổng thể:",
+    "options": [
+      "ε = tα · [f(1 - f) / n]",
+      "ε = tα · (s / n)",
+      "ε = tα · (s / √n)",
+      "ε = tα · √[f(1 - f) / n]"
+    ],
+    "answer": 2,
+    "explanation": "Độ chính xác ε khi ước lượng trung bình tổng thể (cỡ mẫu lớn hoặc chưa biết phương sai tổng thể) là ε = tα · (s / √n)."
+  },
+  {
+    "id": 131,
+    "category": "Probability",
+    "question": "Cho bảng tích phân Laplace (tα = 1,65 → Φ = 0,4505; tα = 1,66 → Φ = 0,4515; tα = 1,67 → Φ = 0,4525; tα = 1,68 → Φ = 0,4535). Xác định giá trị tới hạn tα khi độ tin cậy của ước lượng là 90,1%?",
+    "options": [
+      "1,65",
+      "1,66",
+      "1,67",
+      "1,68"
+    ],
+    "answer": 0,
+    "explanation": "Ta có 1 - α = 90,1% = 0,901 ⇒ Φ(tα) = 0,901 / 2 = 0,4505. Đối chiếu bảng, giá trị tương ứng là tα = 1,65."
+  },
+  {
+    "id": 132,
+    "category": "Probability",
+    "question": "Quan sát ngẫu nhiên 200 lọ thuốc trong một lô hàng rất nhiều, ta thấy có 17 lọ không đạt tiêu chuẩn. Khoảng ước lượng tỷ lệ thuốc không đạt tiêu chuẩn với độ tin cậy 95%?",
+    "options": [
+      "(0,0453 ; 0,1413)",
+      "(0,0353 ; 0,1213)",
+      "(0,0463 ; 0,1237)",
+      "(0,0352 ; 0,1255)"
+    ],
+    "answer": 2,
+    "explanation": "Tỉ lệ mẫu: f = 17 / 200 = 0,085; tα = 1,96.\nĐộ chính xác: ε = 1,96 · √[(0,085 × 0,915) / 200] ≈ 0,03865.\nKhoảng tin cậy: (0,085 - 0,03865 ; 0,085 + 0,03865) = (0,0463 ; 0,1237)."
+  },
+  {
+    "id": 133,
+    "category": "Probability",
+    "question": "Khám ngẫu nhiên 150 người thấy có 18 người mắc bệnh B, ước lượng tỷ lệ bệnh này trong dân số với độ tin cậy 95%. Chọn câu sai:",
+    "options": [
+      "Tỉ lệ mẫu f = 0,12",
+      "Độ chính xác ε = 0,0265",
+      "Giá trị tới hạn tα = 1,96",
+      "Khoảng ước lượng (0,068 ; 0,172)"
+    ],
+    "answer": 1,
+    "explanation": "Ta có f = 18 / 150 = 0,12; tα = 1,96.\nĐộ chính xác: ε = 1,96 · √[(0,12 × 0,88) / 150] ≈ 0,0520 (không phải 0,0265).\nKhoảng tin cậy: (0,12 - 0,052 ; 0,12 + 0,052) = (0,068 ; 0,172)."
+  },
+  {
+    "id": 134,
+    "category": "Probability",
+    "question": "Sản xuất thử 100 sản phẩm trên một dây chuyền tự động người ta thấy có 60 sản phẩm đạt tiêu chuẩn. Ước lượng tỷ lệ sản phẩm không đạt tiêu chuẩn tối đa với độ tin cậy 95%.",
+    "options": [
+      "0,4806",
+      "0,6806",
+      "0,6960",
+      "0,4960"
+    ],
+    "answer": 3,
+    "explanation": "Số sản phẩm không đạt tiêu chuẩn là 100 - 60 = 40 ⇒ tỉ lệ mẫu f = 40 / 100 = 0,4.\nVới độ tin cậy 95% (tα = 1,96), cận trên của khoảng tin cậy 2 phía là:\np_max = f + tα · √[f(1 - f) / n] = 0,4 + 1,96 · √[(0,4 × 0,6) / 100] = 0,4 + 0,09602 = 0,4960."
+  },
+  {
+    "id": 135,
+    "category": "Probability",
+    "question": "Một công ty tiến hành phỏng vấn 400 hộ gia đình về nhu cầu tiêu dùng một loại hàng ở một thành phố thì thấy có 300 hộ gia đình có nhu cầu về mặt hàng này. Nếu muốn độ chính xác khi ước lượng tỉ lệ những hộ gia đình có nhu cầu về mặt hàng này là không quá 4% và độ tin cậy 95% thì số hộ gia đình cần phải phỏng vấn tối thiểu là bao nhiêu?",
+    "options": [
+      "449",
+      "450",
+      "451",
+      "450,2"
+    ],
+    "answer": 2,
+    "explanation": "Tỉ lệ mẫu ban đầu: f = 300 / 400 = 0,75; ε₀ = 0,04; tα = 1,96.\nCỡ mẫu tối thiểu: n ≥ [tα² · f(1 - f)] / ε₀² = [(1,96)² × 0,75 × 0,25] / (0,04)² = 0,7203 / 0,0016 = 450,1875.\nLàm tròn lên số nguyên: n = 451 hộ."
+  },
+  {
+    "id": 136,
+    "category": "Probability",
+    "question": "Khám ngẫu nhiên 150 người thấy có 18 người mắc bệnh B. Nếu muốn ước lượng tỷ lệ bệnh này có độ chính xác không quá 0,03 và độ tin cậy 95% thì phải khám ít nhất bao nhiêu người?",
+    "options": [
+      "451",
+      "150",
+      "450",
+      "400"
+    ],
+    "answer": 0,
+    "explanation": "Tỉ lệ mẫu: f = 18 / 150 = 0,12; ε₀ = 0,03; tα = 1,96.\nCỡ mẫu tối thiểu: n ≥ [(1,96)² × 0,12 × 0,88] / (0,03)² = 0,40567 / 0,0009 = 450,746.\nLàm tròn lên số nguyên: n = 451 người."
+  },
+  {
+    "id": 137,
+    "category": "Probability",
+    "question": "Khảo sát cân nặng (kg) của nữ thanh niên ở vùng A:\n37,5-42,5 (6) | 42,5-47,5 (28) | 47,5-52,5 (42) | 52,5-57,5 (36) | 57,5-62,5 (9)\nNhững nữ thanh niên có cân nặng từ 57,5 kg trở lên được gọi là “nữ thanh niên nặng ký”. Để ước lượng tỷ lệ thanh niên nặng ký ở vùng A với độ tin cậy 95% và độ chính xác nhỏ hơn 0,045 thì cỡ mẫu nhỏ nhất là:",
+    "options": [
+      "151",
+      "141",
+      "121",
+      "131"
+    ],
+    "answer": 3,
+    "explanation": "Tổng số người khảo sát: n₀ = 6 + 28 + 42 + 36 + 9 = 121 người. Số người nặng ký (≥ 57,5 kg) là 9.\nTỉ lệ mẫu: f = 9 / 121 ≈ 0,07438; ε₀ = 0,045; tα = 1,96.\nCỡ mẫu tối thiểu: n ≥ [(1,96)² × (9/121) × (112/121)] / (0,045)² ≈ 130,52.\nLàm tròn lên số nguyên: n = 131 người."
+  },
+  {
+    "id": 138,
+    "category": "Probability",
+    "question": "Đo nồng độ của một khoáng chất trong 100 mẫu nước (mg/l):\n5,20 (2) | 5,25 (13) | 5,30 (22) | 5,35 (34) | 5,40 (17) | 5,45 (9) | 5,50 (3)\nGiá trị trung bình mẫu là:",
+    "options": [
+      "5,355 mg/l",
+      "5,345 mg/l",
+      "5,3 mg/l",
+      "5,35 mg/l"
+    ],
+    "answer": 1,
+    "explanation": "Trung bình mẫu:\nx̄ = (5,20×2 + 5,25×13 + 5,30×22 + 5,35×34 + 5,40×17 + 5,45×9 + 5,50×3) / 100\n= 534,5 / 100 = 5,345 mg/l."
+  },
+  {
+    "id": 139,
+    "category": "Probability",
+    "question": "Đo nồng độ của một khoáng chất trong 100 mẫu nước (mg/l):\n5,20 (2) | 5,25 (13) | 5,30 (22) | 5,35 (34) | 5,40 (17) | 5,45 (9) | 5,50 (3)\nGiá trị phương sai hiệu chỉnh có độ lớn là:",
+    "options": [
+      "0,00428",
+      "0,00432",
+      "0,0657",
+      "0,0654"
+    ],
+    "answer": 1,
+    "explanation": "Từ x̄ = 5,345 và n = 100:\nTổng bình phương độ lệch ∑ nᵢ(xᵢ - x̄)² = 0,4275.\nPhương sai mẫu hiệu chỉnh: s² = 0,4275 / (100 - 1) = 0,4275 / 99 ≈ 0,004318 ≈ 0,00432."
+  },
+  {
+    "id": 140,
+    "category": "Probability",
+    "question": "Kiểm tra ngẫu nhiên 120 viên vitamin B1 thấy trọng lượng trung bình của một viên vitamin B1 là 0,6 g/viên và phương sai hiệu chỉnh là 0,5759 g². Trong phép ước lượng hàm lượng vitamin B1 trung bình của thuốc viên B1 ở cơ sở sản xuất trên với độ tin cậy 95%, độ chính xác có độ lớn:",
+    "options": [
+      "0,01330",
+      "0,1030",
+      "0,0884",
+      "0,1358"
+    ],
+    "answer": 3,
+    "explanation": "Ta có n = 120, s² = 0,5759 ⇒ s = √0,5759 ≈ 0,75888; tα = 1,96.\nĐộ chính xác: ε = tα · (s / √n) = 1,96 × (0,75888 / √120) ≈ 0,13578 ≈ 0,1358."
+  },
+  {
+    "id": 141,
+    "category": "Probability",
+    "question": "Kiểm tra ngẫu nhiên 150 viên vitamin B1 thấy trọng lượng trung bình của một viên vitamin B1 là 0,6 g/viên và độ lệch chuẩn hiệu chỉnh là 0,1042 g. Hàm lượng Vitamin B1 trung bình của thuốc viên B1 ở cơ sở sản xuất trên được ước lượng với độ tin cậy 95% là:",
+    "options": [
+      "(0,5482 ; 0,6518)",
+      "0,61042",
+      "0,6",
+      "(0,5833 ; 0,6167)"
+    ],
+    "answer": 3,
+    "explanation": "Ta có n = 150, x̄ = 0,6, s = 0,1042, tα = 1,96.\nĐộ chính xác: ε = 1,96 × (0,1042 / √150) ≈ 0,016675.\nKhoảng ước lượng: (0,6 - 0,016675 ; 0,6 + 0,016675) = (0,5833 ; 0,6167)."
+  },
+  {
+    "id": 142,
+    "category": "Probability",
+    "question": "Quan sát chiều cao X (cm) của một số người, ta ghi nhận được:\n140-145 (20) | 145-150 (15) | 150-155 (30) | 155-160 (35)\nChiều cao trung bình trong dân số khi được ước lượng với độ tin cậy 95% có giá trị tối thiểu gần bằng:",
+    "options": [
+      "149,102",
+      "150,394 cm",
+      "151,5 cm",
+      "152,605"
+    ],
+    "answer": 1,
+    "explanation": "Giá trị đại diện các khoảng: 142,5 (20); 147,5 (15); 152,5 (30); 157,5 (35). Tổng n = 100.\n- Trung bình mẫu: x̄ = (142,5×20 + 147,5×15 + 152,5×30 + 157,5×35)/100 = 151,5 cm.\n- Độ lệch chuẩn hiệu chỉnh: s ≈ 5,6408 cm.\n- Độ chính xác (95%): ε = 1,96 × (5,6408 / √100) ≈ 1,1056 cm.\nGiá trị tối thiểu (cận dưới): 151,5 - 1,1056 = 150,3944 ≈ 150,394 cm."
+  },
+  {
+    "id": 143,
+    "category": "Probability",
+    "question": "Khảo sát năng suất X (tấn/ha) của 100 ha lúa ở huyện A:\n3,25 (7) | 3,75 (12) | 4,25 (18) | 4,75 (27) | 5,25 (20) | 5,75 (8) | 6,25 (5) | 6,75 (3)\nGiá trị phương sai mẫu có độ lớn:",
+    "options": [
+      "0,6919",
+      "0,6849",
+      "0,8276",
+      "0,8318"
+    ],
+    "answer": 1,
+    "explanation": "Tổng n = 100.\n- Trung bình mẫu: x̄ = 472 / 100 = 4,72 tấn/ha.\n- Phương sai mẫu (không hiệu chỉnh): s_mẫu² = [∑ nᵢ(xᵢ - x̄)²] / n = 68,49 / 100 = 0,6849."
+  },
+  {
+    "id": 144,
+    "category": "Probability",
+    "question": "Khảo sát năng suất X (tấn/ha) của 100 ha lúa ở huyện A:\n3,25 (7) | 3,75 (12) | 4,25 (18) | 4,75 (27) | 5,25 (20) | 5,75 (8) | 6,25 (5) | 6,75 (3)\nƯớc lượng năng suất lúa trung bình của huyện trên với độ tin cậy 95%, độ chính xác ε có độ lớn:",
+    "options": [
+      "0,1342",
+      "0,1622",
+      "0,1630",
+      "0,0163"
+    ],
+    "answer": 2,
+    "explanation": "Từ Câu 143, phương sai hiệu chỉnh: s² = 68,49 / 99 ≈ 0,69182 ⇒ s ≈ 0,83176.\nVới tα = 1,96 và n = 100:\nĐộ chính xác: ε = 1,96 × (0,83176 / √100) ≈ 0,1630."
+  },
+  {
+    "id": 145,
+    "category": "Probability",
+    "question": "Tiến hành khảo sát 400 gia đình ở một phường thì thấy nhu cầu dùng loại sản phẩm X do công ty A sản xuất:\n0,75 (40) | 1,25 (70) | 1,75 (110) | 2,25 (90) | 2,75 (60) | 3,25 (30)\nHãy ước lượng khối lượng sản phẩm X trung bình được tiêu thụ bởi một hộ dân trong một tháng với độ tin cậy 95%?",
+    "options": [
+      "(1,869 kg ; 2,006 kg)",
+      "(1,969 kg ; 2,008 kg)",
+      "(1,897 kg ; 1,953 kg)",
+      "(1,894 kg ; 1,941 kg)"
+    ],
+    "answer": 0,
+    "explanation": "Tổng n = 400.\n- Trung bình mẫu: x̄ = 775 / 400 = 1,9375 kg.\n- Độ lệch chuẩn hiệu chỉnh: s ≈ 0,6981 kg.\n- Độ chính xác (95%): ε = 1,96 × (0,6981 / √400) ≈ 0,0684 kg.\nKhoảng ước lượng: (1,9375 - 0,0684 ; 1,9375 + 0,0684) = (1,869 kg ; 2,006 kg)."
+  },
+  {
+    "id": 146,
+    "category": "Probability",
+    "question": "Một mẫu có các khối lượng tương ứng là 8,3; 10,6; 9,7; 8,8; 10,2; 9,4 kg. Xác định ước lượng không chệch của trung bình tổng thể? (biết rằng ước lượng không chệch của trung bình tổng thể chính là giá trị trung bình mẫu)",
+    "options": [
+      "9,5 kg",
+      "8,8 kg",
+      "8,3 kg",
+      "9,4 kg"
+    ],
+    "answer": 0,
+    "explanation": "Trung bình mẫu:\nx̄ = (8,3 + 10,6 + 9,7 + 8,8 + 10,2 + 9,4) / 6 = 57 / 6 = 9,5 kg."
+  },
+  {
+    "id": 147,
+    "category": "Probability",
+    "question": "Một mẫu có các khối lượng tương ứng là 8,3; 10,6; 9,7; 8,8; 10,2; 9,4 kg. Xác định ước lượng không chệch của phương sai tổng thể? (biết rằng ước lượng không chệch của phương sai tổng thể chính là giá trị phương sai mẫu hiệu chỉnh) (kg²)",
+    "options": [
+      "0,812",
+      "0,736",
+      "7,4",
+      "0,613"
+    ],
+    "answer": 1,
+    "explanation": "Từ x̄ = 9,5 và n = 6:\n∑ (xᵢ - x̄)² = (-1,2)² + (1,1)² + (0,2)² + (-0,7)² + (0,7)² + (-0,1)² = 1,44 + 1,21 + 0,04 + 0,49 + 0,49 + 0,01 = 3,68.\nPhương sai mẫu hiệu chỉnh: s² = 3,68 / (6 - 1) = 3,68 / 5 = 0,736 kg²."
+  },
+  {
+    "id": 148,
+    "category": "Probability",
+    "question": "Quan sát chiều cao X (cm) của một số người, ta ghi nhận được:\n140-145 (20) | 145-150 (15) | 150-155 (30) | 155-160 (35)\nChiều cao trung bình trong dân số khi được ước lượng với độ tin cậy 95% có giá trị tối đa gần bằng:",
+    "options": [
+      "149,102",
+      "151,5 cm",
+      "152,605 cm",
+      "153,325"
+    ],
+    "answer": 2,
+    "explanation": "Từ Câu 142: x̄ = 151,5 cm và ε ≈ 1,1056 cm.\nGiá trị tối đa (cận trên của khoảng ước lượng): 151,5 + 1,1056 = 152,6056 ≈ 152,605 cm."
+  },
+  {
+    "id": 149,
+    "category": "Probability",
+    "question": "Khảo sát cân nặng (kg) của nữ sinh trường cao đẳng Dược Sài Gòn:\n37,5-42,5 (6) | 42,5-47,5 (28) | 47,5-52,5 (24) | 52,5-57,5 (36) | 57,5-62,5 (9)\nCân nặng trung bình của mỗi nữ sinh trong mẫu là bao nhiêu?",
+    "options": [
+      "51,7863 kg",
+      "50,5785 kg",
+      "50,6796 kg",
+      "49,0245 kg"
+    ],
+    "answer": 2,
+    "explanation": "Giá trị đại diện các lớp: 40 (6); 45 (28); 50 (24); 55 (36); 60 (9). Tổng n = 103.\nCân nặng trung bình mẫu:\nx̄ = (40×6 + 45×28 + 50×24 + 55×36 + 60×9) / 103 = 5220 / 103 ≈ 50,6796 kg."
+  },
+  {
+    "id": 150,
+    "category": "Probability",
+    "question": "Khảo sát cân nặng (kg) của nam sinh trường cao đẳng Dược Sài Gòn:\n37,5-42,5 (4) | 42,5-47,5 (16) | 47,5-52,5 (25) | 52,5-57,5 (40) | 57,5-62,5 (15)\nGiá trị độ chính xác trong phép ước lượng cân nặng trung bình với độ tin cậy 95% là bao nhiêu?",
+    "options": [
+      "1,8602 kg",
+      "1,0392 kg",
+      "2,2640",
+      "1,0369 kg"
+    ],
+    "answer": 3,
+    "explanation": "Giá trị đại diện các lớp: 40 (4); 45 (16); 50 (25); 55 (40); 60 (15). Tổng n = 100.\n- Trung bình mẫu: x̄ = (40×4 + 45×16 + 50×25 + 55×40 + 60×15) / 100 = 5230 / 100 = 52,3 kg.\n- Phương sai hiệu chỉnh: s² = [∑ nᵢ(xᵢ - x̄)²] / 99 = 2771 / 99 ≈ 27,9899 ⇒ s ≈ 5,2905 kg.\n- Độ chính xác (95%): ε = 1,96 × (5,2905 / √100) ≈ 1,0369 kg."
+  }
+]
