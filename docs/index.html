@@ -18,11 +18,20 @@ window.MathJax={
 body{font-family:Arial,sans-serif;max-width:1100px;margin:auto;padding:clamp(12px,3vw,24px);background:#f5f7fb;color:#172033}
 h1{font-size:clamp(1.5rem,4vw,2rem);line-height:1.25;margin:0;overflow-wrap:anywhere}
 .page-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 18px}
+.header-actions{display:flex;align-items:flex-start;gap:8px;flex:0 0 auto}
 .tools-menu{position:relative;flex:0 0 auto}
 .tools-menu summary{display:grid;place-items:center;width:44px;height:44px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#334155;cursor:pointer;list-style:none;font-size:1.35rem}
 .tools-menu summary::-webkit-details-marker{display:none}
-.tools-menu summary:hover,.tools-menu[open] summary{background:#eaf1ff;border-color:#93c5fd}
+.tools-menu summary:hover,.tools-menu[open] summary,.tips-toggle:hover,.tips-toggle[aria-expanded=true]{background:#eaf1ff;border-color:#93c5fd}
+.tips-toggle{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#334155;font-size:1.35rem}
 .tools-panel{position:absolute;z-index:20;top:calc(100% + 8px);right:0;width:min(460px,calc(100vw - 24px));max-height:calc(100dvh - 90px);overflow:auto;padding:16px;border:1px solid #dbe2ea;border-radius:12px;background:#fff;box-shadow:0 12px 32px rgba(15,23,42,.18)}
+.tips-view{display:grid;gap:14px}
+.tips-view-header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.tips-view-header h2{margin:0;font-size:1.2rem}
+.tips-view-header p{margin:4px 0 0;color:#64748b;font-size:.92rem}
+.tips-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+#tipsFrame{display:block;width:100%;height:min(68vh,820px);min-height:420px;border:1px solid #dbe2ea;border-radius:10px;background:#fff}
+#tipMessage{color:#64748b;font-size:.92rem}
 .tools-panel h2{margin:0 0 12px;font-size:1rem}
 .tools-panel button{width:100%;margin-top:8px}
 .builder-form{display:grid;gap:12px;margin-top:12px}
@@ -43,7 +52,7 @@ h1{font-size:clamp(1.5rem,4vw,2rem);line-height:1.25;margin:0;overflow-wrap:anyw
 .filter-controls{grid-template-columns:repeat(5,minmax(0,1fr))}
 .field{display:flex;flex-direction:column;gap:6px;min-width:0}
 .field label{font-size:.92rem;font-weight:600;color:#374151}
-select,input[type=number]{width:100%;min-width:0;min-height:44px;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:inherit;font:inherit}
+select,input[type=number],input[type=search]{width:100%;min-width:0;min-height:44px;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:inherit;font:inherit}
 button{min-height:44px;padding:10px 15px;border:none;border-radius:8px;background:#2563eb;color:white;font:inherit;font-weight:600;cursor:pointer;transition:background .15s ease,transform .15s ease}
 button:hover{background:#1d4ed8}
 button:active{transform:translateY(1px)}
@@ -72,6 +81,10 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 }
 @media(max-width:480px){
  body{padding:12px}
+ .tips-controls{grid-template-columns:1fr}
+ .tips-view-header{align-items:flex-start;flex-direction:column}
+ .tips-view-header button{width:100%}
+ #tipsFrame{height:65vh;min-height:360px}
  .source-controls{grid-template-columns:1fr}
  .filter-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
  .action-buttons{display:grid;grid-template-columns:1fr}
@@ -87,6 +100,8 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 <body>
 <header class='page-header'>
 <h1 id='pageTitle'>🦠 Ôn tập</h1>
+<div class='header-actions'>
+<button id='tipsToggle' class='tips-toggle' type='button' aria-label='Mở mẹo học' aria-expanded='false' title='Mẹo học' onclick='toggleTipsView()'>💡</button>
 <details class='tools-menu' id='toolsMenu'>
 <summary aria-label='Mở công cụ quản lý dữ liệu' title='Công cụ quản lý dữ liệu'>⚙️</summary>
 <div class='tools-panel'>
@@ -139,7 +154,22 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 </section>
 </div>
 </details>
+</div>
 </header>
+<section id='tipsView' class='card tips-view hidden' aria-labelledby='tipsHeading'>
+<div class='tips-view-header'>
+<div><h2 id='tipsHeading'>Mẹo học theo môn</h2><p>Chọn chủ đề hoặc tìm nhanh tài liệu mẹo học.</p></div>
+<button type='button' class='secondary' onclick='closeTipsView()'>Quay lại ôn tập</button>
+</div>
+<div class='tips-controls'>
+<div class='field'><label for='tipSearch'>Tìm môn học</label>
+<input id='tipSearch' type='search' placeholder='Nhập tên môn học' oninput='filterTipSubjects()'></div>
+<div class='field'><label for='tipSubject'>Chủ đề mẹo học</label>
+<select id='tipSubject' onchange='loadSelectedTip()'></select></div>
+</div>
+<div id='tipMessage' role='status' aria-live='polite'></div>
+<iframe id='tipsFrame' title='Mẹo học theo môn' loading='lazy' class='hidden'></iframe>
+</section>
 <div class='card settings-card'>
 <h3>Chế độ</h3>
 <div class='mode-options'>
@@ -192,6 +222,7 @@ const fallbackServerSubjects=[
  {name:'Xác suất thống kê',file:'XSTK.json'}
 ];
 let serverSubjects=[...fallbackServerSubjects],serverDiscoveryError='';
+let tipPages=[];
 let allQuestions=[],questions=[];
 let isWrongQuestionsPractice=false;
 let examTimerInterval=null,examDeadline=0,examSubmitted=false;
@@ -227,6 +258,86 @@ function setServerQuestionFiles(files){
    return a.name.localeCompare(b.name,undefined,{numeric:true});
   });
 }
+function tipTitle(filename){
+ const base=filename.replace(/\.html$/i,'').replace(/^tips[_-]?/i,'').replace(/[_-]?tips$/i,'');
+ const normalized=base.replace(/[_-]+/g,' ').trim();
+ const knownTitles={
+  'hoa vo co':'Hóa vô cơ',
+  'ky sinh trung':'Ký sinh trùng',
+  'vi sinh mien dich':'Vi sinh miễn dịch'
+ };
+ return knownTitles[normalized.toLocaleLowerCase()]||
+  normalized.replace(/\b\p{L}/gu,letter=>letter.toLocaleUpperCase());
+}
+function setTipFiles(files){
+ tipPages=files
+  .filter(file=>file.toLowerCase().endsWith('.html')&&
+   file.toLowerCase()!=='index.html'&&file.toLowerCase().includes('tips'))
+  .map(file=>({file,title:tipTitle(file)}))
+  .sort((a,b)=>a.title.localeCompare(b.title,'vi'));
+ filterTipSubjects();
+}
+function normalizeTipSearch(value){
+ return value.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase().trim();
+}
+function filterTipSubjects(){
+ const select=document.getElementById('tipSubject');
+ const search=normalizeTipSearch(document.getElementById('tipSearch').value);
+ const previous=select.value;
+ const matches=tipPages.filter(tip=>
+  normalizeTipSearch(`${tip.title} ${tip.file}`).includes(search)
+ );
+ select.replaceChildren();
+ matches.forEach(tip=>select.add(new Option(tip.title,tip.file)));
+ if(matches.some(tip=>tip.file===previous))select.value=previous;
+ else if(matches.length)select.value=matches[0].file;
+ const message=document.getElementById('tipMessage');
+ const frame=document.getElementById('tipsFrame');
+ if(!matches.length){
+  message.textContent=tipPages.length?'Không tìm thấy mẹo học phù hợp.':'Chưa tìm thấy trang mẹo học.';
+  frame.classList.add('hidden');
+  frame.removeAttribute('src');
+  return;
+ }
+ if(!matches.some(tip=>tip.file===previous)||!frame.hasAttribute('src')){
+  if(!document.getElementById('tipsView').classList.contains('hidden'))
+   loadSelectedTip();
+ }
+}
+function loadSelectedTip(){
+ const filename=document.getElementById('tipSubject').value;
+ const tip=tipPages.find(item=>item.file===filename);
+ const frame=document.getElementById('tipsFrame');
+ const message=document.getElementById('tipMessage');
+ if(!tip){
+  frame.classList.add('hidden');
+  message.textContent='Hãy chọn tài liệu mẹo học.';
+  return;
+ }
+ frame.title=`${tip.title} tips`;
+ frame.src=encodeURIComponent(tip.file);
+ frame.classList.remove('hidden');
+ message.textContent=`Đang hiển thị mẹo học: ${tip.title}.`;
+}
+function toggleTipsView(){
+ const view=document.getElementById('tipsView');
+ const opening=view.classList.contains('hidden');
+ view.classList.toggle('hidden',!opening);
+ document.getElementById('tipsToggle').setAttribute('aria-expanded',String(opening));
+ document.getElementById('tipsToggle').setAttribute('aria-label',opening?'Close tips':'Open tips');
+ if(opening){
+  closeToolsMenu();
+  filterTipSubjects();
+  if(document.getElementById('tipSubject').value)loadSelectedTip();
+  view.scrollIntoView({behavior:'smooth',block:'start'});
+ }
+}
+function closeTipsView(){
+ document.getElementById('tipsView').classList.add('hidden');
+ document.getElementById('tipsToggle').setAttribute('aria-expanded','false');
+ document.getElementById('tipsToggle').setAttribute('aria-label','Open tips');
+ document.querySelector('.page-header').scrollIntoView({behavior:'smooth',block:'start'});
+}
 async function discoverGithubQuestions(){
  const repository=githubPagesRepository();
  if(!repository)return;
@@ -237,10 +348,13 @@ async function discoverGithubQuestions(){
    const docsEntries=await githubDirectory(repository.owner,repository.repo,'docs');
    if(docsEntries.some(item=>item.name==='index.html'))entries=docsEntries;
   }
-  setServerQuestionFiles(entries.filter(item=>item.type==='file').map(item=>item.name));
+  const filenames=entries.filter(item=>item.type==='file').map(item=>item.name);
+  setServerQuestionFiles(filenames);
+  setTipFiles(filenames);
   if(!serverSubjects.length)serverDiscoveryError='Không tìm thấy tệp câu hỏi JSON trong kho GitHub.';
  }catch(error){
   serverSubjects=[];
+  setTipFiles([]);
   serverDiscoveryError=`Không thể tải danh sách câu hỏi từ GitHub: ${error.message}`;
  }
 }
@@ -259,9 +373,23 @@ async function discoverLocalQuestions(){
   return false;
  }
 }
+async function discoverLocalTips(){
+ try{
+  const response=await fetch('/api/tip-files',{cache:'no-store'});
+  if(!response.ok)throw new Error(`Local server returned ${response.status}`);
+  const files=await response.json();
+  if(!Array.isArray(files)||!files.every(file=>typeof file==='string'))
+   throw new Error('Local server returned an invalid tips-file list');
+  setTipFiles(files);
+ }catch(error){
+  setTipFiles([]);
+  console.warn('Could not discover local tips pages:',error);
+ }
+}
 async function initializeSubjects(){
  if(githubPagesRepository())await discoverGithubQuestions();
- else if(['localhost','127.0.0.1'].includes(location.hostname))await discoverLocalQuestions();
+ else if(['localhost','127.0.0.1'].includes(location.hostname))
+  await Promise.all([discoverLocalQuestions(),discoverLocalTips()]);
  await updateSubjects();
  updateBuilderTarget();
  if(serverDiscoveryError&&['localhost','127.0.0.1'].includes(location.hostname))
