@@ -1,0 +1,1952 @@
+[
+  {
+    "id": 1,
+    "category": "Chemistry",
+    "question": "Nguyên tố hóa học được đặc trưng bởi đại lượng nào sau đây?",
+    "options": [
+      "Điện tích hạt nhân nguyên tử",
+      "Khối lượng nguyên tử trung bình",
+      "Số neutron có trong hạt nhân",
+      "Số khối của hạt nhân nguyên tử"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tố hóa học là tập hợp các nguyên tử có cùng điện tích hạt nhân (cùng số proton). Các nguyên tử của cùng một nguyên tố có thể khác nhau về số neutron (đồng vị), dẫn đến số khối và khối lượng nguyên tử khác nhau, nhưng điện tích hạt nhân luôn cố định."
+  },
+  {
+    "id": 2,
+    "category": "Chemistry",
+    "question": "Phát biểu nào sau đây về nguyên tử là đúng?",
+    "options": [
+      "Hạt nhân nguyên tử chiếm phần lớn thể tích của nguyên tử",
+      "Gần như toàn bộ khối lượng nguyên tử tập trung ở hạt nhân",
+      "Electron có khối lượng gần bằng khối lượng của proton",
+      "Nguyên tử không thể bị phân chia thêm trong mọi điều kiện"
+    ],
+    "answer": 1,
+    "explanation": "Hạt nhân chứa proton và neutron có khối lượng lớn hơn gấp ~1836 lần so với khối lượng của electron ở lớp vỏ. Do đó, khối lượng electron không đáng kể và hầu như toàn bộ khối lượng nguyên tử nằm ở hạt nhân (dù hạt nhân có kích thước cực nhỏ so với toàn nguyên tử)."
+  },
+  {
+    "id": 3,
+    "category": "Chemistry",
+    "question": "Trong các chất sau, chất nào là đơn chất?",
+    "options": [
+      "Nước H₂O",
+      "Sodium chloride NaCl",
+      "Ozone O₃",
+      "Carbon dioxide CO₂"
+    ],
+    "answer": 2,
+    "explanation": "Đơn chất là chất được tạo nên từ một nguyên tố hóa học duy nhất. O₃ chỉ gồm nguyên tố Oxygen, trong khi H₂O, NaCl và CO₂ đều được tạo từ 2 nguyên tố trở lên (là hợp chất)."
+  },
+  {
+    "id": 4,
+    "category": "Chemistry",
+    "question": "Trong các chất sau, chất nào là hợp chất?",
+    "options": [
+      "Khí oxygen O₂",
+      "Khí nitrogen N₂",
+      "Kim cương được cấu tạo từ carbon",
+      "Nước H₂O"
+    ],
+    "answer": 3,
+    "explanation": "Hợp chất là chất được cấu tạo từ hai nguyên tố hóa học trở lên. H₂O được tạo từ Hydrogen và Oxygen. Các chất còn lại (O₂, N₂, kim cương C) chỉ gồm 1 nguyên tố nên đều là đơn chất."
+  },
+  {
+    "id": 5,
+    "category": "Chemistry",
+    "question": "Định luật bảo toàn khối lượng được phát biểu chính xác nhất là:",
+    "options": [
+      "Trong phản ứng hóa học, tổng khối lượng các chất tham gia bằng tổng khối lượng các sản phẩm",
+      "Tổng số mol các chất trước và sau phản ứng luôn bằng nhau",
+      "Khối lượng chất phản ứng luôn bằng khối lượng sản phẩm trong mọi phản ứng",
+      "Khối lượng riêng của chất không thay đổi sau phản ứng hóa học"
+    ],
+    "answer": 0,
+    "explanation": "Trong phản ứng hóa học thông thường, số lượng nguyên tử của mỗi nguyên tố được bảo toàn (không tự sinh ra hay mất đi), chỉ có sự thay đổi liên kết giữa các nguyên tử nên tổng khối lượng các chất tham gia bằng tổng khối lượng các sản phẩm."
+  },
+  {
+    "id": 6,
+    "category": "Chemistry",
+    "question": "Theo định luật Proust (định luật thành phần không đổi), nhận định nào sau đây là đúng?",
+    "options": [
+      "Thành phần của hợp chất phụ thuộc vào phương pháp điều chế",
+      "Một hợp chất luôn có thành phần xác định, không phụ thuộc cách điều chế",
+      "Cùng một hợp chất có thể có thành phần khác nhau tùy nguồn gốc",
+      "Hợp chất được tạo thành từ các nguyên tố kết hợp theo tỉ lệ thay đổi"
+    ],
+    "answer": 1,
+    "explanation": "Định luật thành phần không đổi của Proust phát biểu rằng: Một hợp chất hóa học dù được điều chế bằng bất kỳ phương pháp nào cũng luôn có thành phần định tính và định lượng (tỉ lệ khối lượng các nguyên tố) hoàn toàn xác định và không đổi."
+  },
+  {
+    "id": 7,
+    "category": "Chemistry",
+    "question": "Đổi nhiệt độ 37 °C sang đơn vị Kelvin, kết quả đúng là:",
+    "options": [
+      "373 K",
+      "310 K",
+      "300 K",
+      "273 K"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng công thức chuyển đổi từ độ Celsius sang Kelvin: T(K) = t(°C) + 273 = 37 + 273 = 310 K."
+  },
+  {
+    "id": 8,
+    "category": "Chemistry",
+    "question": "Nhiệt độ 98,6 °F tương ứng với bao nhiêu °C?",
+    "options": [
+      "41 °C",
+      "39 °C",
+      "37 °C",
+      "35 °C"
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng công thức chuyển đổi từ độ Fahrenheit sang độ Celsius: t(°C) = (t(°F) - 32) / 1,8 = (98,6 - 32) / 1,8 = 66,6 / 1,8 = 37 °C."
+  },
+  {
+    "id": 9,
+    "category": "Chemistry",
+    "question": "Đương lượng của H₂O trong phản ứng với acid được xác định theo số nguyên tử H thay thế hoặc kết hợp. Đương lượng của H₂O là:",
+    "options": [
+      "2",
+      "⅓",
+      "1",
+      "½"
+    ],
+    "answer": 3,
+    "explanation": "Trong phân tử H₂O có 2 nguyên tử H có khả năng tham gia phản ứng (số đơn vị đương lượng z = 2). Do đó, đương lượng của nước bằng 1/z = ½ mol."
+  },
+  {
+    "id": 10,
+    "category": "Chemistry",
+    "question": "Đương lượng gam của H₃PO₄ (M = 98 g/mol) khi trung hòa hoàn toàn (thay thế 3 H⁺) là:",
+    "options": [
+      "32,67 g",
+      "24,5 g",
+      "98 g",
+      "49 g"
+    ],
+    "answer": 0,
+    "explanation": "Công thức tính đương lượng gam: Đ = M / z. Khi trung hòa hoàn toàn H₃PO₄, cả 3 ion H⁺ đều tham gia phản ứng nên z = 3. Vậy Đ = 98 / 3 ≈ 32,67 g."
+  },
+  {
+    "id": 11,
+    "category": "Chemistry",
+    "question": "Đương lượng gam của Ca(OH)₂ (M = 74 g/mol) khi trung hòa hoàn toàn là:",
+    "options": [
+      "148 g",
+      "37 g",
+      "18,5 g",
+      "74 g"
+    ],
+    "answer": 1,
+    "explanation": "Khi trung hòa hoàn toàn base Ca(OH)₂, cả 2 nhóm OH⁻ đều phản ứng nên z = 2. Vậy đương lượng gam là: Đ = M / z = 74 / 2 = 37 g."
+  },
+  {
+    "id": 12,
+    "category": "Chemistry",
+    "question": "Đương lượng gam của Al₂(SO₄)₃ (M = 342 g/mol) trong phản ứng trao đổi, tính theo tổng điện tích của ion dương, là:",
+    "options": [
+      "342 g",
+      "171 g",
+      "57 g",
+      "114 g"
+    ],
+    "answer": 2,
+    "explanation": "Trong muối Al₂(SO₄)₃ có 2 ion Al³⁺, nên tổng điện tích của ion dương là z = 2 × 3 = 6. Đương lượng gam của muối là: Đ = 342 / 6 = 57 g."
+  },
+  {
+    "id": 13,
+    "category": "Chemistry",
+    "question": "Đương lượng gam của KMnO₄ (M = 158 g/mol) trong môi trường acid, quá trình khử Mn⁷⁺ → Mn²⁺ nhận 5 electron, là:",
+    "options": [
+      "158 g",
+      "79 g",
+      "52,7 g",
+      "31,6 g"
+    ],
+    "answer": 3,
+    "explanation": "Trong phản ứng oxi hóa - khử, z bằng số electron mà 1 phân tử chất oxi hóa (hoặc khử) nhận vào (hoặc nhường đi). Ở đây z = 5, nên Đ = 158 / 5 = 31,6 g."
+  },
+  {
+    "id": 14,
+    "category": "Chemistry",
+    "question": "Nồng độ đương lượng (N) của dung dịch H₂SO₄ chứa 4,9 g chất tan trong 500 mL dung dịch (M = 98 g/mol) là:",
+    "options": [
+      "0,4 N",
+      "0,2 N",
+      "0,1 N",
+      "0,8 N"
+    ],
+    "answer": 1,
+    "explanation": "Đương lượng gam của H₂SO₄ là Đ = 98 / 2 = 49 g. Đổi V = 500 mL = 0,5 L. Nồng độ đương lượng: CN = m / (Đ × V) = 4,9 / (49 × 0,5) = 0,2 N. (Lưu ý: Trong bản đề cương gốc có đánh dấu nhầm đáp án A, nhưng kết quả tính toán chính xác theo công thức là 0,2 N)."
+  },
+  {
+    "id": 15,
+    "category": "Chemistry",
+    "question": "Thể tích dung dịch HCl 0,5 N cần dùng để trung hòa hoàn toàn 100 mL dung dịch NaOH 0,25 N là:",
+    "options": [
+      "100 mL",
+      "50 mL",
+      "25 mL",
+      "200 mL"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng định luật đương lượng cho phản ứng trung hòa: N(HCl) × V(HCl) = N(NaOH) × V(NaOH) ⇔ 0,5 × V(HCl) = 0,25 × 100 ⇒ V(HCl) = 50 mL."
+  },
+  {
+    "id": 16,
+    "category": "Chemistry",
+    "question": "Cần bao nhiêu mL dung dịch NaOH 0,2 N để trung hòa hoàn toàn 50 mL dung dịch H₂SO₄ 0,1 N?",
+    "options": [
+      "12,5 mL",
+      "50 mL",
+      "25 mL",
+      "100 mL"
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng định luật đương lượng: N(NaOH) × V(NaOH) = N(H₂SO₄) × V(H₂SO₄) ⇔ 0,2 × V(NaOH) = 0,1 × 50 ⇒ V(NaOH) = 25 mL."
+  },
+  {
+    "id": 17,
+    "category": "Chemistry",
+    "question": "Đơn vị micromol (µmol) tương đương với:",
+    "options": [
+      "10⁻³ mol",
+      "10⁻¹² mol",
+      "10⁻⁹ mol",
+      "10⁻⁶ mol"
+    ],
+    "answer": 3,
+    "explanation": "Tiền tố 'micro' (µ) trong hệ đo lường quốc tế SI biểu thị hệ số 10⁻⁶ (một phần triệu). Do đó 1 µmol = 10⁻⁶ mol."
+  },
+  {
+    "id": 18,
+    "category": "Chemistry",
+    "question": "Đổi 250 µmol sang mol, kết quả là:",
+    "options": [
+      "2,5 × 10⁻⁴ mol",
+      "2,5 × 10⁻³ mol",
+      "2,5 × 10⁻⁵ mol",
+      "2,5 × 10⁻² mol"
+    ],
+    "answer": 0,
+    "explanation": "Vì 1 µmol = 10⁻⁶ mol, ta có: 250 µmol = 250 × 10⁻⁶ mol = 2,5 × 10⁻⁴ mol."
+  },
+  {
+    "id": 19,
+    "category": "Chemistry",
+    "question": "Khoảng cách 5 nm tương đương với bao nhiêu mét?",
+    "options": [
+      "5 × 10⁻⁸ m",
+      "5 × 10⁻⁹ m",
+      "5 × 10⁻⁷ m",
+      "5 × 10⁻⁶ m"
+    ],
+    "answer": 1,
+    "explanation": "Tiền tố 'nano' (n) biểu thị hệ số 10⁻⁹ (một phần tỉ). Do đó 5 nm = 5 × 10⁻⁹ m."
+  },
+  {
+    "id": 20,
+    "category": "Chemistry",
+    "question": "Đơn vị angstrom (Å) tương đương với:",
+    "options": [
+      "1 × 10⁻⁹ m",
+      "1 × 10⁻⁸ m",
+      "1 × 10⁻¹⁰ m",
+      "1 × 10⁻¹² m"
+    ],
+    "answer": 2,
+    "explanation": "Angstrom (Å) là đơn vị đo độ dài thường dùng ở cấp độ nguyên tử/phân tử, quy ước bằng 0,1 nm = 1 × 10⁻¹⁰ m."
+  },
+  {
+    "id": 21,
+    "category": "Chemistry",
+    "question": "Áp suất 1 atm tương đương với bao nhiêu Pa?",
+    "options": [
+      "10 132 Pa",
+      "1 013 Pa",
+      "1 013 250 Pa",
+      "101 325 Pa"
+    ],
+    "answer": 3,
+    "explanation": "Theo quy chuẩn quốc tế, áp suất khí quyển tiêu chuẩn 1 atm = 760 mmHg = 101 325 Pa (xấp xỉ 101,325 kPa)."
+  },
+  {
+    "id": 22,
+    "category": "Chemistry",
+    "question": "Đơn vị nào sau đây là đơn vị của năng lượng trong hệ SI?",
+    "options": [
+      "Joule (J)",
+      "Newton (N)",
+      "Watt (W)",
+      "Pascal (Pa)"
+    ],
+    "answer": 0,
+    "explanation": "Trong hệ SI, Joule (J) là đơn vị đo năng lượng (công, nhiệt lượng). Các đơn vị còn lại lần lượt là của lực (Newton), công suất (Watt) và áp suất (Pascal)."
+  },
+  {
+    "id": 23,
+    "category": "Chemistry",
+    "question": "Nồng độ phần trăm khối lượng (% w/w) của một dung dịch được định nghĩa là:",
+    "options": [
+      "Số gam chất tan trong 100 mL dung dịch",
+      "Số gam chất tan trong 100 g dung dịch",
+      "Số mol chất tan trong 1 kg dung môi",
+      "Số mL chất tan trong 100 mL dung dịch"
+    ],
+    "answer": 1,
+    "explanation": "Nồng độ phần trăm khối lượng cho biết số gam chất tan có trong 100 g dung dịch: C% = (m_ct / m_dd) × 100%."
+  },
+  {
+    "id": 24,
+    "category": "Chemistry",
+    "question": "Nồng độ molan (m) được định nghĩa là:",
+    "options": [
+      "Số đương lượng gam chất tan trong 1 lít dung dịch",
+      "Số mol chất tan trong 1 lít dung dịch",
+      "Số mol chất tan trong 1 kg dung môi",
+      "Số gam chất tan trong 1 kg dung dịch"
+    ],
+    "answer": 2,
+    "explanation": "Khác với nồng độ mol (CM, tính theo thể tích dung dịch), nồng độ molan (Cm) được tính bằng số mol chất tan hòa tan trong đúng 1 kg (1000 g) dung môi nguyên chất."
+  },
+  {
+    "id": 25,
+    "category": "Chemistry",
+    "question": "Hòa tan 20 g NaOH (M = 40 g/mol) vào nước để được 500 mL dung dịch. Nồng độ mol (CM) của dung dịch là:",
+    "options": [
+      "1 M",
+      "2 M",
+      "4 M",
+      "0,5 M"
+    ],
+    "answer": 0,
+    "explanation": "Số mol NaOH: n = 20 / 40 = 0,5 mol. Đổi V = 500 mL = 0,5 L. Nồng độ mol: CM = n / V = 0,5 / 0,5 = 1 M."
+  },
+  {
+    "id": 26,
+    "category": "Chemistry",
+    "question": "Nồng độ mol của dung dịch H₂SO₄ 10% (khối lượng riêng d = 1,1 g/mL, M = 98 g/mol) xấp xỉ bằng:",
+    "options": [
+      "2,24 M",
+      "1,12 M",
+      "0,56 M",
+      "5,6 M"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng công thức liên hệ giữa CM và C%: CM = (10 × C% × d) / M = (10 × 10 × 1,1) / 98 = 110 / 98 ≈ 1,12 M."
+  },
+  {
+    "id": 27,
+    "category": "Chemistry",
+    "question": "Hòa tan 5,85 g NaCl (M = 58,5 g/mol) vào nước thành 250 mL dung dịch. Nồng độ mol của dung dịch là:",
+    "options": [
+      "0,2 M",
+      "0,1 M",
+      "0,4 M",
+      "1,0 M"
+    ],
+    "answer": 2,
+    "explanation": "Số mol NaCl: n = 5,85 / 58,5 = 0,1 mol. Đổi V = 250 mL = 0,25 L. Nồng độ mol: CM = 0,1 / 0,25 = 0,4 M."
+  },
+  {
+    "id": 28,
+    "category": "Chemistry",
+    "question": "Dung dịch đường glucose 5% có khối lượng 200 g. Khối lượng glucose có trong dung dịch là:",
+    "options": [
+      "20 g",
+      "15 g",
+      "5 g",
+      "10 g"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng công thức tính khối lượng chất tan từ nồng độ phần trăm: m_glucose = (m_dd × C%) / 100% = (200 × 5%) / 100% = 10 g."
+  },
+  {
+    "id": 29,
+    "category": "Chemistry",
+    "question": "Trong hệ SI, đơn vị cơ bản của nhiệt độ là:",
+    "options": [
+      "Rankine (°R)",
+      "Kelvin (K)",
+      "Độ Celsius (°C)",
+      "Độ Fahrenheit (°F)"
+    ],
+    "answer": 1,
+    "explanation": "Hệ đo lường quốc tế SI quy định 7 đơn vị cơ bản, trong đó đơn vị đo nhiệt độ nhiệt động lực học là Kelvin (K) (lưu ý không viết ký hiệu độ ° trước K)."
+  },
+  {
+    "id": 30,
+    "category": "Chemistry",
+    "question": "Đơn vị cơ bản của lượng chất trong hệ SI là:",
+    "options": [
+      "Gram (g)",
+      "Đương lượng gam (eq)",
+      "Mol (mol)",
+      "Phân tử (molecule)"
+    ],
+    "answer": 2,
+    "explanation": "Trong 7 đơn vị cơ bản của hệ SI, mol là đơn vị đo lượng chất (chứa 6,022 × 10²³ thực thể vi mô như nguyên tử, phân tử, ion...)."
+  },
+  {
+    "id": 31,
+    "category": "Chemistry",
+    "question": "Đơn vị cơ bản của chiều dài trong hệ SI là:",
+    "options": [
+      "Milimet (mm)",
+      "Angstrom (Å)",
+      "Centimet (cm)",
+      "Mét (m)"
+    ],
+    "answer": 3,
+    "explanation": "Trong hệ SI, mét (m) là đơn vị cơ bản dùng để đo chiều dài; các đơn vị như mm, cm là bội/ước số thập phân của mét."
+  },
+  {
+    "id": 32,
+    "category": "Chemistry",
+    "question": "Hằng số khí R = 8,314 J/mol·K được dùng khi áp suất tính theo đơn vị nào?",
+    "options": [
+      "Pa và thể tích tính theo m³",
+      "bar và thể tích tính theo L",
+      "atm",
+      "mmHg"
+    ],
+    "answer": 0,
+    "explanation": "Vì 1 J = 1 N·m = 1 Pa·m³, nên khi sử dụng giá trị R = 8,314 J/mol·K trong phương trình khí lý tưởng PV = nRT, áp suất P phải tính theo Pa và thể tích V tính theo m³."
+  },
+  {
+    "id": 33,
+    "category": "Chemistry",
+    "question": "Áp suất 760 mmHg tương đương với:",
+    "options": [
+      "101,3 atm",
+      "1 atm",
+      "2 atm",
+      "0,5 atm"
+    ],
+    "answer": 1,
+    "explanation": "Theo định nghĩa truyền thống, áp suất 1 atm tương đương áp suất của cột thủy ngân cao 760 mm ở điều kiện tiêu chuẩn (760 mmHg hay 760 Torr)."
+  },
+  {
+    "id": 34,
+    "category": "Chemistry",
+    "question": "Số gam NaOH có trong 250 mL dung dịch NaOH 0,4 M (M = 40 g/mol) là:",
+    "options": [
+      "2 g",
+      "16 g",
+      "4 g",
+      "8 g"
+    ],
+    "answer": 2,
+    "explanation": "Số mol NaOH: n = CM × V = 0,4 × 0,25 = 0,1 mol. Khối lượng NaOH: m = n × M = 0,1 × 40 = 4 g."
+  },
+  {
+    "id": 35,
+    "category": "Chemistry",
+    "question": "Dung dịch H₂SO₄ có C% = 25%, d = 1,2 g/mL. Nồng độ mol của dung dịch (M = 98 g/mol) là:",
+    "options": [
+      "1,22 M",
+      "6,12 M",
+      "0,61 M",
+      "3,06 M"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng công thức quy đổi: CM = (10 × C% × d) / M = (10 × 25 × 1,2) / 98 = 300 / 98 ≈ 3,06 M."
+  },
+  {
+    "id": 36,
+    "category": "Chemistry",
+    "question": "Ở cùng nhiệt độ và áp suất, 1 mol khí hydrogen và 1 mol khí oxygen có thể tích:",
+    "options": [
+      "Bằng nhau",
+      "Khí oxygen lớn hơn",
+      "Phụ thuộc vào khối lượng mol",
+      "Khí hydrogen lớn hơn"
+    ],
+    "answer": 0,
+    "explanation": "Theo định luật Avogadro, ở cùng điều kiện nhiệt độ và áp suất, những thể tích bằng nhau của mọi chất khí đều chứa cùng một số phân tử (cùng số mol), không phụ thuộc vào bản chất hay khối lượng mol của khí."
+  },
+  {
+    "id": 37,
+    "category": "Chemistry",
+    "question": "Khi chuyển đổi nồng độ phần trăm sang nồng độ mol, khối lượng riêng của dung dịch cho biết:",
+    "options": [
+      "Khối lượng mol của dung môi",
+      "Khối lượng dung dịch trên một đơn vị thể tích (g/mL)",
+      "Số mol chất tan có trong 1 L dung dịch",
+      "Khối lượng của dung môi"
+    ],
+    "answer": 1,
+    "explanation": "Công thức khối lượng riêng là d = m_dd / V_dd, biểu thị khối lượng của 1 đơn vị thể tích dung dịch (g/mL), giúp quy đổi giữa khối lượng dung dịch (trong C%) và thể tích dung dịch (trong CM)."
+  },
+  {
+    "id": 38,
+    "category": "Chemistry",
+    "question": "Hợp chất nào sau đây có đương lượng gam bằng đúng khối lượng mol phân tử của nó?",
+    "options": [
+      "Al₂(SO₄)₃",
+      "H₂SO₄",
+      "HCl",
+      "Ca(OH)₂"
+    ],
+    "answer": 2,
+    "explanation": "Vì Đ = M / z, nên Đ = M khi z = 1. Trong các chất đã cho, HCl là đơn acid chỉ có 1 ion H⁺ thay thế (z = 1), còn Al₂(SO₄)₃ (z = 6), H₂SO₄ (z = 2) và Ca(OH)₂ (z = 2) đều có z > 1."
+  },
+  {
+    "id": 39,
+    "category": "Chemistry",
+    "question": "Đơn vị nào sau đây là đơn vị của nồng độ đương lượng?",
+    "options": [
+      "M",
+      "g/mL",
+      "%",
+      "N"
+    ],
+    "answer": 3,
+    "explanation": "Nồng độ đương lượng (Normality) được ký hiệu đơn vị là N (hoặc đlg/L). Các đơn vị M, g/mL, % lần lượt thuộc về nồng độ mol, khối lượng riêng và nồng độ phần trăm."
+  },
+  {
+    "id": 40,
+    "category": "Chemistry",
+    "question": "Một nguyên tử có 17 proton và 18 neutron. Số khối của nguyên tử này là:",
+    "options": [
+      "35",
+      "17",
+      "36",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "Số khối (A) bằng tổng số proton (Z) và số neutron (N) trong hạt nhân: A = Z + N = 17 + 18 = 35."
+  },
+  {
+    "id": 41,
+    "category": "Chemistry",
+    "question": "Hạt nào trong nguyên tử mang điện tích âm?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Hạt nhân",
+      "Neutron"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử gồm hạt nhân mang điện dương (chứa proton mang điện +1 và neutron không mang điện) và lớp vỏ gồm các electron mang điện tích âm (-1)."
+  },
+  {
+    "id": 42,
+    "category": "Chemistry",
+    "question": "Mật độ electron trong nguyên tử đạt giá trị lớn nhất ở vị trí nào?",
+    "options": [
+      "Trên bề mặt nguyên tử",
+      "Càng xa hạt nhân",
+      "Càng gần hạt nhân",
+      "Ở khoảng giữa các lớp electron"
+    ],
+    "answer": 2,
+    "explanation": "Do lực hút tĩnh điện Coulomb giữa hạt nhân mang điện dương và electron mang điện âm, xác suất tìm thấy electron (mật độ đám mây electron) tập trung dày đặc nhất ở vùng càng gần hạt nhân và giảm dần khi ra xa."
+  },
+  {
+    "id": 43,
+    "category": "Chemistry",
+    "question": "Xác suất tìm thấy electron trong vùng orbital nguyên tử (AO) khoảng bao nhiêu?",
+    "options": [
+      "90–95%",
+      "100%",
+      "70%",
+      "50%"
+    ],
+    "answer": 0,
+    "explanation": "Theo cơ học lượng tử, orbital nguyên tử (AO) là vùng không gian xung quanh hạt nhân mà tại đó xác suất có mặt (tìm thấy) electron là lớn nhất, thường được quy ước khoảng 90–95%."
+  },
+  {
+    "id": 44,
+    "category": "Chemistry",
+    "question": "Số electron tối đa có thể có trong lớp electron thứ n = 3 là:",
+    "options": [
+      "6",
+      "18",
+      "32",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Số electron tối đa trên lớp electron thứ n được tính bằng công thức 2n². Với n = 3, số electron tối đa là: 2 × 3² = 2 × 9 = 18 electron."
+  },
+  {
+    "id": 45,
+    "category": "Chemistry",
+    "question": "Phân lớp d chứa tối đa bao nhiêu electron?",
+    "options": [
+      "6",
+      "2",
+      "10",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Phân lớp d (l = 2) có 5 orbital nguyên tử (AO). Vì mỗi AO chứa tối đa 2 electron (nguyên lý Pauli), nên phân lớp d chứa tối đa 5 × 2 = 10 electron."
+  },
+  {
+    "id": 46,
+    "category": "Chemistry",
+    "question": "Với n = 4, số lượng tử phụ l nhận các giá trị nào?",
+    "options": [
+      "Từ 0 đến 4",
+      "Từ 1 đến 4",
+      "Từ −3 đến 3",
+      "Từ 0 đến 3"
+    ],
+    "answer": 3,
+    "explanation": "Với một giá trị của số lượng tử chính n, số lượng tử phụ l nhận các giá trị nguyên từ 0 đến n - 1. Khi n = 4, l nhận các giá trị 0, 1, 2, 3 (tương ứng các phân lớp s, p, d, f)."
+  },
+  {
+    "id": 47,
+    "category": "Chemistry",
+    "question": "Với l = 2 (phân lớp d), số giá trị có thể có của số lượng tử từ ml là:",
+    "options": [
+      "5",
+      "3",
+      "7",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Số lượng tử từ ml nhận các giá trị nguyên từ -l đến +l, tức là có 2l + 1 giá trị. Với l = 2, ml ∈ {-2, -1, 0, +1, +2}, gồm tổng cộng 5 giá trị (ứng với 5 AO d)."
+  },
+  {
+    "id": 48,
+    "category": "Chemistry",
+    "question": "Số orbital nguyên tử (AO) tối đa trong một phân lớp p là:",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Phân lớp p ứng với l = 1, nên ml có 2(1) + 1 = 3 giá trị (-1, 0, +1), tương ứng với 3 orbital nguyên tử (px, py, pz)."
+  },
+  {
+    "id": 49,
+    "category": "Chemistry",
+    "question": "Số electron tối đa có thể có trên một orbital nguyên tử là:",
+    "options": [
+      "6",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Theo nguyên lý loại trừ Pauli, trên một orbital nguyên tử (AO) chỉ có thể chứa tối đa 2 electron và hai electron này phải có chiều tự quay (spin) ngược nhau (ms = +½ và ms = -½)."
+  },
+  {
+    "id": 50,
+    "category": "Chemistry",
+    "question": "Cấu hình electron đúng của nguyên tử Fe (Z = 26) ở trạng thái cơ bản là:",
+    "options": [
+      "[Ar]4s¹3d⁷",
+      "[Ar]4s²3d⁴4p²",
+      "[Ar]3d⁸",
+      "[Ar]4s²3d⁶"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tử Fe có 26 electron. Phần lõi khí hiếm Ar chiếm 18 electron (1s²2s²2p⁶3s²3p⁶). 8 electron còn lại điền vào phân lớp 4s có mức năng lượng thấp hơn trước (4s²), sau đó điền tiếp 6 electron vào phân lớp 3d (3d⁶).\nPHẦN II. BẢN ĐÁP ÁN ĐÍNH KÈM (CÂU 1 – CÂU 50)\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\n1\nA\n11\nB\n21\nD\n31\nD\n41\nB\n2\nB\n12\nC\n22\nA\n32\nA\n42\nC\n3\nC\n13\nD\n23\nB\n33\nB\n43\nA\n4\nD\n14\nB\n24\nC\n34\nC\n44\nB\n5\nA\n15\nB\n25\nA\n35\nD\n45\nC\n6\nB\n16\nC\n26\nB\n36\nA\n46\nD\n7\nB\n17\nD\n27\nC\n37\nB\n47\nA\n8\nC\n18\nA\n28\nD\n38\nC\n48\nB\n9\nD\n19\nB\n29\nB\n39\nD\n49\nC\n10\nA\n20\nC\n30\nC\n40\nA\n50\nD\n* Lưu ý ở Câu 14: Tính toán chính xác theo công thức nồng độ đương lượng cho kết quả là 0,2 N (Đáp án B). Bản đề cương gốc có đánh dấu nhầm phương án A.\nĐỀ CƯƠNG ÔN TẬP THI KẾT THÚC HỌC PHẦN\nMÔN: HÓA ĐẠI CƯƠNG (CÂU 51 – CÂU 100)\nTổng hợp Câu hỏi gốc, 4 Phương án A–B–C–D, Đáp án đúng, Lời giải thích chi tiết & Bảng đáp án tra cứu nhanh\nPHẦN I. CHI TIẾT CÂU HỎI, ĐÁP ÁN VÀ LỜI GIẢI THÍCH (CÂU 51 – 100)"
+  },
+  {
+    "id": 51,
+    "category": "Chemistry",
+    "question": "Cấu hình electron đúng của nguyên tử Cu (Z = 29) ở trạng thái cơ bản là:",
+    "options": [
+      "[Ar]3d¹⁰4s¹",
+      "[Ar]3d⁸4s³",
+      "[Ar]3d⁹4s²",
+      "[Ar]3d¹⁰4p¹"
+    ],
+    "answer": 0,
+    "explanation": "Theo quy tắc phân bố thông thường, cấu hình của Cu sẽ là [Ar]3d⁹4s². Tuy nhiên, để đạt trạng thái bão hòa bền vững ở phân lớp 3d (10 electron), một electron từ phân lớp 4s nhảy sang phân lớp 3d, tạo thành cấu hình bền vững [Ar]3d¹⁰4s¹."
+  },
+  {
+    "id": 52,
+    "category": "Chemistry",
+    "question": "Nguyên tử Cl (Z = 17) có bao nhiêu electron độc thân ở trạng thái cơ bản?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Cấu hình electron của Cl (Z = 17) là 1s²2s²2p⁶3s²3p⁵. Phân lớp ngoài cùng 3p⁵ có 5 electron điền vào 3 orbital p theo quy tắc Hund (↑↓ ↑↓ ↑), do đó có 1 electron độc thân."
+  },
+  {
+    "id": 53,
+    "category": "Chemistry",
+    "question": "Nguyên tử oxygen (Z = 8) ở trạng thái cơ bản có bao nhiêu electron độc thân?",
+    "options": [
+      "0",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Cấu hình electron của O (Z = 8) là 1s²2s²2p⁴. Ở phân lớp 2p⁴, 4 electron phân bố vào 3 orbital p tạo thành 1 cặp ghép đôi và 2 electron độc thân (↑↓ ↑ ↑)."
+  },
+  {
+    "id": 54,
+    "category": "Chemistry",
+    "question": "Nguyên tố Na (Z = 11) thuộc nhóm nào trong bảng tuần hoàn?",
+    "options": [
+      "IIIA",
+      "IIA",
+      "VIIA",
+      "IA"
+    ],
+    "answer": 3,
+    "explanation": "Cấu hình electron của Na (Z = 11) là 1s²2s²2p⁶3s¹. Nguyên tử có 1 electron hóa trị ở phân lớp ngoài cùng 3s (nguyên tố khối s), nên thuộc nhóm IA (kim loại kiềm)."
+  },
+  {
+    "id": 55,
+    "category": "Chemistry",
+    "question": "Nguyên tố có cấu hình [Ar]3d¹⁰4s²4p⁴ thuộc:",
+    "options": [
+      "Chu kỳ 4, nhóm VIA",
+      "Chu kỳ 4, nhóm IVA",
+      "Chu kỳ 5, nhóm VIA",
+      "Chu kỳ 3, nhóm IVA"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tử có 4 lớp electron (lớp ngoài cùng là lớp 4) nên thuộc chu kỳ 4. Phân lớp 3d đã bão hòa (3d¹⁰), nên số electron hóa trị bằng tổng số electron lớp ngoài cùng 4s²4p⁴ là 2 + 4 = 6 (nguyên tố p), suy ra thuộc nhóm VIA."
+  },
+  {
+    "id": 56,
+    "category": "Chemistry",
+    "question": "Nguyên tố Ca (Z = 20) có cấu hình [Ar]4s² thuộc khối nguyên tố nào?",
+    "options": [
+      "Khối d",
+      "Khối s",
+      "Khối f",
+      "Khối p"
+    ],
+    "answer": 1,
+    "explanation": "Khối nguyên tố được xác định dựa vào phân lớp có mức năng lượng cao nhất đang được điền electron cuối cùng. Ở Ca, electron cuối cùng điền vào phân lớp 4s, nên Ca thuộc khối s."
+  },
+  {
+    "id": 57,
+    "category": "Chemistry",
+    "question": "Nguyên tố thuộc khối d trong các nguyên tố sau là:",
+    "options": [
+      "C",
+      "Na",
+      "Fe",
+      "Cl"
+    ],
+    "answer": 2,
+    "explanation": "Cấu hình electron của Fe (Z = 26) là [Ar]3d⁶4s², electron cuối cùng điền vào phân lớp 3d nên thuộc khối d. Trong khi đó C và Cl thuộc khối p, còn Na thuộc khối s."
+  },
+  {
+    "id": 58,
+    "category": "Chemistry",
+    "question": "Nguyên tố Z = 13 (Al) có electron cuối cùng điền vào phân lớp nào?",
+    "options": [
+      "s",
+      "f",
+      "d",
+      "p"
+    ],
+    "answer": 3,
+    "explanation": "Cấu hình electron của Al (Z = 13) là 1s²2s²2p⁶3s²3p¹. Electron thứ 13 (cuối cùng) được điền vào phân lớp 3p."
+  },
+  {
+    "id": 59,
+    "category": "Chemistry",
+    "question": "Trong một chu kỳ, khi đi từ trái sang phải, bán kính nguyên tử:",
+    "options": [
+      "Giảm",
+      "Không đổi",
+      "Tăng",
+      "Tăng rồi giảm"
+    ],
+    "answer": 0,
+    "explanation": "Trong cùng một chu kỳ (từ trái sang phải), các nguyên tử có cùng số lớp electron nhưng điện tích hạt nhân tăng dần, làm lực hút giữa hạt nhân với các electron lớp ngoài cùng mạnh lên, kéo lớp vỏ lại gần hạt nhân hơn nên bán kính giảm."
+  },
+  {
+    "id": 60,
+    "category": "Chemistry",
+    "question": "Trong một nhóm A, khi đi từ trên xuống dưới, năng lượng ion hóa:",
+    "options": [
+      "Tăng",
+      "Giảm",
+      "Dao động không theo quy luật",
+      "Không đổi"
+    ],
+    "answer": 1,
+    "explanation": "Đi từ trên xuống dưới trong một nhóm A, số lớp electron tăng nhanh làm bán kính nguyên tử tăng và hiệu ứng chắn mạnh lên. Lực hút của hạt nhân với electron lớp ngoài cùng yếu đi, do đó tốn ít năng lượng hơn để tách electron ra (năng lượng ion hóa giảm)."
+  },
+  {
+    "id": 61,
+    "category": "Chemistry",
+    "question": "Nguyên tố có độ âm điện lớn nhất trong bảng tuần hoàn là:",
+    "options": [
+      "Na",
+      "Cl",
+      "F",
+      "Ca"
+    ],
+    "answer": 2,
+    "explanation": "Độ âm điện tăng từ trái sang phải trong một chu kỳ và giảm từ trên xuống dưới trong một nhóm. Không tính khí hiếm, Fluorine (F) nằm ở góc trên bên phải bảng tuần hoàn nên có độ âm điện lớn nhất (3,98 theo thang Pauling)."
+  },
+  {
+    "id": 62,
+    "category": "Chemistry",
+    "question": "Nguyên tố có năng lượng ion hóa nhỏ nhất trong một chu kỳ thường là:",
+    "options": [
+      "Khí hiếm",
+      "Phi kim mạnh",
+      "Halogen",
+      "Kim loại kiềm"
+    ],
+    "answer": 3,
+    "explanation": "Trong một chu kỳ, năng lượng ion hóa có xu hướng tăng dần từ trái sang phải. Kim loại kiềm (nhóm IA) đứng đầu mỗi chu kỳ, có bán kính lớn nhất và chỉ có 1 electron ở lớp ngoài cùng rất dễ bị tách ra nên có năng lượng ion hóa nhỏ nhất."
+  },
+  {
+    "id": 63,
+    "category": "Chemistry",
+    "question": "Trong nhóm halogen (VIIA), nguyên tố có ái lực electron lớn nhất là:",
+    "options": [
+      "Cl",
+      "F",
+      "Br",
+      "I"
+    ],
+    "answer": 0,
+    "explanation": "Mặc dù F có độ âm điện lớn hơn, nhưng nguyên tử F có bán kính quá nhỏ, mật độ electron trên lớp 2p rất dày đặc nên gây ra lực đẩy tĩnh điện mạnh với electron mới đi vào. Do đó, Cl mới là nguyên tố có ái lực electron (năng lượng tỏa ra khi nhận thêm electron) lớn nhất."
+  },
+  {
+    "id": 64,
+    "category": "Chemistry",
+    "question": "Trong nhóm IA, từ Li đến Cs, tính kim loại:",
+    "options": [
+      "Không đổi",
+      "Tăng dần",
+      "Giảm dần",
+      "Tăng rồi giảm"
+    ],
+    "answer": 1,
+    "explanation": "Trong một nhóm A, khi đi từ trên xuống dưới (từ Li đến Cs), bán kính nguyên tử tăng làm khả năng nhường electron hóa trị càng dễ dàng hơn, nên tính kim loại tăng dần."
+  },
+  {
+    "id": 65,
+    "category": "Chemistry",
+    "question": "Nguyên tố phi kim có tính phi kim mạnh nhất trong nhóm VIIA là:",
+    "options": [
+      "Br",
+      "I",
+      "F",
+      "At"
+    ],
+    "answer": 2,
+    "explanation": "Trong nhóm VIIA, khi đi từ trên xuống dưới bán kính nguyên tử tăng làm khả năng thu hút electron giảm dần. Fluorine (F) đứng đầu nhóm, có bán kính nhỏ nhất và độ âm điện lớn nhất nên là phi kim mạnh nhất."
+  },
+  {
+    "id": 66,
+    "category": "Chemistry",
+    "question": "Nguyên tố thuộc nhóm VA có 5 electron hóa trị. Số electron hóa trị của nguyên tố nhóm VA là:",
+    "options": [
+      "7",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Đối với các nguyên tố thuộc phân nhóm chính (nhóm A), số thứ tự của nhóm bằng đúng số electron ở lớp ngoài cùng (cũng chính là số electron hóa trị). Do đó nguyên tố nhóm VA có 5 electron hóa trị (ns²np³)."
+  },
+  {
+    "id": 67,
+    "category": "Chemistry",
+    "question": "Nguyên tố Br (Z = 35) thuộc:",
+    "options": [
+      "Chu kỳ 4, nhóm VIIA",
+      "Chu kỳ 4, nhóm VA",
+      "Chu kỳ 5, nhóm VIIA",
+      "Chu kỳ 3, nhóm VIIA"
+    ],
+    "answer": 0,
+    "explanation": "Cấu hình electron của Br (Z = 35) là [Ar]3d¹⁰4s²4p⁵. Nguyên tử có 4 lớp electron (thuộc chu kỳ 4) và có 7 electron ở lớp ngoài cùng 4s²4p⁵ (thuộc nhóm VIIA)."
+  },
+  {
+    "id": 68,
+    "category": "Chemistry",
+    "question": "Ion Fe²⁺ (Z = 26) có cấu hình electron là:",
+    "options": [
+      "[Ar]3d⁸",
+      "[Ar]3d⁶",
+      "[Ar]4s²",
+      "[Ar]3d⁴4s²"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử Fe có cấu hình [Ar]3d⁶4s². Khi nhường 2 electron để tạo thành ion Fe²⁺, nguyên tử sẽ mất 2 electron ở lớp ngoài cùng nhất trước (tức phân lớp 4s²), để lại cấu hình [Ar]3d⁶."
+  },
+  {
+    "id": 69,
+    "category": "Chemistry",
+    "question": "Ion Cl⁻ có bao nhiêu electron?",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "Nguyên tử trung hòa Cl (Z = 17) có 17 electron. Khi nhận thêm 1 electron để tạo thành anion Cl⁻, tổng số electron của ion là 17 + 1 = 18."
+  },
+  {
+    "id": 70,
+    "category": "Chemistry",
+    "question": "Theo quy tắc Klechkowski, phân lớp nào có năng lượng thấp hơn phân lớp 3d?",
+    "options": [
+      "4d",
+      "4p",
+      "5s",
+      "4s"
+    ],
+    "answer": 3,
+    "explanation": "Theo quy tắc Klechkowski, mức năng lượng tăng theo tổng (n + l): Phân lớp 4s có n + l = 4 + 0 = 4; phân lớp 3d có n + l = 3 + 2 = 5. Vì 4 < 5 nên phân lớp 4s có mức năng lượng thấp hơn phân lớp 3d và được điền electron trước."
+  },
+  {
+    "id": 71,
+    "category": "Chemistry",
+    "question": "Phân lớp p³ có bao nhiêu electron độc thân theo quy tắc Hund?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Theo quy tắc Hund, trong cùng một phân lớp, các electron sẽ phân bố sao cho số electron độc thân là tối đa. Phân lớp p có 3 orbital nên 3 electron sẽ chiếm 3 orbital riêng biệt (↑ ↑ ↑), tạo ra 3 electron độc thân."
+  },
+  {
+    "id": 72,
+    "category": "Chemistry",
+    "question": "Số lượng tử spin ms của electron có thể nhận giá trị:",
+    "options": [
+      "±1",
+      "±½",
+      "1, 2, 3",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Số lượng tử spin ms đặc trưng cho chuyển động tự quay (spin) của electron và chỉ nhận một trong hai giá trị là +½ hoặc −½."
+  },
+  {
+    "id": 73,
+    "category": "Chemistry",
+    "question": "Bộ bốn số lượng tử nào sau đây là hợp lệ?",
+    "options": [
+      "n = 2, l = 2, ml = 0, ms = +½",
+      "n = 2, l = 0, ml = 1, ms = −½",
+      "n = 3, l = 1, ml = −1, ms = +½",
+      "n = 1, l = 1, ml = 0, ms = +½"
+    ],
+    "answer": 2,
+    "explanation": "Điều kiện hợp lệ của bốn số lượng tử: n ≥ 1; 0 ≤ l ≤ n − 1; −l ≤ ml ≤ +l; ms = ±½. Câu A sai vì l = n = 2; Câu B sai vì l = 0 thì ml chỉ bằng 0; Câu D sai vì l = n = 1. Câu C thỏa mãn đầy đủ tất cả các điều kiện."
+  },
+  {
+    "id": 74,
+    "category": "Chemistry",
+    "question": "Bộ bốn số lượng tử nào sau đây KHÔNG hợp lệ?",
+    "options": [
+      "n = 2, l = 1, ml = 0, ms = +½",
+      "n = 4, l = 3, ml = −2, ms = −½",
+      "n = 5, l = 4, ml = 4, ms = +½",
+      "n = 3, l = 0, ml = 1, ms = +½"
+    ],
+    "answer": 3,
+    "explanation": "Khi số lượng tử phụ l = 0 (phân lớp s), số lượng tử từ ml nhận giá trị từ −l đến +l nên chỉ có thể nhận giá trị duy nhất là ml = 0. Do đó ml = 1 là không hợp lệ."
+  },
+  {
+    "id": 75,
+    "category": "Chemistry",
+    "question": "Số orbital nguyên tử có trong lớp electron n = 3 là:",
+    "options": [
+      "9",
+      "18",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Tổng số orbital nguyên tử (AO) trong lớp electron thứ n bằng n². Với n = 3, số AO là 3² = 9 (gồm 1 AO 3s, 3 AO 3p và 5 AO 3d)."
+  },
+  {
+    "id": 76,
+    "category": "Chemistry",
+    "question": "Năng lượng của electron trong nguyên tử hydrogen chủ yếu phụ thuộc vào số lượng tử nào?",
+    "options": [
+      "l",
+      "n",
+      "ms",
+      "ml"
+    ],
+    "answer": 1,
+    "explanation": "Đối với hệ một electron như nguyên tử hydrogen (H), không có tương tác đẩy giữa các electron nên mức năng lượng của electron chỉ phụ thuộc duy nhất vào số lượng tử chính n theo công thức En = −13,6 / n² (eV)."
+  },
+  {
+    "id": 77,
+    "category": "Chemistry",
+    "question": "Ion Mg²⁺ có cấu hình electron giống khí hiếm nào?",
+    "options": [
+      "Ar",
+      "He",
+      "Ne",
+      "Kr"
+    ],
+    "answer": 2,
+    "explanation": "Nguyên tử Mg (Z = 12) có cấu hình 1s²2s²2p⁶3s². Khi mất 2 electron lớp ngoài cùng tạo thành Mg²⁺, ion này còn 10 electron với cấu hình 1s²2s²2p⁶, giống hệt khí hiếm Neon (Ne, Z = 10)."
+  },
+  {
+    "id": 78,
+    "category": "Chemistry",
+    "question": "Ion Na⁺ và ion F⁻ có điểm chung nào sau đây?",
+    "options": [
+      "Cùng điện tích",
+      "Cùng số proton",
+      "Cùng số neutron",
+      "Cùng số electron"
+    ],
+    "answer": 3,
+    "explanation": "Na (Z = 11) nhường 1e thành Na⁺ có 11 − 1 = 10 electron. F (Z = 9) nhận 1e thành F⁻ có 9 + 1 = 10 electron. Vậy hai ion này đẳng electron (đều có 10 electron giống khí hiếm Ne)."
+  },
+  {
+    "id": 79,
+    "category": "Chemistry",
+    "question": "Các đồng vị của cùng một nguyên tố khác nhau ở đại lượng nào?",
+    "options": [
+      "Số neutron",
+      "Điện tích hạt nhân",
+      "Số electron",
+      "Số proton"
+    ],
+    "answer": 0,
+    "explanation": "Đồng vị là những nguyên tử có cùng số proton (cùng điện tích hạt nhân và số electron ở trạng thái trung hòa) nhưng khác nhau về số neutron, dẫn đến số khối A khác nhau."
+  },
+  {
+    "id": 80,
+    "category": "Chemistry",
+    "question": "Đồng vị carbon-14 có bao nhiêu neutron?",
+    "options": [
+      "20",
+      "8",
+      "14",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tố Carbon có số hiệu nguyên tử Z = 6 (tức có 6 proton). Đồng vị carbon-14 có số khối A = 14, nên số neutron là N = A − Z = 14 − 6 = 8."
+  },
+  {
+    "id": 81,
+    "category": "Chemistry",
+    "question": "Nguyên tố X có Z = 16. Cấu hình electron lớp ngoài cùng của X là:",
+    "options": [
+      "3s²3p⁶",
+      "3s²3p³",
+      "3s²3p⁴",
+      "4s²4p⁴"
+    ],
+    "answer": 2,
+    "explanation": "Viết cấu hình electron đầy đủ cho Z = 16 (S): 1s²2s²2p⁶3s²3p⁴. Lớp ngoài cùng là lớp thứ 3 có cấu hình 3s²3p⁴."
+  },
+  {
+    "id": 82,
+    "category": "Chemistry",
+    "question": "Nguyên tố thuộc chu kỳ 2, nhóm VA là:",
+    "options": [
+      "O",
+      "Ne",
+      "F",
+      "N"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tố thuộc chu kỳ 2, nhóm VA có 2 lớp electron và 5 electron lớp ngoài cùng (1s²2s²2p³), tổng số electron là 7 (Z = 7), chính là nguyên tố Nitrogen (N)."
+  },
+  {
+    "id": 83,
+    "category": "Chemistry",
+    "question": "Cr (Z = 24) có cấu hình electron ngoại lệ [Ar]3d⁵4s¹. Số electron độc thân của Cr ở trạng thái cơ bản là:",
+    "options": [
+      "6",
+      "1",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Phân lớp 3d⁵ có 5 electron điền đều vào 5 orbital d (5 electron độc thân) và phân lớp 4s¹ có 1 electron độc thân. Tổng cộng Cr có 5 + 1 = 6 electron độc thân."
+  },
+  {
+    "id": 84,
+    "category": "Chemistry",
+    "question": "Số electron tối đa có thể có trong lớp electron thứ ba (lớp M) là:",
+    "options": [
+      "32",
+      "18",
+      "8",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Lớp M ứng với số lượng tử chính n = 3. Áp dụng công thức tính số electron tối đa của một lớp là 2n², ta có 2 × 3² = 18 electron."
+  },
+  {
+    "id": 85,
+    "category": "Chemistry",
+    "question": "Lớp electron L ứng với giá trị số lượng tử chính nào?",
+    "options": [
+      "n = 4",
+      "n = 3",
+      "n = 2",
+      "n = 1"
+    ],
+    "answer": 2,
+    "explanation": "Theo quy ước ký hiệu các lớp electron từ trong ra ngoài bằng chữ cái in hoa: lớp K (n = 1), lớp L (n = 2), lớp M (n = 3), lớp N (n = 4)..."
+  },
+  {
+    "id": 86,
+    "category": "Chemistry",
+    "question": "Nguyên tố có cấu hình electron lớp ngoài cùng ns² thuộc nhóm nào?",
+    "options": [
+      "Nhóm VIIIA",
+      "Nhóm IIIA",
+      "Nhóm IA",
+      "Nhóm IIA"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tố có 2 electron ở phân lớp ngoài cùng ns² (và phân lớp d bên trong nếu có đã bão hòa, trừ trường hợp đặc biệt của He thuộc khí hiếm) đều thuộc nhóm IIA (kim loại kiềm thổ)."
+  },
+  {
+    "id": 87,
+    "category": "Chemistry",
+    "question": "Tính chất nào sau đây là tính chất tuần hoàn của các nguyên tố?",
+    "options": [
+      "Bán kính nguyên tử",
+      "Số khối",
+      "Số neutron",
+      "Khối lượng nguyên tử"
+    ],
+    "answer": 0,
+    "explanation": "Khi điện tích hạt nhân tăng dần, cấu hình electron lớp ngoài cùng biến đổi tuần hoàn dẫn đến các đại lượng phụ thuộc vào cấu hình electron như bán kính nguyên tử, năng lượng ion hóa, độ âm điện, tính kim loại/phi kim biến đổi tuần hoàn. Số khối, số neutron và khối lượng nguyên tử chỉ tăng đơn điệu."
+  },
+  {
+    "id": 88,
+    "category": "Chemistry",
+    "question": "Trong một chu kỳ, khi đi từ trái sang phải, tính phi kim:",
+    "options": [
+      "Không đổi",
+      "Tăng dần",
+      "Tăng rồi giảm",
+      "Giảm dần"
+    ],
+    "answer": 1,
+    "explanation": "Trong một chu kỳ (từ trái sang phải), bán kính nguyên tử giảm dần và điện tích hạt nhân tăng dần làm khả năng thu hút electron của nguyên tử tăng lên, do đó tính phi kim tăng dần (trừ khí hiếm)."
+  },
+  {
+    "id": 89,
+    "category": "Chemistry",
+    "question": "Bán kính ion Na⁺ so với bán kính nguyên tử Na là:",
+    "options": [
+      "Bằng nhau",
+      "Không xác định được",
+      "Nhỏ hơn",
+      "Lớn hơn"
+    ],
+    "answer": 2,
+    "explanation": "Nguyên tử Na (1s²2s²2p⁶3s¹) có 3 lớp electron. Khi mất 1 electron tạo thành cation Na⁺ (1s²2s²2p⁶), ion này chỉ còn 2 lớp electron nên bán kính nhỏ hơn đáng kể so với nguyên tử Na."
+  },
+  {
+    "id": 90,
+    "category": "Chemistry",
+    "question": "Ion Cl⁻ có cấu hình electron giống khí hiếm nào?",
+    "options": [
+      "Ne",
+      "Kr",
+      "He",
+      "Ar"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tử Cl (Z = 17) nhận thêm 1 electron tạo thành ion Cl⁻ có 18 electron với cấu hình 1s²2s²2p⁶3s²3p⁶, trùng với cấu hình của khí hiếm Argon (Ar, Z = 18)."
+  },
+  {
+    "id": 91,
+    "category": "Chemistry",
+    "question": "Nguyên tố có số electron lớp ngoài cùng là 7 và thuộc chu kỳ 3 là:",
+    "options": [
+      "Cl",
+      "Br",
+      "S",
+      "F"
+    ],
+    "answer": 0,
+    "explanation": "Thuộc chu kỳ 3 (có 3 lớp electron) và có 7 electron lớp ngoài cùng nên cấu hình electron của nguyên tử là 1s²2s²2p⁶3s²3p⁵, có tổng cộng 17 electron (Z = 17), đó là Chlorine (Cl)."
+  },
+  {
+    "id": 92,
+    "category": "Chemistry",
+    "question": "Ion Ca²⁺ có bao nhiêu electron?",
+    "options": [
+      "24",
+      "18",
+      "22",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử Ca (Z = 20) có 20 electron. Khi nhường 2 electron để trở thành cation Ca²⁺, số electron còn lại là 20 − 2 = 18."
+  },
+  {
+    "id": 93,
+    "category": "Chemistry",
+    "question": "Nguyên tử có Z = 9 (fluorine) có bao nhiêu electron lớp ngoài cùng?",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Cấu hình electron của F (Z = 9) là 1s²2s²2p⁵. Lớp ngoài cùng là lớp thứ 2 (2s²2p⁵) có tổng cộng 2 + 5 = 7 electron."
+  },
+  {
+    "id": 94,
+    "category": "Chemistry",
+    "question": "Nguyên tử có 11 proton và 12 neutron có số khối là:",
+    "options": [
+      "11",
+      "22",
+      "12",
+      "23"
+    ],
+    "answer": 3,
+    "explanation": "Số khối A bằng tổng số proton (Z) và số neutron (N): A = Z + N = 11 + 12 = 23."
+  },
+  {
+    "id": 95,
+    "category": "Chemistry",
+    "question": "Cấu hình electron lớp hóa trị ns² của một nguyên tố nhóm IIA. Đây là đặc điểm của:",
+    "options": [
+      "Nhóm IIA",
+      "Nhóm IB",
+      "Nhóm VIIIB",
+      "Nhóm IIIA"
+    ],
+    "answer": 0,
+    "explanation": "Các nguyên tố kim loại kiềm thổ thuộc nhóm IIA đều có cấu hình electron lớp ngoài cùng (lớp hóa trị) đặc trưng là ns²."
+  },
+  {
+    "id": 96,
+    "category": "Chemistry",
+    "question": "Nguyên tố Z = 7 (nitrogen) có số electron độc thân ở trạng thái cơ bản là:",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Cấu hình electron của N (Z = 7) là 1s²2s²2p³. Phân lớp 2p³ có 3 electron phân bố độc thân trên 3 orbital 2p (↑ ↑ ↑), nên có 3 electron độc thân."
+  },
+  {
+    "id": 97,
+    "category": "Chemistry",
+    "question": "Ion Al³⁺ có bao nhiêu electron?",
+    "options": [
+      "13",
+      "16",
+      "10",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Nguyên tử Al (Z = 13) có 13 electron. Khi nhường 3 electron để tạo thành ion Al³⁺, số electron còn lại là 13 − 3 = 10."
+  },
+  {
+    "id": 98,
+    "category": "Chemistry",
+    "question": "Nguyên tố thuộc khối p trong các nguyên tố sau là:",
+    "options": [
+      "La",
+      "Fe",
+      "Ca",
+      "Si"
+    ],
+    "answer": 3,
+    "explanation": "Cấu hình electron của Si (Z = 14) là 1s²2s²2p⁶3s²3p², electron cuối cùng điền vào phân lớp 3p nên Si thuộc khối p. Các nguyên tố còn lại lần lượt thuộc khối f (La), khối d (Fe) và khối s (Ca)."
+  },
+  {
+    "id": 99,
+    "category": "Chemistry",
+    "question": "Trong chu kỳ 2, nguyên tố có độ âm điện lớn nhất là:",
+    "options": [
+      "F",
+      "C",
+      "O",
+      "Li"
+    ],
+    "answer": 0,
+    "explanation": "Trong chu kỳ 2, độ âm điện tăng dần từ trái sang phải (Li < Be < B < C < N < O < F). Fluorine (F) đứng cuối dãy phi kim chu kỳ 2 nên có độ âm điện lớn nhất."
+  },
+  {
+    "id": 100,
+    "category": "Chemistry",
+    "question": "Theo quy tắc bát tử, ion Cl⁻ đạt cấu hình bền bằng cách:",
+    "options": [
+      "Nhường 1 electron",
+      "Nhận 1 electron",
+      "Nhường 7 electron",
+      "Góp chung 2 electron"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử Cl có 7 electron lớp ngoài cùng (3s²3p⁵). Theo quy tắc bát tử, để đạt cấu hình bền vững 8 electron lớp ngoài cùng giống khí hiếm Ar, nguyên tử Cl có xu hướng nhận thêm 1 electron tạo thành ion Cl⁻.\nPHẦN II. BẢN ĐÁP ÁN ĐÍNH KÈM (TRA CỨU NHANH CÂU 51 – 100)\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\n51\nA\n61\nC\n71\nA\n81\nC\n91\nA\n52\nB\n62\nD\n72\nB\n82\nD\n92\nB\n53\nC\n63\nA\n73\nC\n83\nA\n93\nC\n54\nD\n64\nB\n74\nD\n84\nB\n94\nD\n55\nA\n65\nC\n75\nA\n85\nC\n95\nA\n56\nB\n66\nD\n76\nB\n86\nD\n96\nB\n57\nC\n67\nA\n77\nC\n87\nA\n97\nC\n58\nD\n68\nB\n78\nD\n88\nB\n98\nD\n59\nA\n69\nC\n79\nA\n89\nC\n99\nA\n60\nB\n70\nD\n80\nB\n90\nD\n100\nB\nĐỀ CƯƠNG ÔN TẬP THI KẾT THÚC HỌC PHẦN\nMÔN: HÓA ĐẠI CƯƠNG (CÂU 101 – 150)\nTổng hợp câu hỏi gốc, 4 phương án A B C D, Đáp án đúng, Lời giải thích & Bản đáp án đính kèm\nPHẦN I. CÂU HỎI GỐC, ĐÁP ÁN ĐÚNG VÀ LỜI GIẢI THÍCH CHI TIẾT"
+  },
+  {
+    "id": 101,
+    "category": "Chemistry",
+    "question": "Liên kết ion được hình thành giữa cặp nguyên tử nào sau đây?",
+    "options": [
+      "C – H",
+      "O = O",
+      "Na – Cl",
+      "H – H"
+    ],
+    "answer": 2,
+    "explanation": "Liên kết ion hình thành do lực hút tĩnh điện giữa các ion mang điện tích trái dấu, thường gặp giữa kim loại điển hình và phi kim điển hình. Na nhường 1e tạo thành Na⁺ và Cl nhận 1e tạo thành Cl⁻, tạo nên hợp chất ion NaCl. Các cặp còn lại đều là liên kết cộng hóa trị giữa các phi kim."
+  },
+  {
+    "id": 102,
+    "category": "Chemistry",
+    "question": "Điều kiện để hình thành liên kết ion là:",
+    "options": [
+      "Hai nguyên tử đều là phi kim",
+      "Hai nguyên tử đều là kim loại",
+      "Hai nguyên tử có độ âm điện bằng nhau",
+      "Hai nguyên tử có độ âm điện chênh lệch lớn"
+    ],
+    "answer": 3,
+    "explanation": "Khi hiệu độ âm điện giữa hai nguyên tử lớn (Δχ ≥ 1,7 theo thang Pauling), nguyên tử có độ âm điện lớn hơn sẽ hút hẳn cặp electron dùng chung về phía mình để tạo thành ion âm, còn nguyên tử kia mất electron tạo thành ion dương."
+  },
+  {
+    "id": 103,
+    "category": "Chemistry",
+    "question": "Phân tử nào sau đây có liên kết cộng hóa trị không phân cực?",
+    "options": [
+      "H₂",
+      "NaCl",
+      "H₂O",
+      "HCl"
+    ],
+    "answer": 0,
+    "explanation": "Phân tử H₂ được tạo thành từ hai nguyên tử hydrogen giống hệt nhau nên hiệu độ âm điện bằng 0 (Δχ = 0). Cặp electron dùng chung nằm chính giữa hai hạt nhân, tạo nên liên kết cộng hóa trị không phân cực."
+  },
+  {
+    "id": 104,
+    "category": "Chemistry",
+    "question": "Trong ion NH₄⁺, liên kết N–H⁺ được hình thành theo kiểu nào?",
+    "options": [
+      "Kim loại",
+      "Cho – nhận",
+      "Cộng hóa trị không phân cực",
+      "Ion"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử N trong NH₃ còn một cặp electron hóa trị tự do (chất cho), còn ion H⁺ có orbital 1s trống (chất nhận). Cặp electron dùng chung chỉ do một phía nguyên tử N đóng góp nên đây là liên kết cộng hóa trị kiểu cho – nhận."
+  },
+  {
+    "id": 105,
+    "category": "Chemistry",
+    "question": "Phân tử nào sau đây là phân tử phân cực?",
+    "options": [
+      "CO₂",
+      "CCl₄",
+      "H₂O",
+      "SO₃"
+    ],
+    "answer": 2,
+    "explanation": "Phân tử H₂O có cấu trúc dạng chữ V (góc liên kết ≈ 104,5°), bất đối xứng nên hai vectơ mômen lưỡng cực của liên kết O–H không triệt tiêu nhau, làm phân tử có mômen lưỡng cực tổng khác 0 (μ ≈ 1,85 D). Các phân tử CO₂ (thẳng), CCl₄ (tứ diện đều) và SO₃ (tam giác đều) đều đối xứng nên không phân cực."
+  },
+  {
+    "id": 106,
+    "category": "Chemistry",
+    "question": "Phân tử nào sau đây không phân cực mặc dù có liên kết phân cực?",
+    "options": [
+      "H₂O",
+      "HCl",
+      "NH₃",
+      "CO₂"
+    ],
+    "answer": 3,
+    "explanation": "Liên kết C=O phân cực về phía O, nhưng phân tử CO₂ có cấu trúc thẳng hàng đối xứng (O=C=O). Hai vectơ mômen lưỡng cực ngược chiều và bằng nhau về độ lớn nên triệt tiêu lẫn nhau (μ = 0)."
+  },
+  {
+    "id": 107,
+    "category": "Chemistry",
+    "question": "Trong các phân tử sau, phân tử nào phân cực?",
+    "options": [
+      "CHCl₃",
+      "CO₂",
+      "BF₃",
+      "CH₄"
+    ],
+    "answer": 0,
+    "explanation": "CHCl₃ có dạng tứ diện lệch (do 1 nguyên tử H khác với 3 nguyên tử Cl xung quanh C). Vì mất tính đối xứng hoàn toàn nên các mômen lưỡng cực không triệt tiêu nhau, làm phân tử phân cực. Các chất CO₂, BF₃, CH₄ đều đối xứng hoàn toàn."
+  },
+  {
+    "id": 108,
+    "category": "Chemistry",
+    "question": "Chất nào sau đây thuận từ?",
+    "options": [
+      "Ne",
+      "O₂",
+      "N₂",
+      "H₂"
+    ],
+    "answer": 1,
+    "explanation": "Theo thuyết orbital phân tử (MO), cấu hình electron của phân tử O₂ có 2 electron độc thân nằm trên hai orbital phản liên kết π*(2px) và π*(2py), nên O₂ có tính thuận từ (bị nam châm hút)."
+  },
+  {
+    "id": 109,
+    "category": "Chemistry",
+    "question": "Chất nào sau đây nghịch từ?",
+    "options": [
+      "NO",
+      "NO₂",
+      "N₂",
+      "O₂"
+    ],
+    "answer": 2,
+    "explanation": "Phân tử N₂ có tổng cộng 14 electron, tất cả đều ghép đôi trên các orbital phân tử (không còn electron độc thân) nên có tính nghịch từ. Các chất NO (15e), NO₂ (23e) và O₂ đều có electron độc thân nên thuận từ."
+  },
+  {
+    "id": 110,
+    "category": "Chemistry",
+    "question": "Liên kết σ được hình thành khi các AO xen phủ theo cách nào?",
+    "options": [
+      "Không có tương tác",
+      "Bên cạnh nhau",
+      "Ngoài trục liên kết",
+      "Dọc theo trục liên kết"
+    ],
+    "answer": 3,
+    "explanation": "Liên kết σ (sigma) được hình thành do sự xen phủ trục của các orbital nguyên tử (AO) dọc theo đường nối tâm hai hạt nhân (trục liên kết), tạo ra vùng xen phủ lớn và rất bền vững."
+  },
+  {
+    "id": 111,
+    "category": "Chemistry",
+    "question": "So với liên kết σ, liên kết π:",
+    "options": [
+      "Kém bền hơn",
+      "Bằng nhau",
+      "Bền hơn",
+      "Không xác định được"
+    ],
+    "answer": 0,
+    "explanation": "Liên kết π (pi) hình thành do sự xen phủ bên của hai AO p (hoặc d) nằm ở hai bên trục liên kết. Mức độ xen phủ bên nhỏ hơn xen phủ trục nên liên kết π kém bền hơn và dễ bị đứt gãy hơn liên kết σ."
+  },
+  {
+    "id": 112,
+    "category": "Chemistry",
+    "question": "Trong phân tử N₂ có số liên kết σ và π lần lượt là:",
+    "options": [
+      "3 π",
+      "1 σ và 2 π",
+      "2 σ và 1 π",
+      "3 σ"
+    ],
+    "answer": 1,
+    "explanation": "Phân tử N₂ có liên kết ba (N≡N). Trong liên kết ba giữa hai nguyên tử luôn gồm 1 liên kết σ bền vững và 2 liên kết π."
+  },
+  {
+    "id": 113,
+    "category": "Chemistry",
+    "question": "Số liên kết π trong phân tử ethylene C₂H₄ là:",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Công thức cấu tạo của ethylene là CH₂=CH₂. Bốn liên kết đơn C–H là 4 liên kết σ, còn trong liên kết đôi C=C có 1 liên kết σ và 1 liên kết π."
+  },
+  {
+    "id": 114,
+    "category": "Chemistry",
+    "question": "Tính định hướng của liên kết cộng hóa trị được giải thích bởi:",
+    "options": [
+      "Kích thước nguyên tử lớn",
+      "Mật độ electron đồng đều",
+      "Electron luôn chuyển động tự do",
+      "Các AO chỉ xen phủ theo hướng xác định"
+    ],
+    "answer": 3,
+    "explanation": "Các orbital nguyên tử (trừ AO s hình cầu) có sự phân bố mật độ electron định hướng trong không gian (ví dụ các AO px, py, pz vuông góc nhau). Liên kết cộng hóa trị bền nhất khi các AO xen phủ cực đại theo những hướng không gian xác định đó, quyết định hình dạng phân tử."
+  },
+  {
+    "id": 115,
+    "category": "Chemistry",
+    "question": "Tính bão hòa của liên kết cộng hóa trị theo thuyết VB được quyết định bởi:",
+    "options": [
+      "Số electron độc thân trong nguyên tử",
+      "Độ âm điện của nguyên tử",
+      "Số electron ngoài cùng của nguyên tử",
+      "Khối lượng nguyên tử"
+    ],
+    "answer": 0,
+    "explanation": "Theo thuyết liên kết hóa trị (VB), mỗi liên kết cộng hóa trị thông thường được tạo thành bởi sự ghép đôi của 2 electron độc thân có spin ngược chiều từ hai nguyên tử. Do đó số liên kết tối đa một nguyên tử tạo thành bị giới hạn bởi số electron độc thân (ở trạng thái cơ bản hoặc kích thích) của nó."
+  },
+  {
+    "id": 116,
+    "category": "Chemistry",
+    "question": "Hóa trị spin của nitrogen (Z = 7) theo thuyết VB là:",
+    "options": [
+      "5",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Cấu hình lớp ngoài cùng của N (Z = 7) là 2s²2p³, có 3 electron độc thân ở phân lớp 2p. Vì lớp n = 2 không có phân lớp 2d nên N không thể kích thích tách cặp electron 2s², do đó cộng hóa trị tối đa theo cơ chế ghép đôi spin của N là 3."
+  },
+  {
+    "id": 117,
+    "category": "Chemistry",
+    "question": "Lưu huỳnh (Z = 16) có thể có hóa trị tối đa là:",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Cấu hình electron lớp ngoài cùng của S (Z = 16) là 3s²3p⁴3d⁰. Ở trạng thái cơ bản S có 2 electron độc thân; khi kích thích, các electron ghép đôi ở 3p và 3s có thể nhảy lên phân lớp trống 3d để tạo tối đa 6 electron độc thân (3s¹3p³3d²), ứng với hóa trị tối đa là 6 (ví dụ trong SF₆, H₂SO₄)."
+  },
+  {
+    "id": 118,
+    "category": "Chemistry",
+    "question": "Nguyên tử Be (Z = 4) ở trạng thái kích thích có bao nhiêu electron độc thân?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Ở trạng thái cơ bản, Be có cấu hình 1s²2s² (0 electron độc thân). Khi nhận năng lượng kích thích, 1 electron từ 2s chuyển lên orbital trống 2p tạo thành cấu hình 1s²2s¹2p¹, có 2 electron độc thân."
+  },
+  {
+    "id": 119,
+    "category": "Chemistry",
+    "question": "Lai hóa sp tạo ra góc liên kết giữa các orbital lai hóa là:",
+    "options": [
+      "180°",
+      "109,28°",
+      "90°",
+      "120°"
+    ],
+    "answer": 0,
+    "explanation": "Lai hóa sp tổ hợp 1 AO s và 1 AO p tạo ra 2 AO lai hóa hướng về hai phía ngược nhau trên một đường thẳng để lực đẩy giữa chúng nhỏ nhất, nên góc liên kết bằng 180°."
+  },
+  {
+    "id": 120,
+    "category": "Chemistry",
+    "question": "Lai hóa sp² tạo ra góc liên kết giữa các orbital lai hóa là:",
+    "options": [
+      "180°",
+      "120°",
+      "109,28°",
+      "90°"
+    ],
+    "answer": 1,
+    "explanation": "Lai hóa sp² tổ hợp 1 AO s và 2 AO p tạo thành 3 AO lai hóa nằm trong cùng một mặt phẳng, hướng về ba đỉnh của một tam giác đều nên góc liên kết là 120°."
+  },
+  {
+    "id": 121,
+    "category": "Chemistry",
+    "question": "Lai hóa sp³ tạo ra góc liên kết giữa các orbital lai hóa là:",
+    "options": [
+      "90°",
+      "180°",
+      "109,28°",
+      "120°"
+    ],
+    "answer": 2,
+    "explanation": "Lai hóa sp³ tổ hợp 1 AO s và 3 AO p tạo thành 4 AO lai hóa hướng về bốn đỉnh của một hình tứ diện đều với tâm là nguyên tử trung tâm, tạo góc liên kết chuẩn là 109° 28' (109,28°)."
+  },
+  {
+    "id": 122,
+    "category": "Chemistry",
+    "question": "Phân tử CH₄ có kiểu lai hóa nào?",
+    "options": [
+      "sp³d",
+      "sp²",
+      "sp",
+      "sp³"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tử trung tâm C trong CH₄ tạo 4 liên kết σ với 4 nguyên tử H và không còn cặp electron tự do nào (tổng số cặp electron hóa trị quanh C là 4), nên C ở trạng thái lai hóa sp³."
+  },
+  {
+    "id": 123,
+    "category": "Chemistry",
+    "question": "Phân tử BeF₂ có dạng hình học nào?",
+    "options": [
+      "Thẳng",
+      "Tứ diện",
+      "Chữ V",
+      "Tam giác đều"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tử Be trong BeF₂ ở trạng thái lai hóa sp, tạo 2 liên kết σ với 2 nguyên tử F và không còn cặp electron tự do nào, nên phân tử có dạng đường thẳng (góc liên kết 180°)."
+  },
+  {
+    "id": 124,
+    "category": "Chemistry",
+    "question": "Phân tử BF₃ có dạng hình học nào?",
+    "options": [
+      "Thẳng",
+      "Tam giác phẳng",
+      "Tứ diện",
+      "Chữ V"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử B trong BF₃ ở trạng thái lai hóa sp², tạo 3 liên kết σ với 3 nguyên tử F và không còn cặp electron tự do, nên phân tử có cấu trúc tam giác phẳng đều (góc liên kết 120°)."
+  },
+  {
+    "id": 125,
+    "category": "Chemistry",
+    "question": "Điều kiện để các AO lai hóa bền là:",
+    "options": [
+      "Chỉ dùng AO p để lai hóa",
+      "Năng lượng các AO tham gia lai hóa khác nhau nhiều",
+      "Năng lượng các AO tham gia lai hóa xấp xỉ nhau",
+      "Phải có electron ghép đôi"
+    ],
+    "answer": 2,
+    "explanation": "Sự lai hóa chỉ xảy ra có hiệu quả và tạo ra các AO lai hóa bền vững khi các orbital nguyên tử tham gia tổ hợp thuộc cùng một lớp (hoặc các phân lớp sát nhau) có mức năng lượng xấp xỉ nhau."
+  },
+  {
+    "id": 126,
+    "category": "Chemistry",
+    "question": "Từ 1 AO s và 3 AO p có thể tạo ra bao nhiêu AO lai hóa sp³?",
+    "options": [
+      "5",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Theo nguyên tắc bảo toàn số orbital khi lai hóa, tổng số orbital tham gia tổ hợp bằng tổng số orbital lai hóa tạo thành: 1 + 3 = 4 AO lai hóa sp³."
+  },
+  {
+    "id": 127,
+    "category": "Chemistry",
+    "question": "Từ 1 AO s và 2 AO p có thể tạo ra bao nhiêu AO lai hóa sp²?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Tổ hợp 1 AO s và 2 AO p sẽ tạo ra đúng 1 + 2 = 3 AO lai hóa sp² có năng lượng và hình dạng hoàn toàn giống nhau."
+  },
+  {
+    "id": 128,
+    "category": "Chemistry",
+    "question": "Liên kết hydro được hình thành giữa nguyên tử H liên kết với nguyên tử nào sau đây?",
+    "options": [
+      "Na hoặc K",
+      "O, N hoặc F",
+      "P hoặc Cl",
+      "C hoặc S"
+    ],
+    "answer": 1,
+    "explanation": "Liên kết hydro (X–H···Y) hình thành khi nguyên tử H đã liên kết cộng hóa trị với một nguyên tử có độ âm điện rất lớn và bán kính nhỏ (điển hình là F, O, N) chịu lực hút tĩnh điện phụ với một nguyên tử F, O, N khác còn cặp electron tự do."
+  },
+  {
+    "id": 129,
+    "category": "Chemistry",
+    "question": "Liên kết hydro làm tăng đại lượng nào sau đây của chất?",
+    "options": [
+      "Tính acid",
+      "Độ điện li",
+      "Nhiệt độ sôi",
+      "Năng lượng ion hóa"
+    ],
+    "answer": 2,
+    "explanation": "Liên kết hydro liên phân tử làm các phân tử liên kết chặt chẽ với nhau hơn, đòi hỏi phải cung cấp thêm nhiệt năng để tách các phân tử ra khỏi nhau khi hóa hơi hoặc nóng chảy, do đó làm tăng rõ rệt nhiệt độ sôi và nhiệt độ nóng chảy của chất."
+  },
+  {
+    "id": 130,
+    "category": "Chemistry",
+    "question": "So với liên kết hydro liên phân tử, liên kết hydro nội phân tử thường:",
+    "options": [
+      "Không tồn tại",
+      "Có năng lượng bằng nhau",
+      "Yếu hơn",
+      "Bền hơn"
+    ],
+    "answer": 2,
+    "explanation": "Liên kết hydro nội phân tử hình thành trong nội bộ cùng một phân tử (tạo vòng 5 hoặc 6 cạnh) nên góc liên kết X–H···Y thường bị bẻ cong, lệch khỏi phương thẳng hàng 180° tối ưu. Do đó xét về độ bền năng lượng của bản thân liên kết, liên kết hydro nội phân tử thường yếu hơn liên kết hydro liên phân tử (Lưu ý: đề gốc có thể đánh dấu nhầm phương án D)."
+  },
+  {
+    "id": 131,
+    "category": "Chemistry",
+    "question": "Lực hút Van der Waals giữa các phân tử không phân cực được gọi là:",
+    "options": [
+      "Lực London",
+      "Lực lưỡng cực",
+      "Lực Debye",
+      "Lực Keesom"
+    ],
+    "answer": 0,
+    "explanation": "Lực tương tác Van der Waals gồm 3 thành phần: lực định hướng (Keesom), lực cảm ứng (Debye) và lực khuếch tán (lực London). Giữa các phân tử không phân cực chỉ tồn tại lưỡng cực tức thời gây ra lực khuếch tán London."
+  },
+  {
+    "id": 132,
+    "category": "Chemistry",
+    "question": "Lực Keesom xuất hiện giữa:",
+    "options": [
+      "Phân tử phân cực và phân tử không phân cực",
+      "Hai phân tử phân cực",
+      "Ion và phân tử",
+      "Hai phân tử không phân cực"
+    ],
+    "answer": 1,
+    "explanation": "Lực định hướng Keesom là lực hút tĩnh điện xuất hiện giữa các lưỡng cực vĩnh cửu của hai phân tử phân cực khi các đầu mang điện tích trái dấu của chúng hướng về phía nhau."
+  },
+  {
+    "id": 133,
+    "category": "Chemistry",
+    "question": "Lực Debye xuất hiện giữa:",
+    "options": [
+      "Hai ion trái dấu",
+      "Hai phân tử phân cực",
+      "Phân tử phân cực và phân tử không phân cực",
+      "Hai phân tử không phân cực"
+    ],
+    "answer": 2,
+    "explanation": "Lực cảm ứng Debye xuất hiện khi một phân tử phân cực (lưỡng cực vĩnh cửu) tiếp cận và làm biến dạng đám mây electron của một phân tử không phân cực, tạo ra ở đó một lưỡng cực cảm ứng và hút nhau."
+  },
+  {
+    "id": 134,
+    "category": "Chemistry",
+    "question": "Phân tử CO₂ không phân cực vì:",
+    "options": [
+      "Liên kết C=O không phân cực",
+      "Có electron độc thân",
+      "Là chất khí ở điều kiện thường",
+      "Cấu trúc đối xứng làm các liên kết phân cực triệt tiêu nhau"
+    ],
+    "answer": 3,
+    "explanation": "Phân tử CO₂ có hình học đường thẳng đối xứng (O=C=O), hai vectơ mômen lưỡng cực của hai liên kết C=O bằng nhau về độ lớn và ngược chiều nhau nên tổng hợp lại triệt tiêu hoàn toàn (μ = 0)."
+  },
+  {
+    "id": 135,
+    "category": "Chemistry",
+    "question": "Phân tử NH₃ phân cực vì:",
+    "options": [
+      "Có cấu trúc bất đối xứng, các lưỡng cực không triệt tiêu nhau",
+      "Có bốn nguyên tử",
+      "Có liên kết ion",
+      "Có liên kết π"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tử N trong NH₃ lai hóa sp³ nhưng còn 1 cặp electron tự do, tạo nên cấu trúc hình chóp tam giác (bất đối xứng). Ba vectơ mômen lưỡng cực của liên kết N–H không triệt tiêu nhau mà cộng hợp cùng chiều với lưỡng cực của cặp electron tự do, làm phân tử phân cực mạnh."
+  },
+  {
+    "id": 136,
+    "category": "Chemistry",
+    "question": "Đơn vị thường dùng của mômen lưỡng cực là:",
+    "options": [
+      "Pascal",
+      "Debye",
+      "Newton",
+      "Joule"
+    ],
+    "answer": 1,
+    "explanation": "Trong hóa học, mômen lưỡng cực điện (μ = q ⋅ d) của phân tử thường được đo bằng đơn vị Debye (D), với quy ước 1 D ≈ 3,336 × 10⁻³⁰ C⋅m."
+  },
+  {
+    "id": 137,
+    "category": "Chemistry",
+    "question": "Hai nguyên tử có độ chênh lệch độ âm điện càng lớn thì liên kết giữa chúng:",
+    "options": [
+      "Trở thành liên kết π",
+      "Không phân cực",
+      "Càng phân cực",
+      "Càng ít phân cực"
+    ],
+    "answer": 2,
+    "explanation": "Độ âm điện đặc trưng cho khả năng hút electron liên kết của nguyên tử. Khi hiệu độ âm điện Δχ càng lớn, cặp electron dùng chung bị hút lệch về phía nguyên tử có độ âm điện lớn hơn càng mạnh, làm liên kết càng phân cực (tiến dần về liên kết ion)."
+  },
+  {
+    "id": 138,
+    "category": "Chemistry",
+    "question": "Phân tử nào sau đây là phân tử phân cực (chỉ gồm 2 nguyên tử)?",
+    "options": [
+      "N₂",
+      "O₂",
+      "Cl₂",
+      "HBr"
+    ],
+    "answer": 3,
+    "explanation": "Đối với phân tử gồm 2 nguyên tử, phân tử phân cực khi được tạo bởi hai nguyên tử khác nhau có độ âm điện chênh lệch (HBr). Các phân tử N₂, O₂, Cl₂ đều gồm hai nguyên tử giống nhau nên không phân cực."
+  },
+  {
+    "id": 139,
+    "category": "Chemistry",
+    "question": "Phân tử SO₃ không phân cực vì:",
+    "options": [
+      "Có cấu trúc đối xứng",
+      "Có lai hóa sp³",
+      "Là chất khí",
+      "Có liên kết đôi"
+    ],
+    "answer": 0,
+    "explanation": "Trong phân tử SO₃, nguyên tử S lai hóa sp² tạo thành cấu trúc tam giác phẳng đều đối xứng. Ba vectơ mômen lưỡng cực của ba liên kết S=O hợp với nhau từng đôi một góc 120° và có độ lớn bằng nhau nên tổng hợp lại bằng 0."
+  },
+  {
+    "id": 140,
+    "category": "Chemistry",
+    "question": "Góc liên kết H–O–H trong phân tử H₂O xấp xỉ:",
+    "options": [
+      "90°",
+      "104,5°",
+      "120°",
+      "109,5°"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử O trong H₂O lai hóa sp³, nhưng do có 2 cặp electron hóa trị không liên kết chiếm khoảng không gian lớn đẩy mạnh hai cặp electron liên kết O–H lại gần nhau hơn, làm góc liên kết giảm từ góc tứ diện chuẩn 109,5° xuống còn 104,5°."
+  },
+  {
+    "id": 141,
+    "category": "Chemistry",
+    "question": "Phân tử CCl₄ có cấu trúc:",
+    "options": [
+      "Chữ V",
+      "Thẳng",
+      "Tứ diện đều",
+      "Phẳng"
+    ],
+    "answer": 2,
+    "explanation": "Nguyên tử C trong CCl₄ lai hóa sp³ và liên kết với 4 nguyên tử Cl giống hệt nhau ở bốn đỉnh, tạo thành cấu trúc tứ diện đều với các góc liên kết Cl–C–Cl = 109,5°."
+  },
+  {
+    "id": 142,
+    "category": "Chemistry",
+    "question": "Số liên kết σ trong phân tử C₂H₂ là:",
+    "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Công thức cấu tạo của acetylene (C₂H₂) là H–C≡C–H. Gồm 2 liên kết đơn C–H (tức 2 σ) và 1 liên kết ba C≡C (chứa 1 σ và 2 π). Tổng cộng có 3 liên kết σ."
+  },
+  {
+    "id": 143,
+    "category": "Chemistry",
+    "question": "Số liên kết π trong phân tử C₂H₂ là:",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Trong phân tử H–C≡C–H, chỉ có liên kết ba C≡C chứa liên kết π (gồm 1 liên kết σ và 2 liên kết π)."
+  },
+  {
+    "id": 144,
+    "category": "Chemistry",
+    "question": "Phân tử nào sau đây vi phạm quy tắc bát tử?",
+    "options": [
+      "NH₃",
+      "NO",
+      "CH₄",
+      "H₂O"
+    ],
+    "answer": 1,
+    "explanation": "Phân tử NO có tổng số electron hóa trị là 5 + 6 = 11 (số lẻ). Do đó không thể xếp tất cả các electron thành cặp để cả N và O đều đạt đủ 8 electron lớp ngoài cùng (nguyên tử N chỉ có 7 electron hóa trị), nên NO vi phạm quy tắc bát tử."
+  },
+  {
+    "id": 145,
+    "category": "Chemistry",
+    "question": "Liên kết trong NaCl là loại liên kết:",
+    "options": [
+      "Cho – nhận",
+      "Kim loại",
+      "Ion",
+      "Cộng hóa trị phân cực"
+    ],
+    "answer": 2,
+    "explanation": "NaCl được tạo thành từ cation kim loại kiềm Na⁺ và anion halogen Cl⁻ hút nhau bằng lực hút tĩnh điện, thuộc loại liên kết ion điển hình."
+  },
+  {
+    "id": 146,
+    "category": "Chemistry",
+    "question": "Liên kết trong phân tử O₂ là liên kết:",
+    "options": [
+      "Không có liên kết",
+      "Đơn",
+      "Ba",
+      "Đôi"
+    ],
+    "answer": 3,
+    "explanation": "Mỗi nguyên tử O (2s²2p⁴) có 6 electron lớp ngoài cùng, cần thêm 2 electron để đạt cấu hình bát tử bền vững nên hai nguyên tử O góp chung với nhau 2 cặp electron, tạo thành liên kết đôi (O=O)."
+  },
+  {
+    "id": 147,
+    "category": "Chemistry",
+    "question": "Số cặp electron liên kết trong phân tử N₂ là:",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Mỗi nguyên tử N (2s²2p³) góp chung 3 electron độc thân để tạo thành liên kết ba (N≡N), tương ứng với 3 cặp electron liên kết (dùng chung)."
+  },
+  {
+    "id": 148,
+    "category": "Chemistry",
+    "question": "Phân tử CO là phân tử:",
+    "options": [
+      "Không phân cực",
+      "Phân cực",
+      "Đối xứng",
+      "Nghịch từ"
+    ],
+    "answer": 1,
+    "explanation": "Phân tử CO gồm hai nguyên tử khác loại có độ âm điện chênh lệch (χ(O) = 3,44 > χ(C) = 2,55) nên mật độ electron lệch về phía O, làm phân tử phân cực (dù mômen lưỡng cực nhỏ, μ ≈ 0,11 D, do ảnh hưởng của liên kết cho – nhận ngược chiều từ O sang C)."
+  },
+  {
+    "id": 149,
+    "category": "Chemistry",
+    "question": "Phân tử H₂S có cấu trúc hình học nào?",
+    "options": [
+      "Tứ diện",
+      "Thẳng",
+      "Chữ V",
+      "Tam giác đều"
+    ],
+    "answer": 2,
+    "explanation": "Tương tự H₂O, nguyên tử trung tâm S trong H₂S có 2 cặp electron liên kết với H và 2 cặp electron hóa trị tự do đẩy nhau, tạo nên cấu trúc hình học dạng chữ V (góc liên kết H–S–H ≈ 92°)."
+  },
+  {
+    "id": 150,
+    "category": "Chemistry",
+    "question": "Tên gọi đúng của [Co(NH₃)₆]Cl₃ là:",
+    "options": [
+      "Triclorohexaamincobalt(III)",
+      "Hexaamincobalt(II) chloride",
+      "Hexaaminclorocobalt(III)",
+      "Hexaamincobalt(III) chloride"
+    ],
+    "answer": 3,
+    "explanation": "Theo danh pháp IUPAC của phức chất: gọi tên cation phức trước, anion cầu ngoại sau. Trong cầu nội gọi số lượng và tên phối tử trước (6 NH₃ là hexaamin), tiếp đến là tên nguyên tử trung tâm kèm số oxi hóa viết bằng chữ số La Mã trong ngoặc đơn (Co có số oxi hóa +3 vì NH₃ trung hòa và có 3 Cl⁻ ở cầu ngoại → cobalt(III)), cuối cùng là tên cầu ngoại Cl⁻ (chloride).\nPHẦN II. BẢN ĐÁP ÁN ĐÍNH KÈM (CÂU 101 – 150)\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\nCâu\nĐáp án\n101\nC\n111\nA\n121\nC\n131\nA\n141\nC\n102\nD\n112\nB\n122\nD\n132\nB\n142\nD\n103\nA\n113\nC\n123\nA\n133\nC\n143\nA\n104\nB\n114\nD\n124\nB\n134\nD\n144\nB\n105\nC\n115\nA\n125\nC\n135\nA\n145\nC\n106\nD\n116\nB\n126\nD\n136\nB\n146\nD\n107\nA\n117\nC\n127\nA\n137\nC\n147\nA\n108\nB\n118\nD\n128\nB\n138\nD\n148\nB\n109\nC\n119\nA\n129\nC\n139\nA\n149\nC\n110\nD\n120\nB\n130\nC\n140\nB\n150\nD"
+  }
+]
